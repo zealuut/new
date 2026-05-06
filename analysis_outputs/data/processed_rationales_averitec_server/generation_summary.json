@@ -1,0 +1,27 @@
+{
+  "backend": "api",
+  "model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+  "retries": 3,
+  "prompt_variant": "default",
+  "request_timeout": 120,
+  "splits": {
+    "train": {
+      "seen": 500,
+      "processed": 500,
+      "skipped_existing": 0,
+      "failed": 0
+    },
+    "dev": {
+      "seen": 100,
+      "processed": 100,
+      "skipped_existing": 0,
+      "failed": 0
+    },
+    "test": {
+      "seen": 100,
+      "processed": 100,
+      "skipped_existing": 0,
+      "failed": 0
+    }
+  }
+}

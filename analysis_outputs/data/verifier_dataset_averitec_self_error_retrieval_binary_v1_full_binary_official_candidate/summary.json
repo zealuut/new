@@ -1,0 +1,45 @@
+{
+  "input_dir": "/home/xyz/New project/data/processed_rationales_averitec_self_error_retrieval_binary_v1_api7b_full_binary_official",
+  "schema": "binary_generic",
+  "splits": {
+    "train": {
+      "source_samples": 2570,
+      "classification_examples": 5140,
+      "pair_examples": 2570,
+      "classification_label_counts": {
+        "1": 2570,
+        "0": 2570
+      },
+      "negative_mode_counts": {
+        "seed_contradiction_fallback": 1553,
+        "self_error_retrieval_binary": 1017
+      }
+    },
+    "dev": {
+      "source_samples": 212,
+      "classification_examples": 424,
+      "pair_examples": 212,
+      "classification_label_counts": {
+        "1": 212,
+        "0": 212
+      },
+      "negative_mode_counts": {
+        "seed_contradiction_fallback": 116,
+        "self_error_retrieval_binary": 96
+      }
+    },
+    "test": {
+      "source_samples": 212,
+      "classification_examples": 424,
+      "pair_examples": 212,
+      "classification_label_counts": {
+        "1": 212,
+        "0": 212
+      },
+      "negative_mode_counts": {
+        "seed_contradiction_fallback": 126,
+        "self_error_retrieval_binary": 86
+      }
+    }
+  }
+}

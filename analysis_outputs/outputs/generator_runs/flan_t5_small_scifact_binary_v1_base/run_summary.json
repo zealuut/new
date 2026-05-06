@@ -1,0 +1,25 @@
+{
+  "device": "cuda",
+  "model_name": "google/flan-t5-small",
+  "input_mode": "claim_evidence",
+  "train_examples": 501,
+  "dev_examples": 94,
+  "test_examples": 94,
+  "best_checkpoint_path": "outputs/generator_runs/flan_t5_small_scifact_binary_v1_base/best_model",
+  "dev_metrics": {
+    "accuracy": 0.5319148936170213,
+    "macro_precision": 0.47875064004096257,
+    "macro_recall": 0.4793840039741679,
+    "macro_f1": 0.4788306451612903,
+    "num_examples": 94,
+    "parse_rate": 1.0
+  },
+  "test_metrics": {
+    "accuracy": 0.5851063829787234,
+    "macro_precision": 0.5113122171945701,
+    "macro_recall": 0.5102406554019457,
+    "macro_f1": 0.5090397750100442,
+    "num_examples": 94,
+    "parse_rate": 1.0
+  }
+}

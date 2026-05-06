@@ -1,0 +1,29 @@
+{
+  "input_dir": "data\\processed_rationales_claim_only_fever_v1",
+  "output_dir": "data\\generator_sft\\claim_only_base",
+  "rationale_field": "positive_rationale",
+  "input_mode": "claim_only",
+  "splits": {
+    "train": {
+      "num_examples": 1000,
+      "target_verdict_counts": {
+        "REFUTES": 500,
+        "SUPPORTS": 500
+      }
+    },
+    "dev": {
+      "num_examples": 200,
+      "target_verdict_counts": {
+        "REFUTES": 100,
+        "SUPPORTS": 100
+      }
+    },
+    "test": {
+      "num_examples": 200,
+      "target_verdict_counts": {
+        "SUPPORTS": 100,
+        "REFUTES": 100
+      }
+    }
+  }
+}

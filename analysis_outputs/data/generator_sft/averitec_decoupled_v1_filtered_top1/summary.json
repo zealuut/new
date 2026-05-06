@@ -1,0 +1,14 @@
+{
+  "candidate_path": "outputs/averitec_candidates/decoupled_v1_api7b/train_baseline.jsonl",
+  "template_data_dir": "data/generator_sft/averitec_decoupled_v1_base",
+  "output_dir": "data/generator_sft/averitec_decoupled_v1_filtered_top1",
+  "scorer_run_dir": "outputs/verifier_runs/20260418_085913_distilroberta_averitec_decoupled_v1_api7b",
+  "top_k": 1,
+  "train_summary": {
+    "num_source_samples": 491,
+    "num_output_records": 491,
+    "num_selected_records": 491,
+    "num_fallback_records": 0,
+    "top_k": 1
+  }
+}

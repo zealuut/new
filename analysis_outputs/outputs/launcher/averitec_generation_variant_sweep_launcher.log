@@ -1,0 +1,6 @@
+[2026-04-26 22:20:31] launcher started
+[2026-04-26 22:20:31] started decoupled_raglite pid=1436909 log=averitec_decoupled_raglite_run.log
+[2026-04-26 22:20:31] started two_stage_raglite pid=1436914 log=averitec_two_stage_raglite_run.log
+[2026-04-26 22:20:31] started firstpass_multi_raglite pid=1436919 log=averitec_firstpass_multi_raglite_run.log
+[2026-04-26 22:20:31] started decoupled_verdict_wrong_focus pid=1436924 log=averitec_decoupled_verdict_wrong_focus_run.log
+[2026-04-26 22:20:31] all generation variants launched

@@ -1,0 +1,15 @@
+{
+  "method": "verifier_rerank",
+  "candidate_path": "outputs/averitec_candidates/hybrid_decoupled_verdictwrong_v1_api7b_full_binary_official/test_filtered.jsonl",
+  "output_path": "outputs/averitec_rerank/hybrid_decoupled_verdictwrong_v1_api7b_full_binary_official/test_filtered_verifier_rerank.jsonl",
+  "num_samples": 212,
+  "seed": 42,
+  "batch_size": 32,
+  "verifier_run_dir": "outputs/verifier_runs/20260427_204014_distilroberta_averitec_hybrid_decoupled_verdictwrong_v1_api7b_full_binary_official_grounded",
+  "selected_candidate_type_counts": {
+    "generator_sample_2": 38,
+    "generator_sample_0": 114,
+    "generator_sample_3": 28,
+    "generator_sample_1": 32
+  }
+}

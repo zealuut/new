@@ -1,0 +1,29 @@
+{
+  "backend": "api",
+  "model": "Pro/deepseek-ai/DeepSeek-V3.2",
+  "generation_strategy": "decoupled_verdict_wrong_focus_v1",
+  "retries": 3,
+  "temperature": 0.5,
+  "request_timeout": 180,
+  "max_output_tokens": 256,
+  "splits": {
+    "train": {
+      "seen": 2591,
+      "processed": 2590,
+      "skipped_existing": 0,
+      "failed": 1
+    },
+    "dev": {
+      "seen": 213,
+      "processed": 213,
+      "skipped_existing": 0,
+      "failed": 0
+    },
+    "test": {
+      "seen": 214,
+      "processed": 214,
+      "skipped_existing": 0,
+      "failed": 0
+    }
+  }
+}

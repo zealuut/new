@@ -1,0 +1,28 @@
+{
+  "input_dir": "data\\processed_rationales",
+  "output_dir": "data\\generator_sft\\base",
+  "rationale_field": "positive_rationale",
+  "splits": {
+    "train": {
+      "num_examples": 1000,
+      "target_verdict_counts": {
+        "REFUTES": 500,
+        "SUPPORTS": 500
+      }
+    },
+    "dev": {
+      "num_examples": 200,
+      "target_verdict_counts": {
+        "SUPPORTS": 100,
+        "REFUTES": 100
+      }
+    },
+    "test": {
+      "num_examples": 200,
+      "target_verdict_counts": {
+        "REFUTES": 100,
+        "SUPPORTS": 100
+      }
+    }
+  }
+}

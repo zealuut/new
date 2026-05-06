@@ -1,0 +1,658 @@
+Repo root: /home/xyz/New project
+Raw data dir: /home/xyz/New project/data/averitec_raw
+Processed dir: /home/xyz/New project/data/processed_base_averitec_server
+Rationale output dir: /home/xyz/New project/data/processed_rationales_averitec_quality_v1_local7b
+Model: deepseek-ai/DeepSeek-R1-Distill-Qwen-7B
+Prompt variant: averitec_quality_v1
+Skipping preprocess because AVERITEC_SKIP_PREPROCESS=1
+Running rationale generation...
+2026-04-16 02:34:52,070 | INFO | Loading local rationale model: deepseek-ai/DeepSeek-R1-Distill-Qwen-7B
+`torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [7:07:33<7:07:33, 25653.21s/it]Fetching 2 files: 100%|██████████| 2/2 [7:07:33<00:00, 12826.61s/it]  
+2026-04-16 09:42:37,132 | INFO | We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.42s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:04<00:00,  2.09s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:04<00:00,  2.14s/it]
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+2026-04-16 09:43:04,539 | WARNING | Split=train sample=averitec::train::2049 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:43:26,485 | WARNING | Split=train sample=averitec::train::2049 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:43:48,462 | WARNING | Split=train sample=averitec::train::2049 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:43:49,464 | ERROR | Split=train sample=averitec::train::2049 failed after 3 attempts
+2026-04-16 09:44:07,866 | INFO | Split=train sample=averitec::train::2474 processed (2)
+2026-04-16 09:44:27,953 | INFO | Split=train sample=averitec::train::1800 processed (3)
+2026-04-16 09:44:48,880 | WARNING | Split=train sample=averitec::train::290 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:45:09,249 | INFO | Split=train sample=averitec::train::290 processed (4)
+2026-04-16 09:45:28,135 | INFO | Split=train sample=averitec::train::2989 processed (5)
+2026-04-16 09:45:49,121 | WARNING | Split=train sample=averitec::train::2281 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:46:10,895 | WARNING | Split=train sample=averitec::train::2281 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:46:32,725 | WARNING | Split=train sample=averitec::train::2281 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:46:33,727 | ERROR | Split=train sample=averitec::train::2281 failed after 3 attempts
+2026-04-16 09:46:54,561 | WARNING | Split=train sample=averitec::train::2319 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:47:16,416 | WARNING | Split=train sample=averitec::train::2319 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:47:38,404 | WARNING | Split=train sample=averitec::train::2319 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:47:39,405 | ERROR | Split=train sample=averitec::train::2319 failed after 3 attempts
+2026-04-16 09:48:00,415 | WARNING | Split=train sample=averitec::train::1416 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:48:22,422 | WARNING | Split=train sample=averitec::train::1416 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:48:44,428 | WARNING | Split=train sample=averitec::train::1416 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:48:45,429 | ERROR | Split=train sample=averitec::train::1416 failed after 3 attempts
+2026-04-16 09:49:05,701 | INFO | Split=train sample=averitec::train::984 processed (9)
+2026-04-16 09:49:26,675 | WARNING | Split=train sample=averitec::train::236 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:49:48,701 | WARNING | Split=train sample=averitec::train::236 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:50:10,702 | WARNING | Split=train sample=averitec::train::236 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:50:11,704 | ERROR | Split=train sample=averitec::train::236 failed after 3 attempts
+2026-04-16 09:50:32,767 | WARNING | Split=train sample=averitec::train::1527 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:50:53,436 | INFO | Split=train sample=averitec::train::1527 processed (11)
+2026-04-16 09:51:14,494 | WARNING | Split=train sample=averitec::train::154 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:51:36,538 | WARNING | Split=train sample=averitec::train::154 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:51:58,553 | WARNING | Split=train sample=averitec::train::154 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:51:59,555 | ERROR | Split=train sample=averitec::train::154 failed after 3 attempts
+2026-04-16 09:52:19,381 | INFO | Split=train sample=averitec::train::3047 processed (13)
+2026-04-16 09:52:40,496 | WARNING | Split=train sample=averitec::train::448 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:53:02,573 | WARNING | Split=train sample=averitec::train::448 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:53:24,644 | WARNING | Split=train sample=averitec::train::448 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:53:25,646 | ERROR | Split=train sample=averitec::train::448 failed after 3 attempts
+2026-04-16 09:53:46,704 | WARNING | Split=train sample=averitec::train::1039 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:54:08,581 | WARNING | Split=train sample=averitec::train::1039 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:54:30,426 | WARNING | Split=train sample=averitec::train::1039 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:54:31,428 | ERROR | Split=train sample=averitec::train::1039 failed after 3 attempts
+2026-04-16 09:54:52,258 | WARNING | Split=train sample=averitec::train::1969 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:55:14,081 | WARNING | Split=train sample=averitec::train::1969 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:55:35,904 | WARNING | Split=train sample=averitec::train::1969 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:55:36,906 | ERROR | Split=train sample=averitec::train::1969 failed after 3 attempts
+2026-04-16 09:55:56,687 | INFO | Split=train sample=averitec::train::2308 processed (17)
+2026-04-16 09:56:17,512 | WARNING | Split=train sample=averitec::train::1740 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:56:39,371 | WARNING | Split=train sample=averitec::train::1740 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:57:01,233 | WARNING | Split=train sample=averitec::train::1740 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:57:02,235 | ERROR | Split=train sample=averitec::train::1740 failed after 3 attempts
+2026-04-16 09:57:23,239 | WARNING | Split=train sample=averitec::train::2964 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:57:45,029 | WARNING | Split=train sample=averitec::train::2964 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:58:06,846 | WARNING | Split=train sample=averitec::train::2964 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:58:07,847 | ERROR | Split=train sample=averitec::train::2964 failed after 3 attempts
+2026-04-16 09:58:28,171 | INFO | Split=train sample=averitec::train::1164 processed (20)
+2026-04-16 09:58:48,988 | WARNING | Split=train sample=averitec::train::913 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:59:10,821 | WARNING | Split=train sample=averitec::train::913 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:59:32,656 | WARNING | Split=train sample=averitec::train::913 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 09:59:33,657 | ERROR | Split=train sample=averitec::train::913 failed after 3 attempts
+2026-04-16 09:59:54,473 | WARNING | Split=train sample=averitec::dev::387 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:00:16,307 | WARNING | Split=train sample=averitec::dev::387 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:00:38,130 | WARNING | Split=train sample=averitec::dev::387 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:00:39,132 | ERROR | Split=train sample=averitec::dev::387 failed after 3 attempts
+2026-04-16 10:00:59,939 | WARNING | Split=train sample=averitec::train::686 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:01:21,724 | WARNING | Split=train sample=averitec::train::686 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:01:43,517 | WARNING | Split=train sample=averitec::train::686 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:01:44,518 | ERROR | Split=train sample=averitec::train::686 failed after 3 attempts
+2026-04-16 10:02:04,138 | INFO | Split=train sample=averitec::train::485 processed (24)
+2026-04-16 10:02:24,994 | WARNING | Split=train sample=averitec::train::1513 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:02:46,854 | WARNING | Split=train sample=averitec::train::1513 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:03:05,586 | INFO | Split=train sample=averitec::train::1513 processed (25)
+2026-04-16 10:03:25,614 | INFO | Split=train sample=averitec::train::1677 processed (26)
+2026-04-16 10:03:46,523 | WARNING | Split=train sample=averitec::train::570 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:04:08,411 | WARNING | Split=train sample=averitec::train::570 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:04:30,309 | WARNING | Split=train sample=averitec::train::570 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:04:31,311 | ERROR | Split=train sample=averitec::train::570 failed after 3 attempts
+2026-04-16 10:04:52,190 | WARNING | Split=train sample=averitec::train::613 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:05:14,003 | WARNING | Split=train sample=averitec::train::613 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:05:35,861 | WARNING | Split=train sample=averitec::train::613 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:05:36,863 | ERROR | Split=train sample=averitec::train::613 failed after 3 attempts
+2026-04-16 10:05:57,737 | WARNING | Split=train sample=averitec::dev::342 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:06:17,510 | INFO | Split=train sample=averitec::dev::342 processed (29)
+2026-04-16 10:06:38,379 | WARNING | Split=train sample=averitec::train::2406 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:07:00,233 | WARNING | Split=train sample=averitec::train::2406 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:07:22,043 | WARNING | Split=train sample=averitec::train::2406 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:07:23,045 | ERROR | Split=train sample=averitec::train::2406 failed after 3 attempts
+2026-04-16 10:07:44,062 | WARNING | Split=train sample=averitec::dev::248 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:08:05,903 | WARNING | Split=train sample=averitec::dev::248 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:08:27,737 | WARNING | Split=train sample=averitec::dev::248 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:08:28,739 | ERROR | Split=train sample=averitec::dev::248 failed after 3 attempts
+2026-04-16 10:08:49,567 | WARNING | Split=train sample=averitec::train::2082 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:09:11,383 | WARNING | Split=train sample=averitec::train::2082 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:09:33,204 | WARNING | Split=train sample=averitec::train::2082 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:09:34,205 | ERROR | Split=train sample=averitec::train::2082 failed after 3 attempts
+2026-04-16 10:09:55,002 | WARNING | Split=train sample=averitec::train::1006 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:10:16,776 | WARNING | Split=train sample=averitec::train::1006 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:10:38,557 | WARNING | Split=train sample=averitec::train::1006 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:10:39,559 | ERROR | Split=train sample=averitec::train::1006 failed after 3 attempts
+2026-04-16 10:11:00,402 | WARNING | Split=train sample=averitec::train::2938 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:11:22,231 | WARNING | Split=train sample=averitec::train::2938 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:11:44,062 | WARNING | Split=train sample=averitec::train::2938 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:11:45,063 | ERROR | Split=train sample=averitec::train::2938 failed after 3 attempts
+2026-04-16 10:12:05,929 | INFO | Split=train sample=averitec::train::793 processed (35)
+2026-04-16 10:12:25,820 | INFO | Split=train sample=averitec::train::1079 processed (36)
+2026-04-16 10:12:46,686 | WARNING | Split=train sample=averitec::train::2333 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:13:08,610 | WARNING | Split=train sample=averitec::train::2333 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:13:30,440 | WARNING | Split=train sample=averitec::train::2333 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:13:31,442 | ERROR | Split=train sample=averitec::train::2333 failed after 3 attempts
+2026-04-16 10:13:52,311 | WARNING | Split=train sample=averitec::train::2197 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:14:14,397 | WARNING | Split=train sample=averitec::train::2197 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:14:36,494 | WARNING | Split=train sample=averitec::train::2197 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:14:37,496 | ERROR | Split=train sample=averitec::train::2197 failed after 3 attempts
+2026-04-16 10:14:58,557 | WARNING | Split=train sample=averitec::train::720 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:15:20,683 | WARNING | Split=train sample=averitec::train::720 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:15:42,771 | WARNING | Split=train sample=averitec::train::720 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:15:43,773 | ERROR | Split=train sample=averitec::train::720 failed after 3 attempts
+2026-04-16 10:16:04,814 | WARNING | Split=train sample=averitec::train::117 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:16:25,779 | INFO | Split=train sample=averitec::train::117 processed (40)
+2026-04-16 10:16:46,773 | INFO | Split=train sample=averitec::train::1108 processed (41)
+2026-04-16 10:17:07,806 | WARNING | Split=train sample=averitec::train::1254 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:17:29,882 | WARNING | Split=train sample=averitec::train::1254 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:17:51,882 | WARNING | Split=train sample=averitec::train::1254 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:17:52,884 | ERROR | Split=train sample=averitec::train::1254 failed after 3 attempts
+2026-04-16 10:18:13,958 | WARNING | Split=train sample=averitec::train::2747 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:18:36,059 | WARNING | Split=train sample=averitec::train::2747 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:18:58,152 | WARNING | Split=train sample=averitec::train::2747 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:18:59,153 | ERROR | Split=train sample=averitec::train::2747 failed after 3 attempts
+2026-04-16 10:19:20,058 | WARNING | Split=train sample=averitec::train::782 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:19:41,981 | WARNING | Split=train sample=averitec::train::782 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:20:03,820 | WARNING | Split=train sample=averitec::train::782 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:20:04,822 | ERROR | Split=train sample=averitec::train::782 failed after 3 attempts
+2026-04-16 10:20:25,627 | WARNING | Split=train sample=averitec::train::2856 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:20:47,498 | WARNING | Split=train sample=averitec::train::2856 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:21:05,010 | INFO | Split=train sample=averitec::train::2856 processed (45)
+2026-04-16 10:21:25,893 | WARNING | Split=train sample=averitec::train::2437 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:21:47,829 | WARNING | Split=train sample=averitec::train::2437 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:22:09,744 | WARNING | Split=train sample=averitec::train::2437 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:22:10,746 | ERROR | Split=train sample=averitec::train::2437 failed after 3 attempts
+2026-04-16 10:22:31,646 | WARNING | Split=train sample=averitec::train::1649 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:22:53,547 | WARNING | Split=train sample=averitec::train::1649 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:23:15,446 | WARNING | Split=train sample=averitec::train::1649 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:23:16,448 | ERROR | Split=train sample=averitec::train::1649 failed after 3 attempts
+2026-04-16 10:23:37,308 | WARNING | Split=train sample=averitec::train::2418 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:23:59,191 | WARNING | Split=train sample=averitec::train::2418 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:24:21,069 | WARNING | Split=train sample=averitec::train::2418 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:24:22,071 | ERROR | Split=train sample=averitec::train::2418 failed after 3 attempts
+2026-04-16 10:24:42,993 | WARNING | Split=train sample=averitec::train::1181 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:25:04,855 | WARNING | Split=train sample=averitec::train::1181 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:25:26,741 | WARNING | Split=train sample=averitec::train::1181 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:25:27,742 | ERROR | Split=train sample=averitec::train::1181 failed after 3 attempts
+2026-04-16 10:25:49,004 | WARNING | Split=train sample=averitec::train::1069 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:26:11,245 | WARNING | Split=train sample=averitec::train::1069 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:26:33,649 | WARNING | Split=train sample=averitec::train::1069 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:26:34,651 | ERROR | Split=train sample=averitec::train::1069 failed after 3 attempts
+2026-04-16 10:26:34,651 | INFO | Split=train progress seen=50 processed=18 skipped=0 failed=32
+2026-04-16 10:26:55,718 | WARNING | Split=train sample=averitec::train::653 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:27:17,807 | WARNING | Split=train sample=averitec::train::653 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:27:39,853 | INFO | Split=train sample=averitec::train::653 processed (51)
+2026-04-16 10:28:00,958 | WARNING | Split=train sample=averitec::train::579 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:28:23,120 | WARNING | Split=train sample=averitec::train::579 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:28:45,286 | WARNING | Split=train sample=averitec::train::579 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:28:46,288 | ERROR | Split=train sample=averitec::train::579 failed after 3 attempts
+2026-04-16 10:29:07,469 | WARNING | Split=train sample=averitec::train::1539 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:29:29,624 | WARNING | Split=train sample=averitec::train::1539 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:29:51,574 | WARNING | Split=train sample=averitec::train::1539 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:29:52,576 | ERROR | Split=train sample=averitec::train::1539 failed after 3 attempts
+2026-04-16 10:30:13,541 | WARNING | Split=train sample=averitec::dev::72 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:30:35,501 | WARNING | Split=train sample=averitec::dev::72 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:30:57,463 | WARNING | Split=train sample=averitec::dev::72 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:30:58,465 | ERROR | Split=train sample=averitec::dev::72 failed after 3 attempts
+2026-04-16 10:31:19,395 | WARNING | Split=train sample=averitec::train::1884 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:31:41,439 | WARNING | Split=train sample=averitec::train::1884 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:32:03,486 | WARNING | Split=train sample=averitec::train::1884 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:32:04,488 | ERROR | Split=train sample=averitec::train::1884 failed after 3 attempts
+2026-04-16 10:32:25,563 | WARNING | Split=train sample=averitec::train::969 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:32:47,649 | WARNING | Split=train sample=averitec::train::969 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:33:09,719 | WARNING | Split=train sample=averitec::train::969 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:33:10,721 | ERROR | Split=train sample=averitec::train::969 failed after 3 attempts
+2026-04-16 10:33:29,874 | INFO | Split=train sample=averitec::dev::188 processed (57)
+2026-04-16 10:33:50,998 | WARNING | Split=train sample=averitec::train::354 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:34:13,116 | WARNING | Split=train sample=averitec::train::354 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:34:35,234 | WARNING | Split=train sample=averitec::train::354 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:34:36,235 | ERROR | Split=train sample=averitec::train::354 failed after 3 attempts
+2026-04-16 10:34:57,322 | WARNING | Split=train sample=averitec::train::731 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:35:19,387 | WARNING | Split=train sample=averitec::train::731 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:35:41,462 | WARNING | Split=train sample=averitec::train::731 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:35:42,464 | ERROR | Split=train sample=averitec::train::731 failed after 3 attempts
+2026-04-16 10:36:03,559 | WARNING | Split=train sample=averitec::dev::309 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:36:25,642 | WARNING | Split=train sample=averitec::dev::309 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:36:47,494 | WARNING | Split=train sample=averitec::dev::309 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:36:48,496 | ERROR | Split=train sample=averitec::dev::309 failed after 3 attempts
+2026-04-16 10:37:07,284 | INFO | Split=train sample=averitec::train::170 processed (61)
+2026-04-16 10:37:28,080 | WARNING | Split=train sample=averitec::dev::195 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:37:49,949 | WARNING | Split=train sample=averitec::dev::195 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:38:11,824 | WARNING | Split=train sample=averitec::dev::195 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:38:12,825 | ERROR | Split=train sample=averitec::dev::195 failed after 3 attempts
+2026-04-16 10:38:32,384 | INFO | Split=train sample=averitec::dev::52 processed (63)
+2026-04-16 10:38:53,260 | WARNING | Split=train sample=averitec::train::142 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:39:15,124 | WARNING | Split=train sample=averitec::train::142 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:39:37,029 | WARNING | Split=train sample=averitec::train::142 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:39:38,031 | ERROR | Split=train sample=averitec::train::142 failed after 3 attempts
+2026-04-16 10:39:57,149 | INFO | Split=train sample=averitec::dev::53 processed (65)
+2026-04-16 10:40:18,030 | WARNING | Split=train sample=averitec::train::718 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:40:39,973 | WARNING | Split=train sample=averitec::train::718 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:41:01,872 | WARNING | Split=train sample=averitec::train::718 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:41:02,874 | ERROR | Split=train sample=averitec::train::718 failed after 3 attempts
+2026-04-16 10:41:23,787 | WARNING | Split=train sample=averitec::train::171 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:41:45,712 | WARNING | Split=train sample=averitec::train::171 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:42:07,613 | INFO | Split=train sample=averitec::train::171 processed (67)
+2026-04-16 10:42:28,536 | WARNING | Split=train sample=averitec::train::163 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:42:50,458 | WARNING | Split=train sample=averitec::train::163 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:43:12,357 | WARNING | Split=train sample=averitec::train::163 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:43:13,358 | ERROR | Split=train sample=averitec::train::163 failed after 3 attempts
+2026-04-16 10:43:34,247 | WARNING | Split=train sample=averitec::dev::426 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:43:55,023 | INFO | Split=train sample=averitec::dev::426 processed (69)
+2026-04-16 10:44:15,887 | WARNING | Split=train sample=averitec::train::1309 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:44:37,717 | WARNING | Split=train sample=averitec::train::1309 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:44:59,547 | WARNING | Split=train sample=averitec::train::1309 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:45:00,548 | ERROR | Split=train sample=averitec::train::1309 failed after 3 attempts
+2026-04-16 10:45:21,432 | WARNING | Split=train sample=averitec::dev::346 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:45:43,341 | WARNING | Split=train sample=averitec::dev::346 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:46:05,203 | WARNING | Split=train sample=averitec::dev::346 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:46:06,204 | ERROR | Split=train sample=averitec::dev::346 failed after 3 attempts
+2026-04-16 10:46:27,098 | WARNING | Split=train sample=averitec::train::1604 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:46:48,997 | WARNING | Split=train sample=averitec::train::1604 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:47:10,867 | WARNING | Split=train sample=averitec::train::1604 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:47:11,869 | ERROR | Split=train sample=averitec::train::1604 failed after 3 attempts
+2026-04-16 10:47:32,814 | WARNING | Split=train sample=averitec::train::233 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:47:54,769 | WARNING | Split=train sample=averitec::train::233 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:48:16,707 | WARNING | Split=train sample=averitec::train::233 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:48:17,709 | ERROR | Split=train sample=averitec::train::233 failed after 3 attempts
+2026-04-16 10:48:36,990 | INFO | Split=train sample=averitec::train::449 processed (74)
+2026-04-16 10:48:55,586 | INFO | Split=train sample=averitec::train::1263 processed (75)
+2026-04-16 10:49:16,591 | WARNING | Split=train sample=averitec::train::1200 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:49:38,598 | WARNING | Split=train sample=averitec::train::1200 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:50:00,638 | WARNING | Split=train sample=averitec::train::1200 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:50:01,639 | ERROR | Split=train sample=averitec::train::1200 failed after 3 attempts
+2026-04-16 10:50:22,545 | WARNING | Split=train sample=averitec::train::1882 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:50:44,471 | WARNING | Split=train sample=averitec::train::1882 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:51:06,373 | WARNING | Split=train sample=averitec::train::1882 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:51:07,375 | ERROR | Split=train sample=averitec::train::1882 failed after 3 attempts
+2026-04-16 10:51:27,907 | INFO | Split=train sample=averitec::train::1691 processed (78)
+2026-04-16 10:51:48,841 | WARNING | Split=train sample=averitec::train::82 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:52:10,777 | WARNING | Split=train sample=averitec::train::82 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:52:32,718 | WARNING | Split=train sample=averitec::train::82 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:52:33,720 | ERROR | Split=train sample=averitec::train::82 failed after 3 attempts
+2026-04-16 10:52:54,794 | WARNING | Split=train sample=averitec::train::144 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:53:16,851 | WARNING | Split=train sample=averitec::train::144 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:53:38,698 | INFO | Split=train sample=averitec::train::144 processed (80)
+2026-04-16 10:53:59,747 | WARNING | Split=train sample=averitec::train::2529 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:54:19,417 | INFO | Split=train sample=averitec::train::2529 processed (81)
+2026-04-16 10:54:40,529 | WARNING | Split=train sample=averitec::train::2096 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:55:02,059 | INFO | Split=train sample=averitec::train::2096 processed (82)
+2026-04-16 10:55:23,086 | WARNING | Split=train sample=averitec::train::564 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:55:45,141 | WARNING | Split=train sample=averitec::train::564 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:56:07,247 | WARNING | Split=train sample=averitec::train::564 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:56:08,249 | ERROR | Split=train sample=averitec::train::564 failed after 3 attempts
+2026-04-16 10:56:28,803 | INFO | Split=train sample=averitec::train::1512 processed (84)
+2026-04-16 10:56:49,936 | WARNING | Split=train sample=averitec::train::1912 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:57:12,082 | WARNING | Split=train sample=averitec::train::1912 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:57:28,166 | INFO | Split=train sample=averitec::train::1912 processed (85)
+2026-04-16 10:57:49,243 | WARNING | Split=train sample=averitec::train::2282 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:58:11,323 | WARNING | Split=train sample=averitec::train::2282 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:58:33,415 | WARNING | Split=train sample=averitec::train::2282 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:58:34,417 | ERROR | Split=train sample=averitec::train::2282 failed after 3 attempts
+2026-04-16 10:58:55,555 | WARNING | Split=train sample=averitec::train::1652 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:59:17,673 | WARNING | Split=train sample=averitec::train::1652 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:59:39,795 | WARNING | Split=train sample=averitec::train::1652 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 10:59:40,797 | ERROR | Split=train sample=averitec::train::1652 failed after 3 attempts
+2026-04-16 11:00:01,876 | WARNING | Split=train sample=averitec::train::395 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:00:23,946 | WARNING | Split=train sample=averitec::train::395 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:00:43,018 | INFO | Split=train sample=averitec::train::395 processed (88)
+2026-04-16 11:01:04,144 | WARNING | Split=train sample=averitec::train::2860 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:01:26,267 | WARNING | Split=train sample=averitec::train::2860 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:01:48,406 | WARNING | Split=train sample=averitec::train::2860 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:01:49,408 | ERROR | Split=train sample=averitec::train::2860 failed after 3 attempts
+2026-04-16 11:02:10,567 | WARNING | Split=train sample=averitec::train::733 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:02:32,715 | WARNING | Split=train sample=averitec::train::733 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:02:54,870 | WARNING | Split=train sample=averitec::train::733 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:02:55,872 | ERROR | Split=train sample=averitec::train::733 failed after 3 attempts
+2026-04-16 11:03:17,001 | WARNING | Split=train sample=averitec::train::547 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:03:39,191 | WARNING | Split=train sample=averitec::train::547 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:04:01,342 | WARNING | Split=train sample=averitec::train::547 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:04:02,343 | ERROR | Split=train sample=averitec::train::547 failed after 3 attempts
+2026-04-16 11:04:23,428 | WARNING | Split=train sample=averitec::train::1665 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:04:45,483 | WARNING | Split=train sample=averitec::train::1665 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:05:07,576 | WARNING | Split=train sample=averitec::train::1665 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:05:08,578 | ERROR | Split=train sample=averitec::train::1665 failed after 3 attempts
+2026-04-16 11:05:29,765 | WARNING | Split=train sample=averitec::train::817 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:05:51,886 | WARNING | Split=train sample=averitec::train::817 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:06:13,971 | WARNING | Split=train sample=averitec::train::817 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:06:14,972 | ERROR | Split=train sample=averitec::train::817 failed after 3 attempts
+2026-04-16 11:06:36,005 | WARNING | Split=train sample=averitec::train::2685 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:06:58,045 | WARNING | Split=train sample=averitec::train::2685 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:07:15,970 | INFO | Split=train sample=averitec::train::2685 processed (94)
+2026-04-16 11:07:36,828 | WARNING | Split=train sample=averitec::train::2347 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:07:58,930 | WARNING | Split=train sample=averitec::train::2347 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:08:20,997 | WARNING | Split=train sample=averitec::train::2347 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:08:21,999 | ERROR | Split=train sample=averitec::train::2347 failed after 3 attempts
+2026-04-16 11:08:43,109 | WARNING | Split=train sample=averitec::train::680 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:09:05,262 | WARNING | Split=train sample=averitec::train::680 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:09:27,337 | WARNING | Split=train sample=averitec::train::680 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:09:28,338 | ERROR | Split=train sample=averitec::train::680 failed after 3 attempts
+2026-04-16 11:09:49,479 | WARNING | Split=train sample=averitec::dev::320 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:10:11,588 | WARNING | Split=train sample=averitec::dev::320 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:10:33,706 | WARNING | Split=train sample=averitec::dev::320 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:10:34,708 | ERROR | Split=train sample=averitec::dev::320 failed after 3 attempts
+2026-04-16 11:10:55,802 | WARNING | Split=train sample=averitec::train::109 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:11:17,928 | WARNING | Split=train sample=averitec::train::109 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:11:40,055 | WARNING | Split=train sample=averitec::train::109 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:11:41,057 | ERROR | Split=train sample=averitec::train::109 failed after 3 attempts
+2026-04-16 11:12:02,375 | WARNING | Split=train sample=averitec::train::2695 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:12:24,698 | WARNING | Split=train sample=averitec::train::2695 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:12:47,014 | WARNING | Split=train sample=averitec::train::2695 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:12:48,015 | ERROR | Split=train sample=averitec::train::2695 failed after 3 attempts
+2026-04-16 11:13:09,105 | WARNING | Split=train sample=averitec::train::2039 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:13:31,218 | WARNING | Split=train sample=averitec::train::2039 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:13:53,325 | WARNING | Split=train sample=averitec::train::2039 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:13:54,327 | ERROR | Split=train sample=averitec::train::2039 failed after 3 attempts
+2026-04-16 11:13:54,327 | INFO | Split=train progress seen=100 processed=35 skipped=0 failed=65
+2026-04-16 11:14:15,421 | WARNING | Split=train sample=averitec::train::654 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:14:37,553 | WARNING | Split=train sample=averitec::train::654 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:14:59,712 | WARNING | Split=train sample=averitec::train::654 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:15:00,714 | ERROR | Split=train sample=averitec::train::654 failed after 3 attempts
+2026-04-16 11:15:21,851 | WARNING | Split=train sample=averitec::train::79 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:15:43,986 | WARNING | Split=train sample=averitec::train::79 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:16:06,116 | WARNING | Split=train sample=averitec::train::79 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:16:07,118 | ERROR | Split=train sample=averitec::train::79 failed after 3 attempts
+2026-04-16 11:16:28,261 | WARNING | Split=train sample=averitec::train::1970 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:16:45,644 | INFO | Split=train sample=averitec::train::1970 processed (103)
+2026-04-16 11:17:06,744 | WARNING | Split=train sample=averitec::train::670 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:17:28,877 | WARNING | Split=train sample=averitec::train::670 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:17:51,004 | WARNING | Split=train sample=averitec::train::670 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:17:52,005 | ERROR | Split=train sample=averitec::train::670 failed after 3 attempts
+2026-04-16 11:18:11,254 | INFO | Split=train sample=averitec::train::426 processed (105)
+2026-04-16 11:18:32,427 | WARNING | Split=train sample=averitec::train::1861 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:18:54,585 | WARNING | Split=train sample=averitec::train::1861 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:19:16,729 | WARNING | Split=train sample=averitec::train::1861 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:19:17,731 | ERROR | Split=train sample=averitec::train::1861 failed after 3 attempts
+2026-04-16 11:19:38,848 | WARNING | Split=train sample=averitec::train::1478 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:20:00,987 | WARNING | Split=train sample=averitec::train::1478 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:20:23,116 | WARNING | Split=train sample=averitec::train::1478 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:20:24,118 | ERROR | Split=train sample=averitec::train::1478 failed after 3 attempts
+2026-04-16 11:20:45,278 | WARNING | Split=train sample=averitec::train::71 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:21:07,418 | WARNING | Split=train sample=averitec::train::71 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:21:29,548 | WARNING | Split=train sample=averitec::train::71 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:21:30,550 | ERROR | Split=train sample=averitec::train::71 failed after 3 attempts
+2026-04-16 11:21:51,697 | WARNING | Split=train sample=averitec::train::2369 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:22:13,807 | WARNING | Split=train sample=averitec::train::2369 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:22:35,670 | WARNING | Split=train sample=averitec::train::2369 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:22:36,672 | ERROR | Split=train sample=averitec::train::2369 failed after 3 attempts
+2026-04-16 11:22:55,673 | INFO | Split=train sample=averitec::train::1795 processed (110)
+2026-04-16 11:23:16,566 | WARNING | Split=train sample=averitec::train::2120 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:23:38,460 | WARNING | Split=train sample=averitec::train::2120 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:24:00,355 | WARNING | Split=train sample=averitec::train::2120 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:24:01,357 | ERROR | Split=train sample=averitec::train::2120 failed after 3 attempts
+2026-04-16 11:24:22,285 | WARNING | Split=train sample=averitec::train::1346 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:24:43,208 | INFO | Split=train sample=averitec::train::1346 processed (112)
+2026-04-16 11:25:04,086 | WARNING | Split=train sample=averitec::train::966 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:25:25,993 | WARNING | Split=train sample=averitec::train::966 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:25:47,861 | WARNING | Split=train sample=averitec::train::966 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:25:48,863 | ERROR | Split=train sample=averitec::train::966 failed after 3 attempts
+2026-04-16 11:26:06,436 | INFO | Split=train sample=averitec::train::955 processed (114)
+2026-04-16 11:26:27,362 | WARNING | Split=train sample=averitec::train::173 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:26:49,527 | WARNING | Split=train sample=averitec::train::173 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:27:11,691 | INFO | Split=train sample=averitec::train::173 processed (115)
+2026-04-16 11:27:32,744 | WARNING | Split=train sample=averitec::train::2232 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:27:54,810 | WARNING | Split=train sample=averitec::train::2232 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:28:16,882 | WARNING | Split=train sample=averitec::train::2232 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:28:17,884 | ERROR | Split=train sample=averitec::train::2232 failed after 3 attempts
+2026-04-16 11:28:38,985 | WARNING | Split=train sample=averitec::train::2778 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:29:01,110 | WARNING | Split=train sample=averitec::train::2778 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:29:23,234 | WARNING | Split=train sample=averitec::train::2778 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:29:24,236 | ERROR | Split=train sample=averitec::train::2778 failed after 3 attempts
+2026-04-16 11:29:45,341 | WARNING | Split=train sample=averitec::dev::28 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:30:07,457 | WARNING | Split=train sample=averitec::dev::28 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:30:25,848 | INFO | Split=train sample=averitec::dev::28 processed (118)
+2026-04-16 11:30:46,968 | WARNING | Split=train sample=averitec::train::155 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:31:09,074 | WARNING | Split=train sample=averitec::train::155 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:31:31,211 | WARNING | Split=train sample=averitec::train::155 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:31:32,212 | ERROR | Split=train sample=averitec::train::155 failed after 3 attempts
+2026-04-16 11:31:53,283 | WARNING | Split=train sample=averitec::train::15 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:32:15,203 | INFO | Split=train sample=averitec::train::15 processed (120)
+2026-04-16 11:32:36,321 | WARNING | Split=train sample=averitec::train::1473 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:32:58,443 | WARNING | Split=train sample=averitec::train::1473 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:33:20,526 | WARNING | Split=train sample=averitec::train::1473 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:33:21,528 | ERROR | Split=train sample=averitec::train::1473 failed after 3 attempts
+2026-04-16 11:33:42,612 | WARNING | Split=train sample=averitec::train::2301 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:34:04,737 | WARNING | Split=train sample=averitec::train::2301 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:34:26,858 | WARNING | Split=train sample=averitec::train::2301 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:34:27,859 | ERROR | Split=train sample=averitec::train::2301 failed after 3 attempts
+2026-04-16 11:34:47,403 | INFO | Split=train sample=averitec::train::2699 processed (123)
+2026-04-16 11:35:06,394 | INFO | Split=train sample=averitec::train::2954 processed (124)
+2026-04-16 11:35:27,520 | WARNING | Split=train sample=averitec::train::289 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:35:49,643 | INFO | Split=train sample=averitec::train::289 processed (125)
+2026-04-16 11:36:08,503 | INFO | Split=train sample=averitec::train::1097 processed (126)
+2026-04-16 11:36:29,933 | WARNING | Split=train sample=averitec::train::1318 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:36:52,393 | WARNING | Split=train sample=averitec::train::1318 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:37:14,833 | WARNING | Split=train sample=averitec::train::1318 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:37:15,835 | ERROR | Split=train sample=averitec::train::1318 failed after 3 attempts
+2026-04-16 11:37:37,020 | WARNING | Split=train sample=averitec::train::2270 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:37:59,122 | WARNING | Split=train sample=averitec::train::2270 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:38:21,277 | WARNING | Split=train sample=averitec::train::2270 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:38:22,279 | ERROR | Split=train sample=averitec::train::2270 failed after 3 attempts
+2026-04-16 11:38:43,371 | WARNING | Split=train sample=averitec::train::2018 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:39:05,522 | WARNING | Split=train sample=averitec::train::2018 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:39:27,643 | WARNING | Split=train sample=averitec::train::2018 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:39:28,645 | ERROR | Split=train sample=averitec::train::2018 failed after 3 attempts
+2026-04-16 11:39:49,810 | WARNING | Split=train sample=averitec::train::787 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:40:11,931 | WARNING | Split=train sample=averitec::train::787 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:40:34,082 | WARNING | Split=train sample=averitec::train::787 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:40:35,083 | ERROR | Split=train sample=averitec::train::787 failed after 3 attempts
+2026-04-16 11:40:56,141 | WARNING | Split=train sample=averitec::train::9 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:41:18,217 | WARNING | Split=train sample=averitec::train::9 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:41:40,297 | WARNING | Split=train sample=averitec::train::9 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:41:41,299 | ERROR | Split=train sample=averitec::train::9 failed after 3 attempts
+2026-04-16 11:42:02,393 | WARNING | Split=train sample=averitec::train::461 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:42:24,495 | WARNING | Split=train sample=averitec::train::461 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:42:46,602 | WARNING | Split=train sample=averitec::train::461 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:42:47,604 | ERROR | Split=train sample=averitec::train::461 failed after 3 attempts
+2026-04-16 11:43:08,729 | WARNING | Split=train sample=averitec::train::660 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:43:28,412 | INFO | Split=train sample=averitec::train::660 processed (133)
+2026-04-16 11:43:49,536 | WARNING | Split=train sample=averitec::train::2410 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:44:11,117 | INFO | Split=train sample=averitec::train::2410 processed (134)
+2026-04-16 11:44:32,247 | WARNING | Split=train sample=averitec::train::2086 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:44:54,347 | WARNING | Split=train sample=averitec::train::2086 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:45:16,430 | WARNING | Split=train sample=averitec::train::2086 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:45:17,431 | ERROR | Split=train sample=averitec::train::2086 failed after 3 attempts
+2026-04-16 11:45:38,524 | WARNING | Split=train sample=averitec::train::2299 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:46:00,581 | WARNING | Split=train sample=averitec::train::2299 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:46:22,688 | WARNING | Split=train sample=averitec::train::2299 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:46:23,690 | ERROR | Split=train sample=averitec::train::2299 failed after 3 attempts
+2026-04-16 11:46:42,360 | INFO | Split=train sample=averitec::train::2688 processed (137)
+2026-04-16 11:46:59,896 | INFO | Split=train sample=averitec::train::2764 processed (138)
+2026-04-16 11:47:21,037 | WARNING | Split=train sample=averitec::train::692 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:47:42,725 | INFO | Split=train sample=averitec::train::692 processed (139)
+2026-04-16 11:48:03,792 | WARNING | Split=train sample=averitec::train::1260 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:48:25,893 | WARNING | Split=train sample=averitec::train::1260 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:48:47,994 | WARNING | Split=train sample=averitec::train::1260 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:48:48,995 | ERROR | Split=train sample=averitec::train::1260 failed after 3 attempts
+2026-04-16 11:49:09,252 | INFO | Split=train sample=averitec::train::2668 processed (141)
+2026-04-16 11:49:30,445 | WARNING | Split=train sample=averitec::train::334 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:49:52,620 | WARNING | Split=train sample=averitec::train::334 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:50:14,784 | WARNING | Split=train sample=averitec::train::334 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:50:15,785 | ERROR | Split=train sample=averitec::train::334 failed after 3 attempts
+2026-04-16 11:50:36,905 | WARNING | Split=train sample=averitec::train::2454 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:50:59,013 | WARNING | Split=train sample=averitec::train::2454 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:51:20,891 | WARNING | Split=train sample=averitec::train::2454 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:51:21,892 | ERROR | Split=train sample=averitec::train::2454 failed after 3 attempts
+2026-04-16 11:51:40,820 | INFO | Split=train sample=averitec::train::1377 processed (144)
+2026-04-16 11:52:01,886 | WARNING | Split=train sample=averitec::train::2575 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:52:20,240 | INFO | Split=train sample=averitec::train::2575 processed (145)
+2026-04-16 11:52:41,394 | WARNING | Split=train sample=averitec::train::3058 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:53:01,066 | INFO | Split=train sample=averitec::train::3058 processed (146)
+2026-04-16 11:53:20,324 | INFO | Split=train sample=averitec::train::108 processed (147)
+2026-04-16 11:53:41,458 | WARNING | Split=train sample=averitec::train::651 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:54:03,583 | WARNING | Split=train sample=averitec::train::651 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:54:25,713 | WARNING | Split=train sample=averitec::train::651 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:54:26,715 | ERROR | Split=train sample=averitec::train::651 failed after 3 attempts
+2026-04-16 11:54:47,849 | WARNING | Split=train sample=averitec::train::101 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:55:09,966 | WARNING | Split=train sample=averitec::train::101 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:55:32,062 | WARNING | Split=train sample=averitec::train::101 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:55:33,064 | ERROR | Split=train sample=averitec::train::101 failed after 3 attempts
+2026-04-16 11:55:54,235 | WARNING | Split=train sample=averitec::train::1948 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:56:16,442 | WARNING | Split=train sample=averitec::train::1948 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:56:35,385 | INFO | Split=train sample=averitec::train::1948 processed (150)
+2026-04-16 11:56:35,385 | INFO | Split=train progress seen=150 processed=58 skipped=0 failed=92
+2026-04-16 11:56:56,520 | WARNING | Split=train sample=averitec::train::2815 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:57:18,696 | WARNING | Split=train sample=averitec::train::2815 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:57:40,857 | WARNING | Split=train sample=averitec::train::2815 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:57:41,858 | ERROR | Split=train sample=averitec::train::2815 failed after 3 attempts
+2026-04-16 11:58:02,771 | WARNING | Split=train sample=averitec::train::1232 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:58:24,750 | WARNING | Split=train sample=averitec::train::1232 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:58:46,699 | WARNING | Split=train sample=averitec::train::1232 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:58:47,701 | ERROR | Split=train sample=averitec::train::1232 failed after 3 attempts
+2026-04-16 11:59:08,596 | WARNING | Split=train sample=averitec::train::2405 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:59:30,499 | WARNING | Split=train sample=averitec::train::2405 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:59:52,465 | WARNING | Split=train sample=averitec::train::2405 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 11:59:53,466 | ERROR | Split=train sample=averitec::train::2405 failed after 3 attempts
+2026-04-16 12:00:14,434 | WARNING | Split=train sample=averitec::train::552 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:00:36,399 | WARNING | Split=train sample=averitec::train::552 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:00:58,352 | WARNING | Split=train sample=averitec::train::552 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:00:59,354 | ERROR | Split=train sample=averitec::train::552 failed after 3 attempts
+2026-04-16 12:01:20,264 | WARNING | Split=train sample=averitec::train::309 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:01:42,372 | WARNING | Split=train sample=averitec::train::309 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:02:04,535 | WARNING | Split=train sample=averitec::train::309 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:02:05,537 | ERROR | Split=train sample=averitec::train::309 failed after 3 attempts
+2026-04-16 12:02:26,765 | WARNING | Split=train sample=averitec::train::1332 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:02:46,182 | INFO | Split=train sample=averitec::train::1332 processed (156)
+2026-04-16 12:03:07,124 | WARNING | Split=train sample=averitec::train::3011 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:03:29,050 | WARNING | Split=train sample=averitec::train::3011 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:03:50,842 | INFO | Split=train sample=averitec::train::3011 processed (157)
+2026-04-16 12:04:11,757 | WARNING | Split=train sample=averitec::train::1546 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:04:33,696 | WARNING | Split=train sample=averitec::train::1546 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:04:55,654 | WARNING | Split=train sample=averitec::train::1546 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:04:56,656 | ERROR | Split=train sample=averitec::train::1546 failed after 3 attempts
+2026-04-16 12:05:17,727 | WARNING | Split=train sample=averitec::train::38 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:05:39,803 | WARNING | Split=train sample=averitec::train::38 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:06:01,863 | WARNING | Split=train sample=averitec::train::38 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:06:02,865 | ERROR | Split=train sample=averitec::train::38 failed after 3 attempts
+2026-04-16 12:06:23,754 | WARNING | Split=train sample=averitec::train::2328 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:06:45,621 | WARNING | Split=train sample=averitec::train::2328 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:07:07,546 | WARNING | Split=train sample=averitec::train::2328 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:07:08,548 | ERROR | Split=train sample=averitec::train::2328 failed after 3 attempts
+2026-04-16 12:07:29,525 | WARNING | Split=train sample=averitec::train::2945 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:07:51,528 | WARNING | Split=train sample=averitec::train::2945 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:08:13,540 | WARNING | Split=train sample=averitec::train::2945 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:08:14,541 | ERROR | Split=train sample=averitec::train::2945 failed after 3 attempts
+2026-04-16 12:08:35,526 | WARNING | Split=train sample=averitec::train::1146 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:08:57,513 | WARNING | Split=train sample=averitec::train::1146 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:09:19,481 | WARNING | Split=train sample=averitec::train::1146 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:09:20,483 | ERROR | Split=train sample=averitec::train::1146 failed after 3 attempts
+2026-04-16 12:09:41,591 | WARNING | Split=train sample=averitec::train::1273 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:10:03,728 | WARNING | Split=train sample=averitec::train::1273 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:10:25,866 | WARNING | Split=train sample=averitec::train::1273 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:10:26,868 | ERROR | Split=train sample=averitec::train::1273 failed after 3 attempts
+2026-04-16 12:10:47,996 | WARNING | Split=train sample=averitec::train::1266 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:11:09,876 | WARNING | Split=train sample=averitec::train::1266 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:11:31,716 | WARNING | Split=train sample=averitec::train::1266 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:11:32,717 | ERROR | Split=train sample=averitec::train::1266 failed after 3 attempts
+2026-04-16 12:11:53,644 | WARNING | Split=train sample=averitec::train::689 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:12:15,574 | WARNING | Split=train sample=averitec::train::689 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:12:37,497 | WARNING | Split=train sample=averitec::train::689 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:12:38,499 | ERROR | Split=train sample=averitec::train::689 failed after 3 attempts
+2026-04-16 12:12:59,388 | WARNING | Split=train sample=averitec::train::2384 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:13:21,348 | WARNING | Split=train sample=averitec::train::2384 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:13:40,296 | INFO | Split=train sample=averitec::train::2384 processed (166)
+2026-04-16 12:13:59,194 | INFO | Split=train sample=averitec::train::1426 processed (167)
+2026-04-16 12:14:20,106 | WARNING | Split=train sample=averitec::train::2918 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:14:42,020 | WARNING | Split=train sample=averitec::train::2918 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:15:03,937 | WARNING | Split=train sample=averitec::train::2918 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:15:04,939 | ERROR | Split=train sample=averitec::train::2918 failed after 3 attempts
+2026-04-16 12:15:26,038 | WARNING | Split=train sample=averitec::train::2551 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:15:48,134 | WARNING | Split=train sample=averitec::train::2551 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:16:10,266 | WARNING | Split=train sample=averitec::train::2551 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:16:11,268 | ERROR | Split=train sample=averitec::train::2551 failed after 3 attempts
+2026-04-16 12:16:32,374 | WARNING | Split=train sample=averitec::train::1613 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:16:54,456 | WARNING | Split=train sample=averitec::train::1613 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:17:16,538 | WARNING | Split=train sample=averitec::train::1613 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:17:17,540 | ERROR | Split=train sample=averitec::train::1613 failed after 3 attempts
+2026-04-16 12:17:38,654 | WARNING | Split=train sample=averitec::train::1393 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:18:00,775 | WARNING | Split=train sample=averitec::train::1393 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:18:22,932 | WARNING | Split=train sample=averitec::train::1393 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:18:23,934 | ERROR | Split=train sample=averitec::train::1393 failed after 3 attempts
+2026-04-16 12:18:45,140 | WARNING | Split=train sample=averitec::train::1818 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:19:07,325 | WARNING | Split=train sample=averitec::train::1818 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:19:29,506 | WARNING | Split=train sample=averitec::train::1818 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:19:30,508 | ERROR | Split=train sample=averitec::train::1818 failed after 3 attempts
+2026-04-16 12:19:48,301 | INFO | Split=train sample=averitec::train::2015 processed (173)
+2026-04-16 12:20:09,506 | WARNING | Split=train sample=averitec::train::1916 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:20:31,669 | WARNING | Split=train sample=averitec::train::1916 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:20:53,825 | WARNING | Split=train sample=averitec::train::1916 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:20:54,827 | ERROR | Split=train sample=averitec::train::1916 failed after 3 attempts
+2026-04-16 12:21:16,002 | WARNING | Split=train sample=averitec::train::1462 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:21:38,110 | WARNING | Split=train sample=averitec::train::1462 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:22:00,278 | WARNING | Split=train sample=averitec::train::1462 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:22:01,280 | ERROR | Split=train sample=averitec::train::1462 failed after 3 attempts
+2026-04-16 12:22:22,444 | WARNING | Split=train sample=averitec::train::2210 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:22:44,616 | WARNING | Split=train sample=averitec::train::2210 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:23:06,795 | WARNING | Split=train sample=averitec::train::2210 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:23:07,797 | ERROR | Split=train sample=averitec::train::2210 failed after 3 attempts
+2026-04-16 12:23:28,954 | WARNING | Split=train sample=averitec::dev::190 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:23:50,904 | WARNING | Split=train sample=averitec::dev::190 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:24:12,838 | WARNING | Split=train sample=averitec::dev::190 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:24:13,840 | ERROR | Split=train sample=averitec::dev::190 failed after 3 attempts
+2026-04-16 12:24:34,765 | WARNING | Split=train sample=averitec::dev::175 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:24:56,676 | WARNING | Split=train sample=averitec::dev::175 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:25:18,828 | WARNING | Split=train sample=averitec::dev::175 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:25:19,830 | ERROR | Split=train sample=averitec::dev::175 failed after 3 attempts
+2026-04-16 12:25:40,965 | WARNING | Split=train sample=averitec::train::1855 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:26:03,102 | WARNING | Split=train sample=averitec::train::1855 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:26:25,180 | WARNING | Split=train sample=averitec::train::1855 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:26:26,182 | ERROR | Split=train sample=averitec::train::1855 failed after 3 attempts
+2026-04-16 12:26:46,118 | INFO | Split=train sample=averitec::train::2035 processed (180)
+2026-04-16 12:27:03,769 | INFO | Split=train sample=averitec::dev::222 processed (181)
+2026-04-16 12:27:24,979 | WARNING | Split=train sample=averitec::dev::359 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:27:47,208 | WARNING | Split=train sample=averitec::dev::359 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:28:09,415 | WARNING | Split=train sample=averitec::dev::359 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:28:10,417 | ERROR | Split=train sample=averitec::dev::359 failed after 3 attempts
+2026-04-16 12:28:31,569 | WARNING | Split=train sample=averitec::train::1132 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:28:52,881 | INFO | Split=train sample=averitec::train::1132 processed (183)
+2026-04-16 12:29:13,833 | WARNING | Split=train sample=averitec::train::1268 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:29:35,757 | WARNING | Split=train sample=averitec::train::1268 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:29:57,721 | WARNING | Split=train sample=averitec::train::1268 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:29:58,723 | ERROR | Split=train sample=averitec::train::1268 failed after 3 attempts
+2026-04-16 12:30:19,709 | WARNING | Split=train sample=averitec::train::890 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:30:41,750 | WARNING | Split=train sample=averitec::train::890 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:31:03,761 | WARNING | Split=train sample=averitec::train::890 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:31:04,762 | ERROR | Split=train sample=averitec::train::890 failed after 3 attempts
+2026-04-16 12:31:25,760 | WARNING | Split=train sample=averitec::train::2726 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:31:47,769 | WARNING | Split=train sample=averitec::train::2726 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:32:09,723 | WARNING | Split=train sample=averitec::train::2726 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:32:10,725 | ERROR | Split=train sample=averitec::train::2726 failed after 3 attempts
+2026-04-16 12:32:27,024 | INFO | Split=train sample=averitec::train::2309 processed (187)
+2026-04-16 12:32:47,942 | WARNING | Split=train sample=averitec::train::22 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:33:09,903 | WARNING | Split=train sample=averitec::train::22 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:33:31,855 | WARNING | Split=train sample=averitec::train::22 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:33:32,857 | ERROR | Split=train sample=averitec::train::22 failed after 3 attempts
+2026-04-16 12:33:53,821 | WARNING | Split=train sample=averitec::train::2676 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:34:15,818 | WARNING | Split=train sample=averitec::train::2676 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:34:37,807 | WARNING | Split=train sample=averitec::train::2676 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:34:38,809 | ERROR | Split=train sample=averitec::train::2676 failed after 3 attempts
+2026-04-16 12:34:59,718 | WARNING | Split=train sample=averitec::train::1434 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:35:17,450 | INFO | Split=train sample=averitec::train::1434 processed (190)
+2026-04-16 12:35:38,559 | WARNING | Split=train sample=averitec::dev::337 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:36:00,776 | WARNING | Split=train sample=averitec::dev::337 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:36:23,148 | WARNING | Split=train sample=averitec::dev::337 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:36:24,150 | ERROR | Split=train sample=averitec::dev::337 failed after 3 attempts
+2026-04-16 12:36:45,314 | WARNING | Split=train sample=averitec::dev::202 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:37:07,471 | WARNING | Split=train sample=averitec::dev::202 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:37:28,081 | INFO | Split=train sample=averitec::dev::202 processed (192)
+2026-04-16 12:37:49,131 | WARNING | Split=train sample=averitec::train::498 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:38:11,234 | WARNING | Split=train sample=averitec::train::498 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:38:33,351 | WARNING | Split=train sample=averitec::train::498 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:38:34,352 | ERROR | Split=train sample=averitec::train::498 failed after 3 attempts
+2026-04-16 12:38:55,481 | WARNING | Split=train sample=averitec::train::1766 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:39:17,613 | WARNING | Split=train sample=averitec::train::1766 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:39:39,679 | WARNING | Split=train sample=averitec::train::1766 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:39:40,681 | ERROR | Split=train sample=averitec::train::1766 failed after 3 attempts
+2026-04-16 12:40:01,899 | WARNING | Split=train sample=averitec::dev::151 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:40:24,165 | WARNING | Split=train sample=averitec::dev::151 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:40:46,488 | WARNING | Split=train sample=averitec::dev::151 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:40:47,490 | ERROR | Split=train sample=averitec::dev::151 failed after 3 attempts
+2026-04-16 12:41:08,778 | WARNING | Split=train sample=averitec::train::174 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:41:30,969 | WARNING | Split=train sample=averitec::train::174 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:41:50,866 | INFO | Split=train sample=averitec::train::174 processed (196)
+2026-04-16 12:42:12,039 | WARNING | Split=train sample=averitec::train::1099 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:42:34,274 | WARNING | Split=train sample=averitec::train::1099 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:42:56,500 | WARNING | Split=train sample=averitec::train::1099 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:42:57,502 | ERROR | Split=train sample=averitec::train::1099 failed after 3 attempts
+2026-04-16 12:43:18,756 | WARNING | Split=train sample=averitec::train::3059 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:43:40,934 | WARNING | Split=train sample=averitec::train::3059 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:43:58,766 | INFO | Split=train sample=averitec::train::3059 processed (198)
+2026-04-16 12:44:19,960 | WARNING | Split=train sample=averitec::dev::437 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:44:42,205 | WARNING | Split=train sample=averitec::dev::437 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:45:04,447 | WARNING | Split=train sample=averitec::dev::437 attempt=3 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:45:05,449 | ERROR | Split=train sample=averitec::dev::437 failed after 3 attempts
+2026-04-16 12:45:26,595 | WARNING | Split=train sample=averitec::train::2638 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:45:48,737 | WARNING | Split=train sample=averitec::train::2638 attempt=2 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:46:10,843 | INFO | Split=train sample=averitec::train::2638 processed (200)
+2026-04-16 12:46:10,843 | INFO | Split=train progress seen=200 processed=72 skipped=0 failed=128
+2026-04-16 12:46:31,107 | INFO | Split=train sample=averitec::train::428 processed (201)
+2026-04-16 12:46:52,255 | WARNING | Split=train sample=averitec::train::81 attempt=1 failed: Expecting value: line 1 column 1 (char 0)
+2026-04-16 12:47:14,409 | WARNING | Split=train sample=averitec::train::81 attempt=2 failed: Expecting value: line 1 column 1 (char 0)

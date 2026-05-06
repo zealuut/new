@@ -1,0 +1,53 @@
+{
+  "base_input_dir": "data/processed_rationales_averitec_decoupled_v1_api7b_full_binary_official",
+  "contradiction_input_dir": "data/processed_rationales_averitec_decoupled_verdictwrong_v1_api7b_full_binary_official",
+  "output_dir": "data/processed_rationales_averitec_hybrid_decoupled_verdictwrong_v1_api7b_full_binary_official",
+  "hybrid_strategy": "base_positive_unsupported + verdictwrong_contradiction",
+  "splits": {
+    "train": {
+      "base_samples": 2556,
+      "contradiction_source_samples": 2565,
+      "output_samples": 2556,
+      "contradiction_source_counts": {
+        "verdictwrong_focus": 2537,
+        "base_fallback": 19
+      },
+      "missing_contradiction_ids": 19,
+      "missing_contradiction_id_examples": [
+        "averitec::train::34",
+        "averitec::train::274",
+        "averitec::train::312",
+        "averitec::train::476",
+        "averitec::train::709",
+        "averitec::train::1505",
+        "averitec::train::1639",
+        "averitec::train::1721",
+        "averitec::train::1738",
+        "averitec::train::1917"
+      ]
+    },
+    "dev": {
+      "base_samples": 211,
+      "contradiction_source_samples": 213,
+      "output_samples": 211,
+      "contradiction_source_counts": {
+        "verdictwrong_focus": 211
+      },
+      "missing_contradiction_ids": 0,
+      "missing_contradiction_id_examples": []
+    },
+    "test": {
+      "base_samples": 212,
+      "contradiction_source_samples": 213,
+      "output_samples": 212,
+      "contradiction_source_counts": {
+        "verdictwrong_focus": 211,
+        "base_fallback": 1
+      },
+      "missing_contradiction_ids": 1,
+      "missing_contradiction_id_examples": [
+        "averitec::dev::395"
+      ]
+    }
+  }
+}

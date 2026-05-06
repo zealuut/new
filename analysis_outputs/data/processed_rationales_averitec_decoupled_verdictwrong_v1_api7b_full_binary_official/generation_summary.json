@@ -1,0 +1,29 @@
+{
+  "backend": "api",
+  "model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+  "generation_strategy": "decoupled_verdict_wrong_focus_v1",
+  "retries": 3,
+  "temperature": 0.5,
+  "request_timeout": 120,
+  "max_output_tokens": 256,
+  "splits": {
+    "train": {
+      "seen": 2591,
+      "processed": 2565,
+      "skipped_existing": 0,
+      "failed": 26
+    },
+    "dev": {
+      "seen": 213,
+      "processed": 213,
+      "skipped_existing": 0,
+      "failed": 0
+    },
+    "test": {
+      "seen": 214,
+      "processed": 213,
+      "skipped_existing": 0,
+      "failed": 1
+    }
+  }
+}

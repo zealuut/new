@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "source": "averitec",
+  "splits": {
+    "train": {
+      "num_records": 500,
+      "label_counts": {
+        "REFUTES": 250,
+        "SUPPORTS": 250
+      }
+    },
+    "dev": {
+      "num_records": 100,
+      "label_counts": {
+        "REFUTES": 50,
+        "SUPPORTS": 50
+      }
+    },
+    "test": {
+      "num_records": 100,
+      "label_counts": {
+        "REFUTES": 50,
+        "SUPPORTS": 50
+      }
+    }
+  }
+}

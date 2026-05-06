@@ -1,0 +1,47 @@
+{
+  "seed": 42,
+  "mode": "full",
+  "allowed_labels": [
+    "REFUTES",
+    "SUPPORTS"
+  ],
+  "max_per_split": null,
+  "splits": {
+    "train": {
+      "input_file": "train.jsonl",
+      "num_records": 161897,
+      "label_counts": {
+        "SUPPORTS": 114801,
+        "REFUTES": 47096
+      },
+      "mode_details": {
+        "sample_size": null,
+        "source_candidates": 161897
+      }
+    },
+    "dev": {
+      "input_file": "valid.jsonl",
+      "num_records": 9525,
+      "label_counts": {
+        "REFUTES": 4887,
+        "SUPPORTS": 4638
+      },
+      "mode_details": {
+        "sample_size": null,
+        "source_candidates": 9525
+      }
+    },
+    "test": {
+      "input_file": "test.jsonl",
+      "num_records": 9583,
+      "label_counts": {
+        "REFUTES": 4889,
+        "SUPPORTS": 4694
+      },
+      "mode_details": {
+        "sample_size": null,
+        "source_candidates": 9583
+      }
+    }
+  }
+}

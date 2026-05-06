@@ -1,0 +1,36 @@
+[2026-04-28 00:38:51] starting dataset: cfever
+Traceback (most recent call last):
+  File "/home/xyz/New project/scripts/preprocess_cfever.py", line 274, in <module>
+    main()
+  File "/home/xyz/New project/scripts/preprocess_cfever.py", line 204, in main
+    train_path, dev_path, test_path, wiki_dir = ensure_cfever_files(args.input_dir, args.download_if_missing)
+  File "/home/xyz/New project/scripts/preprocess_cfever.py", line 54, in ensure_cfever_files
+    download_url(CFEVER_TRAIN_URL, train_path)
+  File "/home/xyz/New project/src/data/external_data_utils.py", line 69, in download_url
+    with urllib.request.urlopen(url, timeout=120) as response:
+  File "/usr/lib/python3.10/urllib/request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+  File "/usr/lib/python3.10/urllib/request.py", line 519, in open
+    response = self._open(req, data)
+  File "/usr/lib/python3.10/urllib/request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "/usr/lib/python3.10/urllib/request.py", line 496, in _call_chain
+    result = func(*args)
+  File "/usr/lib/python3.10/urllib/request.py", line 1391, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+  File "/usr/lib/python3.10/urllib/request.py", line 1352, in do_open
+    r = h.getresponse()
+  File "/usr/lib/python3.10/http/client.py", line 1395, in getresponse
+    response.begin()
+  File "/usr/lib/python3.10/http/client.py", line 323, in begin
+    version, status, reason = self._read_status()
+  File "/usr/lib/python3.10/http/client.py", line 284, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+  File "/usr/lib/python3.10/socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+  File "/usr/lib/python3.10/ssl.py", line 1303, in recv_into
+    return self.read(nbytes, buffer)
+  File "/usr/lib/python3.10/ssl.py", line 1159, in read
+    return self._sslobj.read(len, buffer)
+TimeoutError: The read operation timed out
+[2026-04-28 00:40:51] finished dataset: cfever

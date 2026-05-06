@@ -1,0 +1,14 @@
+{
+  "method": "verifier_rerank",
+  "candidate_path": "outputs/averitec_gpu/pseudo_candidates/test.jsonl",
+  "output_path": "outputs/averitec_gpu/rerank/test_verifier.jsonl",
+  "num_samples": 100,
+  "seed": 42,
+  "batch_size": 16,
+  "verifier_run_dir": "outputs/verifier_runs/20260414_153528_roberta_averitec_candidate_gpu",
+  "selected_candidate_type_counts": {
+    "gold_like_positive": 93,
+    "contradiction_negative": 5,
+    "unsupported_negative": 2
+  }
+}

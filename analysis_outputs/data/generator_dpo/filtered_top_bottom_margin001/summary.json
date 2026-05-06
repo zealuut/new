@@ -1,0 +1,24 @@
+{
+  "output_dir": "data\\generator_dpo\\filtered_top_bottom_margin001",
+  "scorer_run_dir": "outputs\\verifier_runs\\20260322_192522_roberta_full_candidate",
+  "train_summary": {
+    "candidate_path": "outputs\\generator_candidates\\flan_t5_base_filtered_top1\\train_n4.jsonl",
+    "num_source_samples": 1000,
+    "num_output_pairs": 125,
+    "num_skipped_margin": 868,
+    "num_skipped_invalid": 0,
+    "num_skipped_wrong_chosen": 7,
+    "min_score_margin": 0.01,
+    "require_chosen_correct": true
+  },
+  "dev_summary": {
+    "candidate_path": "outputs\\generator_candidates\\flan_t5_base_filtered_top1\\dev_n4.jsonl",
+    "num_source_samples": 200,
+    "num_output_pairs": 19,
+    "num_skipped_margin": 181,
+    "num_skipped_invalid": 0,
+    "num_skipped_wrong_chosen": 0,
+    "min_score_margin": 0.01,
+    "require_chosen_correct": true
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "backend": "api",
+  "model": "Pro/deepseek-ai/DeepSeek-V3.2",
+  "generation_strategy": "decoupled_v1",
+  "retries": 3,
+  "request_timeout": 180,
+  "max_output_tokens": 256,
+  "splits": {
+    "train": {
+      "seen": 500,
+      "processed": 500,
+      "skipped_existing": 0,
+      "failed": 0
+    },
+    "dev": {
+      "seen": 100,
+      "processed": 100,
+      "skipped_existing": 0,
+      "failed": 0
+    },
+    "test": {
+      "seen": 100,
+      "processed": 100,
+      "skipped_existing": 0,
+      "failed": 0
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "dataset": "scifact",
+  "mode": "full",
+  "seed": 42,
+  "splits": {
+    "train": {
+      "num_records": 505,
+      "label_counts": {
+        "REFUTES": 173,
+        "SUPPORTS": 332
+      }
+    },
+    "dev": {
+      "num_records": 94,
+      "label_counts": {
+        "REFUTES": 33,
+        "SUPPORTS": 61
+      }
+    },
+    "test": {
+      "num_records": 94,
+      "label_counts": {
+        "REFUTES": 31,
+        "SUPPORTS": 63
+      }
+    }
+  },
+  "raw_files": {
+    "corpus": "data/scifact_raw/corpus.jsonl",
+    "train": "data/scifact_raw/claims_train.jsonl",
+    "dev": "data/scifact_raw/claims_dev.jsonl"
+  },
+  "notes": "Official SciFact train kept as train; official dev was split into local dev/test for a fully labeled pipeline run."
+}

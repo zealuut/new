@@ -1,0 +1,879 @@
+2026-04-26 22:21:25,688 | INFO | Split=train sample=averitec::train::0 valid=6 attempts=12 disagreement=False mode=no_label_disagreement processed (1)
+2026-04-26 22:21:52,476 | WARNING | sample=averitec::train::1 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-26 22:22:29,160 | INFO | Split=train sample=averitec::train::1 valid=3 attempts=16 disagreement=False mode=no_label_disagreement processed (2)
+2026-04-26 22:23:00,525 | INFO | Split=train sample=averitec::train::2 valid=6 attempts=10 disagreement=False mode=no_label_disagreement processed (3)
+2026-04-26 22:47:14,581 | INFO | Split=train sample=averitec::train::36 valid=3 attempts=16 disagreement=True mode=label_and_anchor_disagreement processed (25)
+2026-04-26 23:02:05,506 | WARNING | sample=averitec::train::54 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-26 23:06:29,366 | WARNING | sample=averitec::train::59 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-26 23:08:16,499 | WARNING | sample=averitec::train::60 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-26 23:09:12,379 | WARNING | sample=averitec::train::61 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-26 23:11:53,207 | INFO | Split=train sample=averitec::train::65 valid=2 attempts=16 disagreement=False mode=no_label_disagreement processed (50)
+2026-04-26 23:12:11,831 | WARNING | sample=averitec::train::66 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-26 23:18:35,901 | WARNING | sample=averitec::train::75 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-26 23:20:17,501 | WARNING | sample=averitec::train::77 stage=firstpass_multi attempt=1 failed: Missing keys: ['fact_sentence', 'verdict_sentence']
+2026-04-26 23:24:21,211 | WARNING | sample=averitec::train::80 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-26 23:27:04,989 | WARNING | sample=averitec::train::82 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-26 23:27:36,722 | WARNING | sample=averitec::train::83 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-26 23:29:18,024 | WARNING | sample=averitec::train::84 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label']
+2026-04-26 23:34:28,515 | WARNING | sample=averitec::train::91 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-26 23:35:38,908 | WARNING | sample=averitec::train::92 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-26 23:39:13,288 | INFO | Split=train sample=averitec::train::95 valid=1 attempts=16 disagreement=False mode=no_label_disagreement processed (75)
+2026-04-26 23:44:16,169 | WARNING | sample=averitec::train::102 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-26 23:45:25,412 | WARNING | sample=averitec::train::104 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-26 23:50:02,612 | WARNING | sample=averitec::train::108 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-26 23:53:38,017 | WARNING | sample=averitec::train::111 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-26 23:56:06,252 | WARNING | sample=averitec::train::114 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-26 23:56:19,675 | WARNING | sample=averitec::train::114 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 00:04:03,613 | WARNING | sample=averitec::train::120 stage=firstpass_multi attempt=1 failed: Missing keys: ['fact_sentence', 'verdict_sentence']
+2026-04-27 00:05:39,677 | WARNING | sample=averitec::train::122 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 00:06:49,606 | WARNING | sample=averitec::train::123 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 00:07:54,033 | INFO | Split=train sample=averitec::train::123 valid=4 attempts=16 disagreement=False mode=no_label_disagreement processed (100)
+2026-04-27 00:08:28,135 | WARNING | sample=averitec::train::124 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 00:09:50,636 | WARNING | sample=averitec::train::126 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 00:17:04,939 | WARNING | sample=averitec::train::133 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 00:22:47,342 | WARNING | sample=averitec::train::141 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 00:28:56,468 | WARNING | sample=averitec::train::150 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 00:28:56,469 | INFO | Split=train sample=averitec::train::150 valid=0 attempts=16 disagreement=False mode=no_label_disagreement processed (125)
+2026-04-27 00:32:26,522 | WARNING | sample=averitec::train::154 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 00:33:38,349 | WARNING | sample=averitec::train::155 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 00:48:19,667 | WARNING | sample=averitec::train::174 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label']
+2026-04-27 00:53:14,647 | WARNING | sample=averitec::train::178 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 00:53:48,027 | INFO | Split=train sample=averitec::train::178 valid=5 attempts=16 disagreement=False mode=no_label_disagreement processed (150)
+2026-04-27 00:55:49,140 | WARNING | sample=averitec::train::180 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 01:04:37,240 | WARNING | sample=averitec::train::186 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 01:10:46,059 | WARNING | sample=averitec::train::192 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 01:11:40,102 | WARNING | sample=averitec::train::192 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 01:15:35,043 | WARNING | sample=averitec::train::198 stage=firstpass_multi attempt=1 failed: Missing keys: ['fact_anchor']
+2026-04-27 01:16:25,711 | WARNING | sample=averitec::train::199 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 01:23:44,721 | INFO | Split=train sample=averitec::train::205 valid=4 attempts=16 disagreement=False mode=no_label_disagreement processed (175)
+2026-04-27 01:28:11,058 | WARNING | sample=averitec::train::209 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 01:33:56,399 | WARNING | sample=averitec::train::215 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 01:34:05,243 | WARNING | sample=averitec::train::215 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 01:35:16,778 | WARNING | sample=averitec::train::216 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 01:35:32,484 | WARNING | sample=averitec::train::216 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 01:36:03,197 | WARNING | sample=averitec::train::216 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 01:36:19,715 | WARNING | sample=averitec::train::216 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 01:36:36,458 | WARNING | sample=averitec::train::216 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 01:38:13,223 | WARNING | sample=averitec::train::218 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 01:39:00,757 | WARNING | sample=averitec::train::219 stage=firstpass_multi attempt=1 failed: Missing keys: ['fact_sentence', 'verdict_sentence']
+2026-04-27 01:43:48,195 | WARNING | sample=averitec::train::223 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 01:46:06,647 | WARNING | sample=averitec::train::226 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 01:46:54,042 | WARNING | sample=averitec::train::227 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 01:50:20,371 | INFO | Split=train sample=averitec::train::230 valid=1 attempts=16 disagreement=False mode=no_label_disagreement processed (200)
+2026-04-27 01:52:27,793 | WARNING | sample=averitec::train::232 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 01:55:26,133 | WARNING | sample=averitec::train::234 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 01:59:08,931 | WARNING | sample=averitec::train::239 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 02:02:02,887 | WARNING | sample=averitec::train::242 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 02:06:16,307 | WARNING | sample=averitec::train::248 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 02:07:57,550 | WARNING | sample=averitec::train::251 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 02:10:47,202 | WARNING | sample=averitec::train::254 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 02:14:07,982 | WARNING | sample=averitec::train::259 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 02:17:43,171 | INFO | Split=train sample=averitec::train::262 valid=6 attempts=13 disagreement=False mode=no_label_disagreement processed (225)
+2026-04-27 02:18:23,508 | WARNING | sample=averitec::train::263 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 02:21:52,177 | WARNING | sample=averitec::train::268 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 02:24:52,794 | WARNING | sample=averitec::train::271 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 02:26:24,401 | WARNING | sample=averitec::train::272 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 02:33:20,513 | WARNING | sample=averitec::train::279 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 02:48:30,981 | INFO | Split=train sample=averitec::train::291 valid=0 attempts=16 disagreement=False mode=no_label_disagreement processed (250)
+2026-04-27 02:49:02,172 | WARNING | sample=averitec::train::292 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 02:49:12,977 | WARNING | sample=averitec::train::292 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 02:51:37,551 | WARNING | sample=averitec::train::293 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 02:56:02,708 | WARNING | sample=averitec::train::298 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 02:56:05,839 | WARNING | sample=averitec::train::298 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 03:11:43,823 | WARNING | sample=averitec::train::306 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 03:13:51,835 | WARNING | sample=averitec::train::307 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 03:22:01,223 | WARNING | sample=averitec::train::314 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 03:24:10,459 | INFO | Split=train sample=averitec::train::316 valid=6 attempts=15 disagreement=False mode=no_label_disagreement processed (275)
+2026-04-27 03:30:57,240 | WARNING | sample=averitec::train::323 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 03:37:04,716 | WARNING | sample=averitec::train::332 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 03:38:17,896 | WARNING | sample=averitec::train::333 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 03:39:06,650 | WARNING | sample=averitec::train::334 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 03:39:49,859 | WARNING | sample=averitec::train::334 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 03:39:54,003 | WARNING | sample=averitec::train::334 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 03:47:13,121 | INFO | Split=train sample=averitec::train::345 valid=0 attempts=16 disagreement=False mode=no_label_disagreement processed (300)
+2026-04-27 03:49:11,845 | WARNING | sample=averitec::train::348 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 03:52:13,560 | WARNING | sample=averitec::train::354 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 03:52:37,161 | WARNING | sample=averitec::train::354 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 03:53:33,741 | WARNING | sample=averitec::train::355 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 03:57:15,071 | WARNING | sample=averitec::train::360 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 04:11:52,646 | WARNING | sample=averitec::train::380 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 04:12:27,105 | INFO | Split=train sample=averitec::train::380 valid=2 attempts=16 disagreement=False mode=no_label_disagreement processed (325)
+2026-04-27 04:24:24,200 | WARNING | sample=averitec::train::393 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 04:24:26,953 | WARNING | sample=averitec::train::394 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label']
+2026-04-27 04:25:24,075 | WARNING | sample=averitec::train::395 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 04:29:33,083 | WARNING | sample=averitec::train::399 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 04:31:18,619 | WARNING | sample=averitec::train::401 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 04:35:53,767 | WARNING | sample=averitec::train::405 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 04:38:07,294 | INFO | Split=train sample=averitec::train::406 valid=2 attempts=16 disagreement=False mode=no_label_disagreement processed (350)
+2026-04-27 04:42:54,961 | WARNING | sample=averitec::train::412 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 04:44:37,170 | WARNING | sample=averitec::train::414 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 04:46:37,319 | WARNING | sample=averitec::train::416 stage=firstpass_multi attempt=1 failed: Missing keys: ['verdict_sentence']
+2026-04-27 04:47:20,735 | WARNING | sample=averitec::train::416 stage=firstpass_multi attempt=1 failed: Missing keys: ['verdict_sentence']
+2026-04-27 04:47:59,182 | WARNING | sample=averitec::train::417 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 04:55:38,884 | WARNING | sample=averitec::train::425 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 05:01:42,952 | INFO | Split=train sample=averitec::train::432 valid=6 attempts=11 disagreement=False mode=no_label_disagreement processed (375)
+2026-04-27 05:02:28,248 | WARNING | sample=averitec::train::435 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 05:04:09,117 | WARNING | sample=averitec::train::437 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 05:04:33,764 | WARNING | sample=averitec::train::437 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 05:09:04,814 | WARNING | sample=averitec::train::443 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 05:11:27,271 | WARNING | sample=averitec::train::446 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 05:22:37,913 | INFO | Split=train sample=averitec::train::461 valid=6 attempts=9 disagreement=False mode=no_label_disagreement processed (400)
+2026-04-27 05:27:46,972 | WARNING | sample=averitec::train::467 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 05:27:58,283 | WARNING | sample=averitec::train::467 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 05:30:42,549 | WARNING | sample=averitec::train::472 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 05:40:45,140 | WARNING | sample=averitec::train::481 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 05:41:00,415 | WARNING | sample=averitec::train::481 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 05:41:05,009 | WARNING | sample=averitec::train::482 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 05:41:33,310 | WARNING | sample=averitec::train::482 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 05:43:03,664 | WARNING | sample=averitec::train::483 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 05:46:20,642 | INFO | Split=train sample=averitec::train::487 valid=5 attempts=16 disagreement=False mode=no_label_disagreement processed (425)
+2026-04-27 05:49:09,532 | WARNING | sample=averitec::train::490 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 05:51:07,287 | WARNING | sample=averitec::train::494 stage=firstpass_multi attempt=1 failed: Missing keys: ['fact_sentence', 'verdict_sentence']
+2026-04-27 05:51:39,049 | WARNING | sample=averitec::train::494 stage=firstpass_multi attempt=1 failed: Missing keys: ['fact_sentence', 'verdict_sentence']
+2026-04-27 05:54:40,156 | WARNING | sample=averitec::train::502 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 05:54:51,784 | WARNING | sample=averitec::train::502 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 05:55:08,880 | WARNING | sample=averitec::train::502 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 05:55:59,749 | WARNING | sample=averitec::train::503 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 06:01:45,193 | WARNING | sample=averitec::train::509 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 06:07:07,696 | INFO | Split=train sample=averitec::train::517 valid=0 attempts=16 disagreement=False mode=no_label_disagreement processed (450)
+2026-04-27 06:07:19,856 | WARNING | sample=averitec::train::518 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 06:08:08,511 | WARNING | sample=averitec::train::518 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 06:10:49,312 | WARNING | sample=averitec::train::523 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 06:13:15,764 | WARNING | sample=averitec::train::526 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 06:16:00,970 | WARNING | sample=averitec::train::529 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 06:16:36,427 | WARNING | sample=averitec::train::530 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 06:21:23,719 | WARNING | sample=averitec::train::537 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 06:30:14,228 | INFO | Split=train sample=averitec::train::547 valid=2 attempts=16 disagreement=False mode=no_label_disagreement processed (475)
+2026-04-27 06:32:47,045 | WARNING | sample=averitec::train::552 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 06:39:26,965 | WARNING | sample=averitec::train::558 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 06:41:12,194 | WARNING | sample=averitec::train::561 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 06:42:00,000 | WARNING | sample=averitec::train::562 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 06:53:54,808 | INFO | Split=train sample=averitec::train::576 valid=6 attempts=6 disagreement=False mode=no_label_disagreement processed (500)
+2026-04-27 06:54:16,159 | WARNING | sample=averitec::train::578 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 06:58:19,307 | WARNING | sample=averitec::train::584 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 07:01:11,745 | WARNING | sample=averitec::train::588 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 07:02:26,567 | WARNING | sample=averitec::train::589 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 07:16:52,664 | WARNING | sample=averitec::train::596 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 07:27:20,701 | INFO | Split=train sample=averitec::train::606 valid=6 attempts=12 disagreement=False mode=no_label_disagreement processed (525)
+2026-04-27 07:30:00,239 | WARNING | sample=averitec::train::611 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 07:38:40,156 | WARNING | sample=averitec::train::617 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 07:43:54,240 | WARNING | sample=averitec::train::623 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 07:47:31,057 | WARNING | sample=averitec::train::627 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 07:49:25,773 | WARNING | sample=averitec::train::628 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 07:50:34,600 | WARNING | sample=averitec::train::629 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 07:57:04,474 | INFO | Split=train sample=averitec::train::635 valid=1 attempts=16 disagreement=False mode=no_label_disagreement processed (550)
+2026-04-27 07:58:27,647 | WARNING | sample=averitec::train::637 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 07:58:53,083 | WARNING | sample=averitec::train::637 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 07:59:12,497 | WARNING | sample=averitec::train::637 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 07:59:31,400 | WARNING | sample=averitec::train::637 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 08:01:09,649 | WARNING | sample=averitec::train::638 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 08:04:54,077 | WARNING | sample=averitec::train::642 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 08:07:58,689 | WARNING | sample=averitec::train::644 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 08:08:23,109 | WARNING | sample=averitec::train::644 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 08:08:29,781 | WARNING | sample=averitec::train::644 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 08:18:55,471 | WARNING | sample=averitec::train::654 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 08:24:05,914 | WARNING | sample=averitec::train::658 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 08:28:13,431 | INFO | Split=train sample=averitec::train::661 valid=5 attempts=16 disagreement=True mode=label_and_anchor_disagreement processed (575)
+2026-04-27 08:38:13,746 | WARNING | sample=averitec::train::670 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 08:39:26,525 | WARNING | sample=averitec::train::671 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 08:46:28,782 | WARNING | sample=averitec::train::677 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 08:51:12,669 | WARNING | sample=averitec::train::683 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 08:52:20,561 | WARNING | sample=averitec::train::684 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 08:54:26,155 | WARNING | sample=averitec::train::685 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 08:57:09,596 | INFO | Split=train sample=averitec::train::688 valid=0 attempts=16 disagreement=False mode=no_label_disagreement processed (600)
+2026-04-27 09:05:38,201 | WARNING | sample=averitec::train::695 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 09:06:50,636 | WARNING | sample=averitec::train::697 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 09:13:17,607 | WARNING | sample=averitec::train::705 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 09:14:34,227 | WARNING | sample=averitec::train::707 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 09:17:31,160 | WARNING | sample=averitec::train::708 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 09:33:33,404 | INFO | Split=train sample=averitec::train::717 valid=1 attempts=16 disagreement=False mode=no_label_disagreement processed (625)
+2026-04-27 09:34:36,161 | WARNING | sample=averitec::train::718 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 09:50:11,893 | WARNING | sample=averitec::train::734 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 09:52:04,385 | WARNING | sample=averitec::train::736 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 09:59:38,987 | WARNING | sample=averitec::train::743 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 10:00:48,110 | INFO | Split=train sample=averitec::train::743 valid=5 attempts=16 disagreement=True mode=label_and_anchor_disagreement processed (650)
+2026-04-27 10:00:51,706 | WARNING | sample=averitec::train::744 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 10:03:33,480 | WARNING | sample=averitec::train::747 stage=firstpass_multi attempt=1 failed: Missing keys: ['fact_sentence', 'verdict_sentence']
+2026-04-27 10:10:09,258 | WARNING | sample=averitec::train::756 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 10:30:52,506 | INFO | Split=train sample=averitec::train::772 valid=6 attempts=8 disagreement=False mode=no_label_disagreement processed (675)
+2026-04-27 10:41:17,173 | WARNING | sample=averitec::train::782 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 10:42:08,743 | WARNING | sample=averitec::train::783 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 10:43:42,856 | WARNING | sample=averitec::train::787 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 10:44:22,723 | WARNING | sample=averitec::train::787 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 10:46:49,196 | WARNING | sample=averitec::train::790 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 10:48:23,118 | WARNING | sample=averitec::train::791 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 10:50:08,408 | WARNING | sample=averitec::train::793 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 10:51:48,142 | WARNING | sample=averitec::train::795 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 10:59:51,464 | INFO | Split=train sample=averitec::train::802 valid=3 attempts=16 disagreement=False mode=no_label_disagreement processed (700)
+2026-04-27 11:05:48,762 | WARNING | sample=averitec::train::808 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 11:06:31,054 | WARNING | sample=averitec::train::809 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 11:06:42,653 | WARNING | sample=averitec::train::809 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 11:10:06,126 | WARNING | sample=averitec::train::812 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 11:15:44,565 | WARNING | sample=averitec::train::819 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 11:22:54,467 | INFO | Split=train sample=averitec::train::830 valid=6 attempts=11 disagreement=True mode=label_and_anchor_disagreement processed (725)
+2026-04-27 11:37:20,701 | WARNING | sample=averitec::train::846 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 11:48:17,511 | WARNING | sample=averitec::train::855 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 11:54:25,453 | INFO | Split=train sample=averitec::train::859 valid=6 attempts=9 disagreement=True mode=label_and_anchor_disagreement processed (750)
+2026-04-27 11:55:00,794 | WARNING | sample=averitec::train::860 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 11:56:30,929 | WARNING | sample=averitec::train::862 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 11:58:06,250 | WARNING | sample=averitec::train::862 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 12:06:40,450 | WARNING | sample=averitec::train::870 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 12:12:55,367 | WARNING | sample=averitec::train::876 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 12:21:26,575 | INFO | Split=train sample=averitec::train::885 valid=5 attempts=16 disagreement=False mode=no_label_disagreement processed (775)
+2026-04-27 12:27:20,020 | WARNING | sample=averitec::train::891 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label']
+2026-04-27 12:42:24,835 | WARNING | sample=averitec::train::900 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 12:43:53,289 | WARNING | sample=averitec::train::901 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 12:45:52,445 | WARNING | sample=averitec::train::904 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 12:46:27,999 | WARNING | sample=averitec::train::904 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 12:46:42,029 | WARNING | sample=averitec::train::905 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 12:46:56,320 | WARNING | sample=averitec::train::905 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 12:47:16,712 | WARNING | sample=averitec::train::905 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 12:48:13,067 | WARNING | sample=averitec::train::906 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 12:48:16,701 | WARNING | sample=averitec::train::906 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 12:48:26,260 | WARNING | sample=averitec::train::906 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 12:48:44,160 | WARNING | sample=averitec::train::906 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 12:55:27,936 | INFO | Split=train sample=averitec::train::913 valid=6 attempts=10 disagreement=True mode=label_and_anchor_disagreement processed (800)
+2026-04-27 13:05:58,110 | WARNING | sample=averitec::train::924 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 13:10:37,229 | WARNING | sample=averitec::train::928 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 13:12:17,853 | WARNING | sample=averitec::train::931 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 13:14:25,711 | WARNING | sample=averitec::train::933 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 13:14:41,123 | WARNING | sample=averitec::train::933 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 13:19:47,549 | WARNING | sample=averitec::train::938 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 13:20:14,447 | WARNING | sample=averitec::train::940 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 13:22:10,272 | INFO | Split=train sample=averitec::train::941 valid=1 attempts=16 disagreement=False mode=no_label_disagreement processed (825)
+2026-04-27 13:24:39,825 | WARNING | sample=averitec::train::944 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 13:25:04,513 | WARNING | sample=averitec::train::944 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 13:28:13,705 | WARNING | sample=averitec::train::948 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 13:29:16,397 | WARNING | sample=averitec::train::949 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 13:37:58,261 | WARNING | sample=averitec::train::957 stage=firstpass_multi attempt=1 failed: Missing keys: ['fact_sentence', 'verdict_sentence']
+2026-04-27 13:38:08,388 | WARNING | sample=averitec::train::957 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 13:45:19,475 | WARNING | sample=averitec::train::966 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 13:46:03,163 | WARNING | sample=averitec::train::967 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 13:49:03,181 | INFO | Split=train sample=averitec::train::969 valid=0 attempts=16 disagreement=False mode=no_label_disagreement processed (850)
+2026-04-27 14:05:24,716 | WARNING | sample=averitec::train::978 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 14:09:28,228 | WARNING | sample=averitec::train::982 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 14:17:23,696 | WARNING | sample=averitec::train::990 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 14:24:35,540 | INFO | Split=train sample=averitec::train::999 valid=5 attempts=16 disagreement=False mode=no_label_disagreement processed (875)
+2026-04-27 14:27:12,990 | WARNING | sample=averitec::train::1004 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 14:29:30,837 | WARNING | sample=averitec::train::1007 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 14:31:43,374 | WARNING | sample=averitec::train::1011 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 14:44:58,997 | WARNING | sample=averitec::train::1026 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 14:45:47,831 | INFO | Split=train sample=averitec::train::1027 valid=6 attempts=9 disagreement=True mode=label_and_anchor_disagreement processed (900)
+2026-04-27 14:47:38,877 | WARNING | sample=averitec::train::1031 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 14:54:31,786 | WARNING | sample=averitec::train::1037 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 15:02:35,508 | WARNING | sample=averitec::train::1043 stage=firstpass_multi attempt=1 failed: <urlopen error [Errno 113] No route to host>
+2026-04-27 15:02:45,518 | WARNING | sample=averitec::train::1043 stage=firstpass_multi attempt=1 failed: <urlopen error [Errno -3] Temporary failure in name resolution>
+2026-04-27 15:06:49,764 | WARNING | sample=averitec::train::1049 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 15:07:06,934 | WARNING | sample=averitec::train::1049 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 15:09:51,716 | INFO | Split=train sample=averitec::train::1054 valid=3 attempts=16 disagreement=False mode=no_label_disagreement processed (925)
+2026-04-27 15:10:24,422 | WARNING | sample=averitec::train::1055 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 15:11:44,908 | WARNING | sample=averitec::train::1057 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 15:12:15,454 | WARNING | sample=averitec::train::1058 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 15:12:30,711 | WARNING | sample=averitec::train::1058 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 15:35:54,594 | WARNING | sample=averitec::train::1081 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 15:36:23,421 | INFO | Split=train sample=averitec::train::1081 valid=1 attempts=16 disagreement=False mode=no_label_disagreement processed (950)
+2026-04-27 15:40:05,889 | WARNING | sample=averitec::train::1086 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 15:49:57,439 | WARNING | sample=averitec::train::1094 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 15:55:50,991 | WARNING | sample=averitec::train::1098 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 15:59:23,026 | WARNING | sample=averitec::train::1101 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 16:00:09,249 | WARNING | sample=averitec::train::1101 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 16:06:29,198 | WARNING | sample=averitec::train::1109 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 16:07:50,969 | INFO | Split=train sample=averitec::train::1110 valid=0 attempts=16 disagreement=False mode=no_label_disagreement processed (975)
+2026-04-27 16:09:20,209 | WARNING | sample=averitec::train::1112 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 16:12:16,857 | WARNING | sample=averitec::train::1113 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 16:17:08,501 | WARNING | sample=averitec::train::1119 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 16:30:55,035 | WARNING | sample=averitec::train::1129 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 16:36:46,137 | WARNING | sample=averitec::train::1137 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 16:41:11,563 | INFO | Split=train sample=averitec::train::1141 valid=1 attempts=16 disagreement=False mode=no_label_disagreement processed (1000)
+2026-04-27 16:52:22,064 | WARNING | sample=averitec::train::1157 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 16:56:43,740 | WARNING | sample=averitec::train::1159 stage=firstpass_multi attempt=1 failed: Missing keys: ['fact_sentence', 'verdict_sentence']
+2026-04-27 16:57:00,452 | WARNING | sample=averitec::train::1159 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 16:57:42,223 | WARNING | sample=averitec::train::1160 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 17:03:46,825 | WARNING | sample=averitec::train::1165 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 17:09:15,024 | WARNING | sample=averitec::train::1169 stage=firstpass_multi attempt=1 failed: Missing keys: ['fact_sentence', 'verdict_sentence']
+2026-04-27 17:09:23,186 | INFO | Split=train sample=averitec::train::1169 valid=4 attempts=16 disagreement=False mode=no_label_disagreement processed (1025)
+2026-04-27 17:15:19,756 | WARNING | sample=averitec::train::1175 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 17:27:12,542 | WARNING | sample=averitec::train::1189 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 17:30:57,409 | WARNING | sample=averitec::train::1192 stage=firstpass_multi attempt=1 failed: Missing keys: ['fact_sentence', 'verdict_sentence']
+2026-04-27 17:36:41,050 | INFO | Split=train sample=averitec::train::1197 valid=5 attempts=16 disagreement=True mode=label_and_anchor_disagreement processed (1050)
+2026-04-27 17:42:05,577 | WARNING | sample=averitec::train::1203 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 17:48:34,369 | WARNING | sample=averitec::train::1213 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 17:54:47,067 | WARNING | sample=averitec::train::1227 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 17:54:55,269 | WARNING | sample=averitec::train::1227 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 17:55:43,492 | WARNING | sample=averitec::train::1228 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 17:55:50,734 | WARNING | sample=averitec::train::1228 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 18:01:42,770 | INFO | Split=train sample=averitec::train::1232 valid=6 attempts=15 disagreement=True mode=label_and_anchor_disagreement processed (1075)
+2026-04-27 18:06:12,002 | WARNING | sample=averitec::train::1237 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 18:12:38,949 | WARNING | sample=averitec::train::1243 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 18:13:01,137 | WARNING | sample=averitec::train::1245 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 18:13:54,346 | WARNING | sample=averitec::train::1246 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 18:17:11,463 | WARNING | sample=averitec::train::1251 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 18:17:45,935 | WARNING | sample=averitec::train::1253 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 18:18:38,798 | WARNING | sample=averitec::train::1253 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 18:22:18,964 | WARNING | sample=averitec::train::1259 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 18:27:38,258 | INFO | Split=train sample=averitec::train::1263 valid=0 attempts=16 disagreement=False mode=no_label_disagreement processed (1100)
+2026-04-27 18:51:09,018 | WARNING | sample=averitec::train::1282 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 18:59:54,173 | INFO | Split=train sample=averitec::train::1288 valid=5 attempts=16 disagreement=False mode=no_label_disagreement processed (1125)
+2026-04-27 19:23:32,217 | WARNING | sample=averitec::train::1309 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 19:28:33,105 | WARNING | sample=averitec::train::1315 stage=firstpass_multi attempt=1 failed: HTTP Error 500: Internal Server Error
+2026-04-27 19:28:36,155 | INFO | Split=train sample=averitec::train::1315 valid=1 attempts=16 disagreement=False mode=no_label_disagreement processed (1150)
+2026-04-27 19:28:41,018 | WARNING | sample=averitec::train::1316 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 19:29:57,011 | WARNING | sample=averitec::train::1317 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 19:30:53,060 | WARNING | sample=averitec::train::1319 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 19:31:04,726 | WARNING | sample=averitec::train::1319 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 19:33:56,482 | WARNING | sample=averitec::train::1323 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 19:37:03,315 | WARNING | sample=averitec::train::1328 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 19:39:28,603 | WARNING | sample=averitec::train::1331 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 19:41:22,415 | WARNING | sample=averitec::train::1334 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 19:42:55,841 | WARNING | sample=averitec::train::1335 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 19:43:02,618 | WARNING | sample=averitec::train::1335 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 19:43:30,307 | WARNING | sample=averitec::train::1336 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 19:44:10,312 | WARNING | sample=averitec::train::1336 stage=firstpass_multi attempt=1 failed: Missing keys: ['verdict_sentence']
+2026-04-27 19:47:35,346 | INFO | Split=train sample=averitec::train::1344 valid=6 attempts=16 disagreement=False mode=no_label_disagreement processed (1175)
+2026-04-27 19:49:59,521 | WARNING | sample=averitec::train::1348 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 19:51:53,995 | WARNING | sample=averitec::train::1350 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 19:52:50,165 | WARNING | sample=averitec::train::1350 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 20:02:47,855 | WARNING | sample=averitec::train::1369 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 20:04:40,209 | WARNING | sample=averitec::train::1373 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 20:04:51,312 | WARNING | sample=averitec::train::1373 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 20:08:52,252 | INFO | Split=train sample=averitec::train::1380 valid=6 attempts=12 disagreement=False mode=no_label_disagreement processed (1200)
+2026-04-27 20:14:00,738 | WARNING | sample=averitec::train::1387 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 20:16:46,540 | WARNING | sample=averitec::train::1391 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 20:19:16,780 | WARNING | sample=averitec::train::1398 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 20:20:18,420 | WARNING | sample=averitec::train::1401 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 20:23:04,494 | WARNING | sample=averitec::train::1406 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 20:24:23,680 | WARNING | sample=averitec::train::1411 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 20:24:46,137 | INFO | Split=train sample=averitec::train::1411 valid=4 attempts=16 disagreement=False mode=no_label_disagreement processed (1225)
+2026-04-27 20:33:29,258 | WARNING | sample=averitec::train::1419 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 20:38:27,318 | WARNING | sample=averitec::train::1421 stage=firstpass_multi attempt=1 failed: The read operation timed out
+2026-04-27 20:40:27,649 | WARNING | sample=averitec::train::1421 stage=firstpass_multi attempt=1 failed: The read operation timed out
+2026-04-27 20:42:44,475 | WARNING | sample=averitec::train::1421 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 20:43:30,683 | WARNING | sample=averitec::train::1422 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 20:43:50,979 | WARNING | sample=averitec::train::1424 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 20:43:54,808 | WARNING | sample=averitec::train::1424 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 20:44:47,015 | WARNING | sample=averitec::train::1425 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 20:51:09,140 | WARNING | sample=averitec::train::1436 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 20:54:18,500 | INFO | Split=train sample=averitec::train::1443 valid=1 attempts=16 disagreement=False mode=no_label_disagreement processed (1250)
+2026-04-27 20:54:36,332 | WARNING | sample=averitec::train::1444 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 20:54:48,927 | WARNING | sample=averitec::train::1444 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 20:59:07,225 | WARNING | sample=averitec::train::1451 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 21:01:19,584 | WARNING | sample=averitec::train::1455 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 21:06:38,581 | WARNING | sample=averitec::train::1462 stage=firstpass_multi attempt=1 failed: HTTP Error 500: Internal Server Error
+2026-04-27 21:11:37,781 | WARNING | sample=averitec::train::1470 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 21:12:40,134 | INFO | Split=train sample=averitec::train::1470 valid=0 attempts=16 disagreement=False mode=no_label_disagreement processed (1275)
+2026-04-27 21:19:46,897 | WARNING | sample=averitec::train::1480 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 21:37:39,623 | WARNING | sample=averitec::train::1499 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 21:38:41,765 | INFO | Split=train sample=averitec::train::1502 valid=2 attempts=16 disagreement=False mode=no_label_disagreement processed (1300)
+2026-04-27 21:41:49,070 | WARNING | sample=averitec::train::1505 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 21:45:19,119 | WARNING | sample=averitec::train::1512 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 21:46:45,851 | WARNING | sample=averitec::train::1516 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 21:51:50,654 | WARNING | sample=averitec::train::1523 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 21:54:22,681 | WARNING | sample=averitec::train::1527 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 22:00:42,243 | INFO | Split=train sample=averitec::train::1535 valid=4 attempts=16 disagreement=False mode=no_label_disagreement processed (1325)
+2026-04-27 22:08:59,033 | WARNING | sample=averitec::train::1545 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 22:11:52,344 | WARNING | sample=averitec::train::1546 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 22:24:33,059 | WARNING | sample=averitec::train::1558 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 22:26:18,715 | WARNING | sample=averitec::train::1561 stage=firstpass_multi attempt=1 failed: Missing keys: ['verdict_sentence']
+2026-04-27 22:27:08,427 | INFO | Split=train sample=averitec::train::1562 valid=1 attempts=16 disagreement=False mode=no_label_disagreement processed (1350)
+2026-04-27 22:41:06,453 | WARNING | sample=averitec::train::1582 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 22:44:37,693 | WARNING | sample=averitec::train::1586 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 22:46:24,199 | WARNING | sample=averitec::train::1587 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 22:46:30,271 | WARNING | sample=averitec::train::1587 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 22:47:17,570 | WARNING | sample=averitec::train::1588 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 22:48:16,164 | WARNING | sample=averitec::train::1589 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 22:50:37,749 | INFO | Split=train sample=averitec::train::1590 valid=0 attempts=16 disagreement=False mode=no_label_disagreement processed (1375)
+2026-04-27 22:51:37,700 | WARNING | sample=averitec::train::1592 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 22:51:50,425 | WARNING | sample=averitec::train::1592 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 22:51:57,145 | WARNING | sample=averitec::train::1592 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 22:52:59,324 | WARNING | sample=averitec::train::1594 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 22:53:05,152 | WARNING | sample=averitec::train::1594 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 22:54:08,877 | WARNING | sample=averitec::train::1595 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 22:56:38,559 | WARNING | sample=averitec::train::1599 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 23:11:52,390 | INFO | Split=train sample=averitec::train::1615 valid=2 attempts=16 disagreement=False mode=no_label_disagreement processed (1400)
+2026-04-27 23:12:40,518 | WARNING | sample=averitec::train::1617 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 23:13:29,952 | WARNING | sample=averitec::train::1618 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 23:15:31,278 | WARNING | sample=averitec::train::1620 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 23:17:18,584 | WARNING | sample=averitec::train::1628 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 23:22:23,780 | WARNING | sample=averitec::train::1642 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 23:22:35,317 | WARNING | sample=averitec::train::1642 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 23:28:44,099 | INFO | Split=train sample=averitec::train::1657 valid=4 attempts=16 disagreement=False mode=no_label_disagreement processed (1425)
+2026-04-27 23:29:31,878 | WARNING | sample=averitec::train::1658 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 23:34:44,934 | WARNING | sample=averitec::train::1665 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 23:45:18,466 | WARNING | sample=averitec::train::1687 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 23:45:56,845 | WARNING | sample=averitec::train::1688 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 23:46:07,811 | WARNING | sample=averitec::train::1688 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 23:48:03,206 | INFO | Split=train sample=averitec::train::1689 valid=3 attempts=16 disagreement=False mode=no_label_disagreement processed (1450)
+2026-04-27 23:54:07,162 | WARNING | sample=averitec::train::1700 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-27 23:55:36,658 | WARNING | sample=averitec::train::1704 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-27 23:58:46,224 | WARNING | sample=averitec::train::1710 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 00:00:10,515 | WARNING | sample=averitec::train::1711 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 00:01:46,204 | WARNING | sample=averitec::train::1713 stage=firstpass_multi attempt=1 failed: Missing keys: ['fact_sentence', 'verdict_sentence']
+2026-04-28 00:07:58,613 | WARNING | sample=averitec::train::1721 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 00:08:37,517 | WARNING | sample=averitec::train::1722 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 00:09:22,473 | INFO | Split=train sample=averitec::train::1724 valid=3 attempts=16 disagreement=False mode=no_label_disagreement processed (1475)
+2026-04-28 00:10:23,998 | WARNING | sample=averitec::train::1726 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 00:12:50,727 | WARNING | sample=averitec::train::1728 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 00:13:37,944 | WARNING | sample=averitec::train::1729 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 00:16:00,952 | WARNING | sample=averitec::train::1732 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 00:19:46,033 | WARNING | sample=averitec::train::1738 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 00:22:41,748 | WARNING | sample=averitec::train::1741 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 00:29:03,435 | INFO | Split=train sample=averitec::train::1750 valid=0 attempts=16 disagreement=False mode=no_label_disagreement processed (1500)
+2026-04-28 00:43:35,616 | WARNING | sample=averitec::train::1769 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 00:45:20,172 | WARNING | sample=averitec::train::1770 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 00:47:32,881 | WARNING | sample=averitec::train::1773 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 00:47:55,613 | WARNING | sample=averitec::train::1773 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 00:52:03,186 | WARNING | sample=averitec::train::1779 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 00:52:15,740 | INFO | Split=train sample=averitec::train::1779 valid=3 attempts=16 disagreement=False mode=no_label_disagreement processed (1525)
+2026-04-28 00:52:22,839 | WARNING | sample=averitec::train::1780 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 00:53:08,215 | WARNING | sample=averitec::train::1781 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 00:53:15,794 | WARNING | sample=averitec::train::1781 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 00:57:26,899 | WARNING | sample=averitec::train::1790 stage=firstpass_multi attempt=1 failed: Missing keys: ['fact_sentence', 'verdict_sentence']
+2026-04-28 00:59:39,482 | WARNING | sample=averitec::train::1795 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 00:59:44,090 | WARNING | sample=averitec::train::1795 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 00:59:55,879 | WARNING | sample=averitec::train::1795 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 01:01:25,937 | WARNING | sample=averitec::train::1796 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 01:01:40,223 | WARNING | sample=averitec::train::1796 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 01:09:40,122 | WARNING | sample=averitec::train::1805 stage=firstpass_multi attempt=1 failed: Missing keys: ['verdict_sentence']
+2026-04-28 01:11:35,558 | WARNING | sample=averitec::train::1806 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 01:11:55,557 | WARNING | sample=averitec::train::1806 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 01:15:44,945 | INFO | Split=train sample=averitec::train::1811 valid=6 attempts=7 disagreement=False mode=no_label_disagreement processed (1550)
+2026-04-28 01:19:08,484 | WARNING | sample=averitec::train::1816 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 01:19:17,186 | WARNING | sample=averitec::train::1816 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 01:20:39,196 | WARNING | sample=averitec::train::1817 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 01:20:53,388 | WARNING | sample=averitec::train::1817 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 01:21:16,007 | WARNING | sample=averitec::train::1818 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 01:26:55,490 | WARNING | sample=averitec::train::1825 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 01:29:14,337 | WARNING | sample=averitec::train::1828 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 01:29:25,667 | WARNING | sample=averitec::train::1828 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 01:30:35,837 | WARNING | sample=averitec::train::1829 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 01:37:53,332 | WARNING | sample=averitec::train::1839 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 01:38:22,104 | INFO | Split=train sample=averitec::train::1839 valid=6 attempts=14 disagreement=False mode=no_label_disagreement processed (1575)
+2026-04-28 01:39:03,086 | WARNING | sample=averitec::train::1841 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 01:40:05,230 | WARNING | sample=averitec::train::1842 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 01:40:22,517 | WARNING | sample=averitec::train::1842 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 01:40:32,412 | WARNING | sample=averitec::train::1842 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 01:40:37,991 | WARNING | sample=averitec::train::1843 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 01:44:41,737 | WARNING | sample=averitec::train::1850 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 01:50:26,590 | WARNING | sample=averitec::train::1862 stage=firstpass_multi attempt=1 failed: Missing keys: ['fact_sentence', 'verdict_sentence']
+2026-04-28 01:51:27,817 | WARNING | sample=averitec::train::1864 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 01:53:04,348 | INFO | Split=train sample=averitec::train::1867 valid=1 attempts=16 disagreement=False mode=no_label_disagreement processed (1600)
+2026-04-28 01:54:54,159 | WARNING | sample=averitec::train::1870 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 01:55:02,178 | WARNING | sample=averitec::train::1870 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 01:58:28,333 | WARNING | sample=averitec::train::1877 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 01:59:55,257 | WARNING | sample=averitec::train::1880 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 02:04:31,697 | WARNING | sample=averitec::train::1888 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 02:08:17,100 | INFO | Split=train sample=averitec::train::1895 valid=0 attempts=16 disagreement=False mode=no_label_disagreement processed (1625)
+2026-04-28 02:08:47,295 | WARNING | sample=averitec::train::1897 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 02:10:25,405 | WARNING | sample=averitec::train::1900 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 02:14:10,385 | WARNING | sample=averitec::train::1907 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 02:14:48,557 | WARNING | sample=averitec::train::1908 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 02:17:18,280 | WARNING | sample=averitec::train::1911 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 02:19:44,413 | WARNING | sample=averitec::train::1915 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 02:25:02,092 | INFO | Split=train sample=averitec::train::1923 valid=1 attempts=16 disagreement=False mode=no_label_disagreement processed (1650)
+2026-04-28 02:28:41,078 | WARNING | sample=averitec::train::1930 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 02:30:45,118 | WARNING | sample=averitec::train::1932 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 02:32:20,737 | WARNING | sample=averitec::train::1935 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 02:32:22,480 | WARNING | sample=averitec::train::1935 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 02:35:01,560 | WARNING | sample=averitec::train::1940 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 02:37:34,700 | WARNING | sample=averitec::train::1943 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 02:40:53,821 | WARNING | sample=averitec::train::1948 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 02:41:45,513 | WARNING | sample=averitec::train::1949 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 02:45:24,207 | INFO | Split=train sample=averitec::train::1953 valid=6 attempts=16 disagreement=False mode=no_label_disagreement processed (1675)
+2026-04-28 02:50:28,364 | WARNING | sample=averitec::train::1968 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 02:50:57,893 | WARNING | sample=averitec::train::1968 stage=firstpass_multi attempt=1 failed: Missing keys: ['verdict_sentence']
+2026-04-28 02:55:11,493 | WARNING | sample=averitec::train::1981 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 02:55:20,389 | WARNING | sample=averitec::train::1981 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 02:56:33,372 | WARNING | sample=averitec::train::1983 stage=firstpass_multi attempt=1 failed: Missing keys: ['fact_sentence', 'verdict_sentence']
+2026-04-28 02:56:59,444 | WARNING | sample=averitec::train::1983 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 03:02:33,788 | WARNING | sample=averitec::train::1988 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 03:03:30,044 | INFO | Split=train sample=averitec::train::1989 valid=6 attempts=12 disagreement=False mode=no_label_disagreement processed (1700)
+2026-04-28 03:03:43,288 | WARNING | sample=averitec::train::1990 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 03:03:57,647 | WARNING | sample=averitec::train::1990 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 03:07:34,950 | WARNING | sample=averitec::train::1991 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 03:08:41,142 | WARNING | sample=averitec::train::1992 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 03:19:43,246 | WARNING | sample=averitec::train::2003 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 03:20:59,244 | WARNING | sample=averitec::train::2004 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 03:30:18,494 | WARNING | sample=averitec::train::2013 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 03:31:56,702 | INFO | Split=train sample=averitec::train::2015 valid=6 attempts=12 disagreement=False mode=no_label_disagreement processed (1725)
+2026-04-28 03:37:22,310 | WARNING | sample=averitec::train::2021 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 03:46:13,059 | WARNING | sample=averitec::train::2044 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 03:47:11,753 | WARNING | sample=averitec::train::2047 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 03:47:31,969 | WARNING | sample=averitec::train::2048 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 03:49:53,433 | WARNING | sample=averitec::train::2051 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 03:50:22,848 | INFO | Split=train sample=averitec::train::2051 valid=3 attempts=16 disagreement=True mode=label_and_anchor_disagreement processed (1750)
+2026-04-28 03:54:24,250 | WARNING | sample=averitec::train::2061 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 03:55:05,296 | WARNING | sample=averitec::train::2062 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 03:55:25,769 | WARNING | sample=averitec::train::2062 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 03:59:35,843 | WARNING | sample=averitec::train::2069 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 04:00:08,484 | WARNING | sample=averitec::train::2070 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 04:03:39,570 | WARNING | sample=averitec::train::2075 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 04:06:38,424 | INFO | Split=train sample=averitec::train::2080 valid=6 attempts=6 disagreement=False mode=no_label_disagreement processed (1775)
+2026-04-28 04:09:30,118 | WARNING | sample=averitec::train::2084 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 04:09:54,014 | WARNING | sample=averitec::train::2084 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 04:19:52,944 | WARNING | sample=averitec::train::2098 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 04:25:44,788 | INFO | Split=train sample=averitec::train::2108 valid=2 attempts=16 disagreement=False mode=no_label_disagreement processed (1800)
+2026-04-28 04:26:38,834 | WARNING | sample=averitec::train::2109 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 04:30:14,347 | WARNING | sample=averitec::train::2115 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 04:33:28,484 | WARNING | sample=averitec::train::2119 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 04:39:29,593 | WARNING | sample=averitec::train::2133 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 04:43:14,283 | WARNING | sample=averitec::train::2140 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 04:43:47,803 | WARNING | sample=averitec::train::2141 stage=firstpass_multi attempt=1 failed: Missing keys: ['fact_sentence', 'verdict_sentence']
+2026-04-28 04:44:09,237 | WARNING | sample=averitec::train::2144 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 04:44:35,905 | WARNING | sample=averitec::train::2144 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 04:45:15,633 | INFO | Split=train sample=averitec::train::2146 valid=1 attempts=16 disagreement=False mode=no_label_disagreement processed (1825)
+2026-04-28 04:54:59,756 | WARNING | sample=averitec::train::2169 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 04:56:52,471 | WARNING | sample=averitec::train::2172 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 04:58:12,494 | WARNING | sample=averitec::train::2175 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 04:59:52,672 | WARNING | sample=averitec::train::2177 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 04:59:55,235 | INFO | Split=train sample=averitec::train::2177 valid=3 attempts=16 disagreement=False mode=no_label_disagreement processed (1850)
+2026-04-28 05:01:43,722 | WARNING | sample=averitec::train::2180 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 05:16:25,285 | WARNING | sample=averitec::train::2190 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 05:21:11,447 | WARNING | sample=averitec::train::2197 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 05:22:53,649 | WARNING | sample=averitec::train::2199 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 05:25:29,782 | WARNING | sample=averitec::train::2203 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 05:25:58,379 | INFO | Split=train sample=averitec::train::2203 valid=0 attempts=16 disagreement=False mode=no_label_disagreement processed (1875)
+2026-04-28 05:28:17,133 | WARNING | sample=averitec::train::2207 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 05:29:02,969 | WARNING | sample=averitec::train::2208 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 05:29:14,991 | WARNING | sample=averitec::train::2210 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 05:35:56,196 | WARNING | sample=averitec::train::2212 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 05:38:04,390 | WARNING | sample=averitec::train::2213 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 05:39:36,602 | WARNING | sample=averitec::train::2216 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 05:46:29,080 | WARNING | sample=averitec::train::2221 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 05:48:43,426 | WARNING | sample=averitec::train::2226 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 05:50:57,651 | WARNING | sample=averitec::train::2230 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 05:51:43,830 | INFO | Split=train sample=averitec::train::2232 valid=0 attempts=16 disagreement=False mode=no_label_disagreement processed (1900)
+2026-04-28 05:53:21,696 | WARNING | sample=averitec::train::2236 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 05:54:09,289 | WARNING | sample=averitec::train::2237 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 05:55:55,448 | WARNING | sample=averitec::train::2241 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 05:59:48,710 | WARNING | sample=averitec::train::2249 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 06:00:39,152 | WARNING | sample=averitec::train::2251 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 06:02:13,003 | WARNING | sample=averitec::train::2253 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 06:02:24,775 | WARNING | sample=averitec::train::2254 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 06:02:38,995 | WARNING | sample=averitec::train::2254 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 06:05:09,594 | INFO | Split=train sample=averitec::train::2261 valid=6 attempts=8 disagreement=False mode=no_label_disagreement processed (1925)
+2026-04-28 06:09:59,368 | WARNING | sample=averitec::train::2274 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 06:10:32,974 | WARNING | sample=averitec::train::2275 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 06:18:21,094 | WARNING | sample=averitec::train::2290 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 06:18:29,862 | WARNING | sample=averitec::train::2290 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 06:18:54,349 | WARNING | sample=averitec::train::2291 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 06:19:35,587 | INFO | Split=train sample=averitec::train::2292 valid=6 attempts=12 disagreement=True mode=label_and_anchor_disagreement processed (1950)
+2026-04-28 06:24:12,443 | WARNING | sample=averitec::train::2300 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 06:25:00,394 | WARNING | sample=averitec::train::2302 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 06:25:15,869 | WARNING | sample=averitec::train::2302 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 06:27:00,269 | WARNING | sample=averitec::train::2305 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 06:30:38,103 | WARNING | sample=averitec::train::2310 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 06:30:47,817 | WARNING | sample=averitec::train::2310 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 06:31:30,432 | WARNING | sample=averitec::train::2311 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 06:37:40,536 | INFO | Split=train sample=averitec::train::2318 valid=2 attempts=16 disagreement=False mode=no_label_disagreement processed (1975)
+2026-04-28 06:39:41,246 | WARNING | sample=averitec::train::2323 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 07:04:05,417 | INFO | Split=train sample=averitec::train::2346 valid=2 attempts=16 disagreement=False mode=no_label_disagreement processed (2000)
+2026-04-28 07:04:18,603 | WARNING | sample=averitec::train::2347 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 07:15:58,118 | WARNING | sample=averitec::train::2373 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 07:18:44,172 | INFO | Split=train sample=averitec::train::2379 valid=1 attempts=16 disagreement=False mode=no_label_disagreement processed (2025)
+2026-04-28 07:20:21,196 | WARNING | sample=averitec::train::2381 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 07:26:52,656 | WARNING | sample=averitec::train::2385 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 07:33:28,790 | WARNING | sample=averitec::train::2392 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 07:44:30,029 | WARNING | sample=averitec::train::2404 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 07:48:35,942 | WARNING | sample=averitec::train::2410 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 07:51:23,588 | INFO | Split=train sample=averitec::train::2412 valid=6 attempts=15 disagreement=False mode=no_label_disagreement processed (2050)
+2026-04-28 07:54:19,884 | WARNING | sample=averitec::train::2418 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 07:57:23,447 | WARNING | sample=averitec::train::2424 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 07:59:30,102 | WARNING | sample=averitec::train::2428 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 08:00:48,624 | WARNING | sample=averitec::train::2430 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 08:00:52,726 | WARNING | sample=averitec::train::2430 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 08:04:50,744 | WARNING | sample=averitec::train::2435 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 08:06:01,168 | WARNING | sample=averitec::train::2436 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 08:06:26,479 | WARNING | sample=averitec::train::2437 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 08:06:35,203 | WARNING | sample=averitec::train::2437 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 08:06:57,902 | WARNING | sample=averitec::train::2438 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 08:08:38,909 | WARNING | sample=averitec::train::2440 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 08:10:39,552 | INFO | Split=train sample=averitec::train::2444 valid=0 attempts=16 disagreement=False mode=no_label_disagreement processed (2075)
+2026-04-28 08:11:35,943 | WARNING | sample=averitec::train::2446 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 08:13:30,457 | WARNING | sample=averitec::train::2448 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 08:24:34,075 | WARNING | sample=averitec::train::2461 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 08:33:40,825 | WARNING | sample=averitec::train::2471 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 08:34:50,645 | INFO | Split=train sample=averitec::train::2472 valid=3 attempts=16 disagreement=False mode=no_label_disagreement processed (2100)
+2026-04-28 08:41:34,010 | WARNING | sample=averitec::train::2479 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 08:45:57,514 | WARNING | sample=averitec::train::2483 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 08:59:22,026 | INFO | Split=train sample=averitec::train::2503 valid=6 attempts=10 disagreement=False mode=no_label_disagreement processed (2125)
+2026-04-28 08:59:48,602 | WARNING | sample=averitec::train::2504 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 09:03:04,878 | WARNING | sample=averitec::train::2508 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 09:08:25,660 | WARNING | sample=averitec::train::2512 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 09:17:45,631 | WARNING | sample=averitec::train::2528 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 09:17:59,737 | WARNING | sample=averitec::train::2529 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 09:18:43,447 | WARNING | sample=averitec::train::2530 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 09:21:14,884 | INFO | Split=train sample=averitec::train::2533 valid=0 attempts=16 disagreement=False mode=no_label_disagreement processed (2150)
+2026-04-28 09:29:02,561 | WARNING | sample=averitec::train::2539 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 09:30:40,628 | WARNING | sample=averitec::train::2540 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 09:38:31,011 | WARNING | sample=averitec::train::2549 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 09:40:51,908 | WARNING | sample=averitec::train::2553 stage=firstpass_multi attempt=1 failed: Missing keys: ['fact_sentence', 'verdict_sentence']
+2026-04-28 09:41:09,405 | WARNING | sample=averitec::train::2553 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 09:41:17,795 | WARNING | sample=averitec::train::2553 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 09:41:35,932 | WARNING | sample=averitec::train::2553 stage=firstpass_multi attempt=1 failed: Missing keys: ['fact_sentence', 'verdict_sentence']
+2026-04-28 09:42:53,485 | WARNING | sample=averitec::train::2555 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 09:46:36,222 | WARNING | sample=averitec::train::2556 stage=firstpass_multi attempt=1 failed: The read operation timed out
+2026-04-28 09:52:50,623 | INFO | Split=train sample=averitec::train::2566 valid=0 attempts=16 disagreement=False mode=no_label_disagreement processed (2175)
+2026-04-28 09:54:55,954 | WARNING | sample=averitec::train::2569 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 10:02:53,479 | WARNING | sample=averitec::train::2577 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 10:05:38,334 | WARNING | sample=averitec::train::2582 stage=firstpass_multi attempt=1 failed: Missing keys: ['verdict_sentence']
+2026-04-28 10:05:54,595 | WARNING | sample=averitec::train::2582 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 10:17:55,432 | INFO | Split=train sample=averitec::train::2596 valid=2 attempts=16 disagreement=False mode=no_label_disagreement processed (2200)
+2026-04-28 10:18:52,555 | WARNING | sample=averitec::train::2597 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 10:25:23,001 | WARNING | sample=averitec::train::2604 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 10:27:17,717 | WARNING | sample=averitec::train::2606 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 10:35:51,706 | WARNING | sample=averitec::train::2612 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 10:35:57,041 | WARNING | sample=averitec::train::2612 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 10:44:18,293 | WARNING | sample=averitec::train::2622 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 10:47:11,459 | WARNING | sample=averitec::train::2625 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 10:49:02,019 | INFO | Split=train sample=averitec::train::2626 valid=3 attempts=16 disagreement=False mode=no_label_disagreement processed (2225)
+2026-04-28 10:50:29,020 | WARNING | sample=averitec::train::2628 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 11:00:28,609 | WARNING | sample=averitec::train::2637 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 11:00:52,414 | WARNING | sample=averitec::train::2637 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 11:01:04,136 | WARNING | sample=averitec::train::2637 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 11:01:41,621 | WARNING | sample=averitec::train::2637 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 11:03:10,037 | WARNING | sample=averitec::train::2639 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 11:11:27,255 | WARNING | sample=averitec::train::2648 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 11:18:47,787 | INFO | Split=train sample=averitec::train::2656 valid=3 attempts=16 disagreement=False mode=no_label_disagreement processed (2250)
+2026-04-28 11:22:55,745 | WARNING | sample=averitec::train::2662 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 11:25:31,298 | WARNING | sample=averitec::train::2666 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 11:28:21,782 | WARNING | sample=averitec::train::2668 stage=firstpass_multi attempt=1 failed: <urlopen error [Errno 104] Connection reset by peer>
+2026-04-28 11:28:38,812 | WARNING | sample=averitec::train::2668 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 11:29:08,095 | WARNING | sample=averitec::train::2668 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 11:31:01,937 | WARNING | sample=averitec::train::2670 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 11:33:38,114 | WARNING | sample=averitec::train::2674 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 11:39:29,380 | WARNING | sample=averitec::train::2679 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 11:45:06,768 | INFO | Split=train sample=averitec::train::2686 valid=6 attempts=16 disagreement=False mode=no_label_disagreement processed (2275)
+2026-04-28 12:03:30,613 | WARNING | sample=averitec::train::2700 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 12:13:19,276 | WARNING | sample=averitec::train::2713 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 12:17:06,705 | INFO | Split=train sample=averitec::train::2717 valid=2 attempts=16 disagreement=False mode=no_label_disagreement processed (2300)
+2026-04-28 12:27:40,542 | WARNING | sample=averitec::train::2731 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 12:29:12,809 | WARNING | sample=averitec::train::2733 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 12:38:13,492 | WARNING | sample=averitec::train::2744 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 12:40:21,249 | INFO | Split=train sample=averitec::train::2745 valid=4 attempts=16 disagreement=False mode=no_label_disagreement processed (2325)
+2026-04-28 12:49:34,155 | WARNING | sample=averitec::train::2754 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 12:51:26,156 | WARNING | sample=averitec::train::2756 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 12:52:51,292 | WARNING | sample=averitec::train::2757 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 12:53:14,226 | WARNING | sample=averitec::train::2757 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 13:02:52,888 | WARNING | sample=averitec::train::2768 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 13:10:27,529 | INFO | Split=train sample=averitec::train::2776 valid=6 attempts=15 disagreement=False mode=no_label_disagreement processed (2350)
+2026-04-28 13:15:51,286 | WARNING | sample=averitec::train::2782 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 13:20:06,381 | WARNING | sample=averitec::train::2791 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 13:24:41,794 | WARNING | sample=averitec::train::2795 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 13:28:41,513 | WARNING | sample=averitec::train::2797 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 13:32:36,017 | WARNING | sample=averitec::train::2801 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 13:33:04,030 | WARNING | sample=averitec::train::2801 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 13:38:03,750 | WARNING | sample=averitec::train::2807 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 13:38:17,604 | WARNING | sample=averitec::train::2807 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 13:38:27,204 | WARNING | sample=averitec::train::2807 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 13:39:03,743 | WARNING | sample=averitec::train::2807 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 13:40:24,848 | INFO | Split=train sample=averitec::train::2808 valid=4 attempts=16 disagreement=True mode=label_and_anchor_disagreement processed (2375)
+2026-04-28 13:41:07,776 | WARNING | sample=averitec::train::2809 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 13:41:43,501 | WARNING | sample=averitec::train::2810 stage=firstpass_multi attempt=1 failed: Missing keys: ['verdict_sentence']
+2026-04-28 13:47:42,571 | WARNING | sample=averitec::train::2816 stage=firstpass_multi attempt=1 failed: The read operation timed out
+2026-04-28 13:50:22,364 | WARNING | sample=averitec::train::2817 stage=firstpass_multi attempt=1 failed: The read operation timed out
+2026-04-28 13:51:39,746 | WARNING | sample=averitec::train::2818 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 13:53:07,352 | WARNING | sample=averitec::train::2818 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 13:56:01,690 | WARNING | sample=averitec::train::2821 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 14:01:17,604 | WARNING | sample=averitec::train::2827 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 14:05:21,948 | WARNING | sample=averitec::train::2830 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 14:10:33,913 | WARNING | sample=averitec::train::2836 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 14:11:18,651 | INFO | Split=train sample=averitec::train::2837 valid=6 attempts=9 disagreement=True mode=label_and_anchor_disagreement processed (2400)
+2026-04-28 14:11:48,299 | WARNING | sample=averitec::train::2838 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 14:12:08,894 | WARNING | sample=averitec::train::2838 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 14:15:59,917 | WARNING | sample=averitec::train::2844 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 14:16:25,730 | WARNING | sample=averitec::train::2844 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 14:18:28,575 | WARNING | sample=averitec::train::2846 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 14:19:08,791 | WARNING | sample=averitec::train::2848 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 14:19:44,328 | WARNING | sample=averitec::train::2848 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 14:20:05,964 | WARNING | sample=averitec::train::2848 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 14:21:03,615 | WARNING | sample=averitec::train::2849 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 14:21:17,182 | WARNING | sample=averitec::train::2850 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 14:21:46,036 | WARNING | sample=averitec::train::2851 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 14:22:02,126 | WARNING | sample=averitec::train::2851 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 14:23:09,994 | WARNING | sample=averitec::train::2856 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 14:23:26,475 | WARNING | sample=averitec::train::2856 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 14:23:48,152 | WARNING | sample=averitec::train::2856 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 14:23:57,944 | WARNING | sample=averitec::train::2856 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 14:38:47,229 | INFO | Split=train sample=averitec::train::2871 valid=5 attempts=16 disagreement=False mode=no_label_disagreement processed (2425)
+2026-04-28 14:43:39,892 | WARNING | sample=averitec::train::2878 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 14:44:34,151 | WARNING | sample=averitec::train::2879 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 14:45:51,647 | WARNING | sample=averitec::train::2882 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 14:52:47,478 | WARNING | sample=averitec::train::2893 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 14:54:45,240 | WARNING | sample=averitec::train::2897 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 14:55:02,170 | WARNING | sample=averitec::train::2897 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 14:55:51,769 | WARNING | sample=averitec::train::2898 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 14:56:34,576 | WARNING | sample=averitec::train::2898 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 14:59:45,177 | WARNING | sample=averitec::train::2902 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 14:59:51,812 | INFO | Split=train sample=averitec::train::2902 valid=3 attempts=16 disagreement=False mode=no_label_disagreement processed (2450)
+2026-04-28 15:00:54,790 | WARNING | sample=averitec::train::2904 stage=firstpass_multi attempt=1 failed: Missing keys: ['verdict_sentence']
+2026-04-28 15:15:45,133 | WARNING | sample=averitec::train::2908 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 15:21:50,096 | WARNING | sample=averitec::train::2912 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 15:22:01,746 | WARNING | sample=averitec::train::2912 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 15:22:14,908 | WARNING | sample=averitec::train::2912 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 15:29:13,209 | WARNING | sample=averitec::train::2919 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 15:32:21,674 | WARNING | sample=averitec::train::2922 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 15:37:11,184 | INFO | Split=train sample=averitec::train::2928 valid=0 attempts=16 disagreement=False mode=no_label_disagreement processed (2475)
+2026-04-28 15:38:38,169 | WARNING | sample=averitec::train::2931 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 15:41:13,287 | WARNING | sample=averitec::train::2934 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 15:41:48,878 | WARNING | sample=averitec::train::2934 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 15:44:03,049 | WARNING | sample=averitec::train::2937 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 15:45:25,732 | WARNING | sample=averitec::train::2938 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 15:49:02,610 | WARNING | sample=averitec::train::2946 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 15:49:22,539 | WARNING | sample=averitec::train::2946 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 15:50:32,264 | WARNING | sample=averitec::train::2949 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 15:51:05,459 | WARNING | sample=averitec::train::2950 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 15:51:18,842 | WARNING | sample=averitec::train::2950 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 15:52:13,972 | WARNING | sample=averitec::train::2952 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 15:58:45,027 | WARNING | sample=averitec::train::2960 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 15:59:35,722 | INFO | Split=train sample=averitec::train::2960 valid=0 attempts=16 disagreement=False mode=no_label_disagreement processed (2500)
+2026-04-28 16:03:44,739 | WARNING | sample=averitec::train::2965 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 16:03:49,209 | WARNING | sample=averitec::train::2965 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 16:08:40,436 | WARNING | sample=averitec::train::2969 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 16:12:08,073 | WARNING | sample=averitec::train::2972 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 16:15:51,614 | WARNING | sample=averitec::train::2976 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 16:23:44,140 | WARNING | sample=averitec::train::2983 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 16:26:28,954 | WARNING | sample=averitec::train::2985 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 16:26:50,864 | WARNING | sample=averitec::train::2986 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 16:28:45,914 | INFO | Split=train sample=averitec::train::2987 valid=4 attempts=16 disagreement=False mode=no_label_disagreement processed (2525)
+2026-04-28 16:42:03,453 | WARNING | sample=averitec::train::3003 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 16:42:14,100 | WARNING | sample=averitec::train::3003 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 16:56:33,650 | WARNING | sample=averitec::train::3012 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 17:00:18,410 | INFO | Split=train sample=averitec::train::3017 valid=4 attempts=16 disagreement=False mode=no_label_disagreement processed (2550)
+2026-04-28 17:03:09,719 | WARNING | sample=averitec::train::3020 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 17:03:21,172 | WARNING | sample=averitec::train::3020 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 17:15:51,608 | WARNING | sample=averitec::train::3033 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 17:26:27,953 | WARNING | sample=averitec::train::3042 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 17:27:08,969 | WARNING | sample=averitec::train::3042 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 17:27:29,947 | WARNING | sample=averitec::train::3043 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 17:28:37,707 | INFO | Split=train sample=averitec::train::3043 valid=6 attempts=15 disagreement=True mode=label_and_anchor_disagreement processed (2575)
+2026-04-28 17:37:30,578 | WARNING | sample=averitec::train::3055 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 17:37:48,137 | WARNING | sample=averitec::train::3055 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 17:37:54,315 | WARNING | sample=averitec::train::3055 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 17:45:01,937 | WARNING | sample=averitec::train::3061 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 17:49:10,009 | INFO | Split=train progress seen=2591 processed=2591 target_k=873 disagreement=316 strong=306 avg_valid=3.571 avg_attempts=14.389
+2026-04-28 17:50:32,285 | INFO | Split=dev sample=averitec::dev::494 valid=1 attempts=16 disagreement=False mode=no_label_disagreement processed (1)
+2026-04-28 17:51:30,002 | INFO | Split=dev sample=averitec::dev::309 valid=2 attempts=16 disagreement=False mode=no_label_disagreement processed (2)
+2026-04-28 17:52:20,337 | INFO | Split=dev sample=averitec::dev::239 valid=6 attempts=15 disagreement=False mode=no_label_disagreement processed (3)
+2026-04-28 17:53:46,369 | WARNING | sample=averitec::dev::162 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 18:03:42,795 | WARNING | sample=averitec::dev::146 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 18:09:24,122 | WARNING | sample=averitec::dev::141 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 18:13:53,570 | WARNING | sample=averitec::dev::270 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 18:14:35,828 | WARNING | sample=averitec::dev::270 stage=firstpass_multi attempt=1 failed: Missing keys: ['verdict_sentence']
+2026-04-28 18:17:22,245 | INFO | Split=dev sample=averitec::dev::111 valid=6 attempts=8 disagreement=False mode=no_label_disagreement processed (25)
+2026-04-28 18:23:08,229 | WARNING | sample=averitec::dev::326 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 18:23:15,902 | WARNING | sample=averitec::dev::326 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 18:23:20,710 | WARNING | sample=averitec::dev::326 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 18:23:31,722 | WARNING | sample=averitec::dev::326 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 18:24:05,951 | WARNING | sample=averitec::dev::326 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 18:24:36,297 | WARNING | sample=averitec::dev::307 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 18:37:47,400 | WARNING | sample=averitec::dev::156 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 18:43:49,739 | INFO | Split=dev sample=averitec::dev::373 valid=3 attempts=16 disagreement=True mode=label_and_anchor_disagreement processed (50)
+2026-04-28 18:50:48,349 | WARNING | sample=averitec::dev::464 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 18:50:57,075 | WARNING | sample=averitec::dev::464 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 18:54:10,683 | WARNING | sample=averitec::dev::3 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 18:54:48,045 | WARNING | sample=averitec::dev::3 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 19:15:23,855 | WARNING | sample=averitec::dev::234 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 19:17:27,805 | INFO | Split=dev sample=averitec::dev::468 valid=4 attempts=16 disagreement=True mode=label_and_anchor_disagreement processed (75)
+2026-04-28 19:22:08,894 | WARNING | sample=averitec::dev::475 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 19:22:26,967 | WARNING | sample=averitec::dev::475 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 19:25:18,729 | WARNING | sample=averitec::dev::320 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 19:27:41,617 | WARNING | sample=averitec::dev::271 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 19:32:15,227 | INFO | Split=dev sample=averitec::dev::19 valid=2 attempts=16 disagreement=False mode=no_label_disagreement processed (100)
+2026-04-28 19:32:19,315 | WARNING | sample=averitec::dev::422 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 19:32:55,360 | WARNING | sample=averitec::dev::422 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 19:35:15,590 | WARNING | sample=averitec::dev::337 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 19:35:51,678 | WARNING | sample=averitec::dev::415 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 19:39:39,601 | WARNING | sample=averitec::dev::426 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 19:42:10,420 | WARNING | sample=averitec::dev::2 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 19:47:10,353 | WARNING | sample=averitec::dev::283 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 19:50:21,706 | INFO | Split=dev sample=averitec::dev::117 valid=3 attempts=16 disagreement=True mode=label_and_anchor_disagreement processed (125)
+2026-04-28 19:53:26,844 | WARNING | sample=averitec::dev::347 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 19:56:20,278 | WARNING | sample=averitec::dev::332 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 19:56:52,431 | WARNING | sample=averitec::dev::332 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 20:18:05,341 | INFO | Split=dev sample=averitec::dev::400 valid=6 attempts=15 disagreement=False mode=no_label_disagreement processed (150)
+2026-04-28 20:20:28,142 | WARNING | sample=averitec::dev::280 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 20:22:11,753 | WARNING | sample=averitec::dev::305 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 20:28:49,371 | WARNING | sample=averitec::dev::339 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 20:30:33,585 | WARNING | sample=averitec::dev::17 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 20:30:46,211 | WARNING | sample=averitec::dev::17 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 20:31:15,014 | WARNING | sample=averitec::dev::64 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 20:34:24,671 | INFO | Split=dev sample=averitec::dev::451 valid=0 attempts=16 disagreement=False mode=no_label_disagreement processed (175)
+2026-04-28 20:38:27,177 | WARNING | sample=averitec::dev::452 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 20:39:19,958 | WARNING | sample=averitec::dev::266 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 20:40:23,093 | WARNING | sample=averitec::dev::30 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 20:40:38,737 | WARNING | sample=averitec::dev::30 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 20:40:52,408 | WARNING | sample=averitec::dev::30 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 20:42:48,003 | WARNING | sample=averitec::dev::119 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 20:44:36,156 | WARNING | sample=averitec::dev::78 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 20:46:53,166 | WARNING | sample=averitec::dev::161 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 20:49:25,634 | WARNING | sample=averitec::dev::244 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 20:49:29,692 | WARNING | sample=averitec::dev::244 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 20:49:54,209 | INFO | Split=dev sample=averitec::dev::476 valid=6 attempts=10 disagreement=False mode=no_label_disagreement processed (200)
+2026-04-28 20:51:42,859 | WARNING | sample=averitec::dev::349 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 20:55:20,703 | WARNING | sample=averitec::dev::235 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 20:58:23,764 | WARNING | sample=averitec::dev::425 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 21:00:55,999 | INFO | Split=dev progress seen=213 processed=213 target_k=64 disagreement=29 strong=27 avg_valid=3.352 avg_attempts=14.667
+2026-04-28 21:01:15,184 | INFO | Split=test sample=averitec::dev::114 valid=6 attempts=9 disagreement=False mode=no_label_disagreement processed (1)
+2026-04-28 21:01:41,034 | INFO | Split=test sample=averitec::dev::449 valid=6 attempts=9 disagreement=False mode=no_label_disagreement processed (2)
+2026-04-28 21:02:22,695 | INFO | Split=test sample=averitec::dev::362 valid=0 attempts=16 disagreement=False mode=no_label_disagreement processed (3)
+2026-04-28 21:05:46,378 | WARNING | sample=averitec::dev::287 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 21:10:26,635 | WARNING | sample=averitec::dev::51 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 21:20:24,672 | WARNING | sample=averitec::dev::406 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 21:20:36,250 | WARNING | sample=averitec::dev::406 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 21:21:29,802 | WARNING | sample=averitec::dev::431 stage=firstpass_multi attempt=1 failed: Missing keys: ['fact_sentence', 'verdict_sentence']
+2026-04-28 21:21:55,514 | WARNING | sample=averitec::dev::431 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 21:23:30,920 | WARNING | sample=averitec::dev::102 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 21:24:23,005 | INFO | Split=test sample=averitec::dev::102 valid=2 attempts=16 disagreement=False mode=no_label_disagreement processed (25)
+2026-04-28 21:28:36,451 | WARNING | sample=averitec::dev::171 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 21:29:11,373 | WARNING | sample=averitec::dev::409 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 21:36:48,905 | WARNING | sample=averitec::dev::126 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 21:37:02,572 | WARNING | sample=averitec::dev::126 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 21:37:12,660 | WARNING | sample=averitec::dev::126 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 21:42:37,339 | WARNING | sample=averitec::dev::14 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 21:43:05,785 | WARNING | sample=averitec::dev::14 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 21:47:58,219 | INFO | Split=test sample=averitec::dev::1 valid=4 attempts=16 disagreement=False mode=no_label_disagreement processed (50)
+2026-04-28 21:51:03,272 | WARNING | sample=averitec::dev::284 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 21:51:53,654 | WARNING | sample=averitec::dev::88 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 21:52:02,475 | WARNING | sample=averitec::dev::88 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 21:54:41,898 | WARNING | sample=averitec::dev::212 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 21:56:15,776 | WARNING | sample=averitec::dev::321 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 21:56:36,198 | WARNING | sample=averitec::dev::321 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 22:02:34,711 | WARNING | sample=averitec::dev::230 stage=firstpass_multi attempt=1 failed: Missing keys: ['fact_sentence', 'verdict_sentence']
+2026-04-28 22:02:41,088 | WARNING | sample=averitec::dev::230 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 22:02:43,717 | WARNING | sample=averitec::dev::230 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 22:05:29,622 | INFO | Split=test sample=averitec::dev::348 valid=2 attempts=16 disagreement=True mode=label_and_anchor_disagreement processed (75)
+2026-04-28 22:11:32,936 | WARNING | sample=averitec::dev::94 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 22:15:46,696 | WARNING | sample=averitec::dev::432 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 22:25:31,784 | WARNING | sample=averitec::dev::249 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 22:26:39,920 | INFO | Split=test sample=averitec::dev::278 valid=0 attempts=16 disagreement=False mode=no_label_disagreement processed (100)
+2026-04-28 22:37:03,286 | WARNING | sample=averitec::dev::313 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 22:49:29,568 | WARNING | sample=averitec::dev::70 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 22:50:02,010 | INFO | Split=test sample=averitec::dev::70 valid=5 attempts=16 disagreement=False mode=no_label_disagreement processed (125)
+2026-04-28 22:53:53,657 | WARNING | sample=averitec::dev::145 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 22:56:51,765 | WARNING | sample=averitec::dev::407 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 23:02:07,532 | WARNING | sample=averitec::dev::471 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 23:10:18,906 | WARNING | sample=averitec::dev::265 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 23:10:18,908 | INFO | Split=test sample=averitec::dev::265 valid=5 attempts=16 disagreement=True mode=label_and_anchor_disagreement processed (150)
+2026-04-28 23:10:59,673 | WARNING | sample=averitec::dev::248 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 23:14:49,998 | WARNING | sample=averitec::dev::138 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 23:15:47,509 | WARNING | sample=averitec::dev::21 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 23:24:41,441 | WARNING | sample=averitec::dev::52 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 23:28:41,738 | WARNING | sample=averitec::dev::323 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 23:31:28,196 | WARNING | sample=averitec::dev::429 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 23:31:43,453 | INFO | Split=test sample=averitec::dev::429 valid=2 attempts=16 disagreement=False mode=no_label_disagreement processed (175)
+2026-04-28 23:32:25,511 | WARNING | sample=averitec::dev::420 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 23:39:06,068 | WARNING | sample=averitec::dev::245 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 23:43:30,487 | WARNING | sample=averitec::dev::315 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 23:44:09,874 | WARNING | sample=averitec::dev::315 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 23:44:32,705 | WARNING | sample=averitec::dev::128 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 23:47:20,341 | WARNING | sample=averitec::dev::385 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 23:48:08,793 | WARNING | sample=averitec::dev::267 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 23:49:52,359 | WARNING | sample=averitec::dev::261 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 23:50:56,361 | INFO | Split=test sample=averitec::dev::246 valid=4 attempts=16 disagreement=False mode=no_label_disagreement processed (200)
+2026-04-28 23:51:21,232 | WARNING | sample=averitec::dev::447 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label']
+2026-04-28 23:53:54,131 | WARNING | sample=averitec::dev::5 stage=firstpass_multi attempt=1 failed: Missing keys: ['predicted_label', 'fact_anchor', 'fact_sentence', 'verdict_sentence']
+2026-04-28 23:54:05,393 | WARNING | sample=averitec::dev::5 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 23:54:19,066 | WARNING | sample=averitec::dev::5 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 23:54:45,724 | WARNING | sample=averitec::dev::433 stage=firstpass_multi attempt=1 failed: Model output was truncated before completion (finish_reason=length)
+2026-04-28 23:59:08,538 | INFO | Split=test progress seen=214 processed=214 target_k=69 disagreement=27 strong=27 avg_valid=3.621 avg_attempts=14.346
+2026-04-28 23:59:08,540 | INFO | Saved generation summary to /home/xyz/New project/data/averitec_firstpass_multi_raglite_v1_api7b_full_binary_official/generation_summary.json

@@ -1,0 +1,14 @@
+{
+  "method": "first_candidate",
+  "candidate_path": "outputs/averitec_gpu/pseudo_candidates/test.jsonl",
+  "output_path": "outputs/averitec_gpu/rerank/test_first.jsonl",
+  "num_samples": 100,
+  "seed": 42,
+  "batch_size": 16,
+  "verifier_run_dir": null,
+  "selected_candidate_type_counts": {
+    "contradiction_negative": 42,
+    "unsupported_negative": 26,
+    "gold_like_positive": 32
+  }
+}

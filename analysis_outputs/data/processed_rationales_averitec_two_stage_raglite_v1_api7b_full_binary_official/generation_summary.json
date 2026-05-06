@@ -1,0 +1,31 @@
+{
+  "backend": "api",
+  "model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+  "generation_strategy": "two_stage_raglite_v1",
+  "max_evidence_units": 4,
+  "max_evidence_chars": 1800,
+  "retries": 3,
+  "temperature": 0.4,
+  "request_timeout": 120,
+  "max_output_tokens": 256,
+  "splits": {
+    "train": {
+      "seen": 2591,
+      "processed": 2449,
+      "skipped_existing": 0,
+      "failed": 142
+    },
+    "dev": {
+      "seen": 213,
+      "processed": 203,
+      "skipped_existing": 0,
+      "failed": 10
+    },
+    "test": {
+      "seen": 214,
+      "processed": 201,
+      "skipped_existing": 0,
+      "failed": 13
+    }
+  }
+}

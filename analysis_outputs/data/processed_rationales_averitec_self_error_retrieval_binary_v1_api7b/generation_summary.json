@@ -1,0 +1,66 @@
+{
+  "backend": "api",
+  "model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+  "generation_strategy": "self_error_retrieval_binary_v1",
+  "input_dir": "/home/xyz/New project/data/processed_base_averitec_server",
+  "firstpass_dir": "/home/xyz/New project/data/averitec_firstpass_v1_api7b",
+  "seed_dir": "/home/xyz/New project/data/processed_rationales_averitec_decoupled_v1_api7b",
+  "retrieval_split": "train",
+  "top_k": 2,
+  "retrieval_counts": {
+    "total_records": 463,
+    "quality_records": 226,
+    "quality_correct": 180,
+    "quality_wrong": 46
+  },
+  "retries": 3,
+  "request_timeout": 120,
+  "max_output_tokens": 256,
+  "splits": {
+    "train": {
+      "seen": 500,
+      "processed": 225,
+      "skipped_existing": 0,
+      "seed_fallback": 268,
+      "missing_firstpass": 37,
+      "low_quality_firstpass": 237,
+      "empty_retrieval": 0,
+      "generation_failures": 1,
+      "missing_seed": 7,
+      "natural_correct_kept": 179,
+      "natural_wrong_kept": 46,
+      "generated_positive": 46,
+      "generated_negative": 179
+    },
+    "dev": {
+      "seen": 100,
+      "processed": 45,
+      "skipped_existing": 0,
+      "seed_fallback": 53,
+      "missing_firstpass": 3,
+      "low_quality_firstpass": 52,
+      "empty_retrieval": 0,
+      "generation_failures": 0,
+      "missing_seed": 2,
+      "natural_correct_kept": 40,
+      "natural_wrong_kept": 5,
+      "generated_positive": 5,
+      "generated_negative": 40
+    },
+    "test": {
+      "seen": 100,
+      "processed": 51,
+      "skipped_existing": 0,
+      "seed_fallback": 47,
+      "missing_firstpass": 3,
+      "low_quality_firstpass": 46,
+      "empty_retrieval": 0,
+      "generation_failures": 0,
+      "missing_seed": 2,
+      "natural_correct_kept": 42,
+      "natural_wrong_kept": 9,
+      "generated_positive": 9,
+      "generated_negative": 42
+    }
+  }
+}

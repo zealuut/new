@@ -1,0 +1,14 @@
+{
+  "run_dir": "outputs/generator_runs/20260427_204219_flan_t5_small_averitec_base_hybrid_decoupled_verdictwrong_v1_api7b_full_binary_official",
+  "input_path": "data/generator_sft/averitec_hybrid_decoupled_verdictwrong_v1_api7b_full_binary_official_base/dev.jsonl",
+  "output_path": "outputs/averitec_candidates/hybrid_decoupled_verdictwrong_v1_api7b_full_binary_official_dpo/dev_baseline.jsonl",
+  "num_samples": 211,
+  "num_candidates_per_sample": 4,
+  "do_sample": true,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "num_beams": 1,
+  "input_mode": "claim_evidence",
+  "parse_rate": 1.0,
+  "num_total_candidates": 844
+}

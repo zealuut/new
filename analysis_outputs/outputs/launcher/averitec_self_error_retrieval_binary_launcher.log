@@ -1,0 +1,6 @@
+[2026-04-20 14:22:51] launcher started
+[2026-04-20 14:22:51] starting self-error retrieval binary generation
+[2026-04-20 14:50:33] finished self-error retrieval binary generation
+[2026-04-20 14:50:33] waiting for gpu to become free
+[2026-04-20 14:50:33] free_mem=24083MiB gpu_util=0% compute_pids=0
+[2026-04-20 14:50:33] gpu is free, starting verifier run

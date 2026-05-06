@@ -1,0 +1,21 @@
+{
+  "predictions_path": "outputs/verifier_runs/20260427_202030_distilroberta_averitec_two_stage_raglite_v1_api7b_full_binary_official_grounded/test_predictions.jsonl",
+  "pair_path": "data/verifier_dataset_averitec_two_stage_raglite_v1_grounded_candidate/pairs/test.jsonl",
+  "group_field": "negative_mode",
+  "overall_pairwise": {
+    "pairwise_accuracy": 0.599502487562189,
+    "num_pairs": 402
+  },
+  "group_pairwise": {
+    "ungrounded": {
+      "pairwise_accuracy": 0.5124378109452736,
+      "num_pairs": 201
+    },
+    "verdict_wrong": {
+      "pairwise_accuracy": 0.6865671641791045,
+      "num_pairs": 201
+    }
+  },
+  "num_predictions": 603,
+  "num_pairs": 402
+}

@@ -1,0 +1,33 @@
+{
+  "input_dir": "data/processed_rationales_scifact_binary_v1_api7b",
+  "label_mode": "candidate",
+  "splits": {
+    "train": {
+      "source_samples": 501,
+      "classification_examples": 1503,
+      "pair_examples": 1002,
+      "classification_label_counts": {
+        "1": 501,
+        "0": 1002
+      }
+    },
+    "dev": {
+      "source_samples": 94,
+      "classification_examples": 282,
+      "pair_examples": 188,
+      "classification_label_counts": {
+        "1": 94,
+        "0": 188
+      }
+    },
+    "test": {
+      "source_samples": 94,
+      "classification_examples": 282,
+      "pair_examples": 188,
+      "classification_label_counts": {
+        "1": 94,
+        "0": 188
+      }
+    }
+  }
+}

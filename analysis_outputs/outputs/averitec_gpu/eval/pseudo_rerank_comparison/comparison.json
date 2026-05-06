@@ -1,0 +1,82 @@
+[
+  {
+    "method": "verifier_rerank",
+    "result_path": "outputs/averitec_gpu/rerank/test_verifier.jsonl",
+    "num_samples": 100,
+    "accuracy": 0.95,
+    "macro_precision": 0.9516258530710557,
+    "macro_recall": 0.95,
+    "macro_f1": 0.9499549594635172,
+    "selected_candidate_type_counts": {
+      "gold_like_positive": 93,
+      "contradiction_negative": 5,
+      "unsupported_negative": 2
+    },
+    "selected_candidate_type_ratios": {
+      "contradiction_negative": 0.05,
+      "gold_like_positive": 0.93,
+      "unsupported_negative": 0.02
+    },
+    "num_errors": 5
+  },
+  {
+    "method": "rule_based",
+    "result_path": "outputs/averitec_gpu/rerank/test_rule.jsonl",
+    "num_samples": 100,
+    "accuracy": 0.82,
+    "macro_precision": 0.8246753246753247,
+    "macro_recall": 0.8200000000000001,
+    "macro_f1": 0.8193496587715776,
+    "selected_candidate_type_counts": {
+      "gold_like_positive": 69,
+      "unsupported_negative": 13,
+      "contradiction_negative": 18
+    },
+    "selected_candidate_type_ratios": {
+      "contradiction_negative": 0.18,
+      "gold_like_positive": 0.69,
+      "unsupported_negative": 0.13
+    },
+    "num_errors": 18
+  },
+  {
+    "method": "random_candidate",
+    "result_path": "outputs/averitec_gpu/rerank/test_random.jsonl",
+    "num_samples": 100,
+    "accuracy": 0.62,
+    "macro_precision": 0.6201923076923077,
+    "macro_recall": 0.62,
+    "macro_f1": 0.6198479391756703,
+    "selected_candidate_type_counts": {
+      "contradiction_negative": 38,
+      "gold_like_positive": 33,
+      "unsupported_negative": 29
+    },
+    "selected_candidate_type_ratios": {
+      "contradiction_negative": 0.38,
+      "gold_like_positive": 0.33,
+      "unsupported_negative": 0.29
+    },
+    "num_errors": 38
+  },
+  {
+    "method": "first_candidate",
+    "result_path": "outputs/averitec_gpu/rerank/test_first.jsonl",
+    "num_samples": 100,
+    "accuracy": 0.58,
+    "macro_precision": 0.5801282051282051,
+    "macro_recall": 0.5800000000000001,
+    "macro_f1": 0.5798319327731092,
+    "selected_candidate_type_counts": {
+      "contradiction_negative": 42,
+      "unsupported_negative": 26,
+      "gold_like_positive": 32
+    },
+    "selected_candidate_type_ratios": {
+      "contradiction_negative": 0.42,
+      "gold_like_positive": 0.32,
+      "unsupported_negative": 0.26
+    },
+    "num_errors": 42
+  }
+]

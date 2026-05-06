@@ -1,0 +1,28 @@
+{
+  "candidate_path": "outputs/averitec_candidates/hybrid_decoupled_verdictwrong_v1_api7b_full_binary_official/train_baseline.jsonl",
+  "template_data_dir": "data/generator_sft/averitec_hybrid_decoupled_verdictwrong_v1_api7b_full_binary_official_base",
+  "output_dir": "data/generator_sft/averitec_hybrid_decoupled_verdictwrong_v1_api7b_full_binary_official_filtered_goldmix_v1",
+  "scorer_run_dir": "outputs/verifier_runs/20260427_204014_distilroberta_averitec_hybrid_decoupled_verdictwrong_v1_api7b_full_binary_official_grounded",
+  "top_k": 1,
+  "selection_mode": "gold_consistent",
+  "min_score": null,
+  "min_score_margin": null,
+  "max_label_mismatch_advantage": null,
+  "append_base_record_for_selected": true,
+  "train_summary": {
+    "num_source_samples": 2556,
+    "num_output_records": 4708,
+    "num_selected_records": 2152,
+    "num_fallback_records": 404,
+    "num_base_records_appended_for_selected": 2152,
+    "top_k": 1,
+    "selection_mode": "gold_consistent",
+    "min_score": null,
+    "min_score_margin": null,
+    "max_label_mismatch_advantage": null,
+    "append_base_record_for_selected": true,
+    "fallback_reason_counts": {
+      "no_gold_consistent_candidate": 404
+    }
+  }
+}

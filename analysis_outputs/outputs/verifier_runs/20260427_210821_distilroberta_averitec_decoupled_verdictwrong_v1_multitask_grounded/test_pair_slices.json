@@ -1,0 +1,21 @@
+{
+  "predictions_path": "outputs/verifier_runs/20260427_210821_distilroberta_averitec_decoupled_verdictwrong_v1_multitask_grounded/test_predictions.jsonl",
+  "pair_path": "data/verifier_dataset_averitec_decoupled_verdictwrong_v1_grounded_candidate/pairs/test.jsonl",
+  "group_field": "negative_mode",
+  "overall_pairwise": {
+    "pairwise_accuracy": 0.647887323943662,
+    "num_pairs": 426
+  },
+  "group_pairwise": {
+    "ungrounded": {
+      "pairwise_accuracy": 0.6009389671361502,
+      "num_pairs": 213
+    },
+    "verdict_wrong": {
+      "pairwise_accuracy": 0.6948356807511737,
+      "num_pairs": 213
+    }
+  },
+  "num_predictions": 639,
+  "num_pairs": 426
+}

@@ -1,0 +1,83 @@
+{
+  "dataset_name": "fever",
+  "variants": {
+    "claim_only": {
+      "input_mode": "claim_only",
+      "splits": {
+        "train": {
+          "num_records": 1000,
+          "label_counts": {
+            "0": 500,
+            "1": 500
+          }
+        },
+        "dev": {
+          "num_records": 200,
+          "label_counts": {
+            "1": 100,
+            "0": 100
+          }
+        },
+        "test": {
+          "num_records": 200,
+          "label_counts": {
+            "0": 100,
+            "1": 100
+          }
+        }
+      }
+    },
+    "claim_positive": {
+      "input_mode": "claim_rationale",
+      "splits": {
+        "train": {
+          "num_records": 1000,
+          "label_counts": {
+            "0": 500,
+            "1": 500
+          }
+        },
+        "dev": {
+          "num_records": 200,
+          "label_counts": {
+            "1": 100,
+            "0": 100
+          }
+        },
+        "test": {
+          "num_records": 200,
+          "label_counts": {
+            "0": 100,
+            "1": 100
+          }
+        }
+      }
+    },
+    "claim_unsupported": {
+      "input_mode": "claim_rationale",
+      "splits": {
+        "train": {
+          "num_records": 1000,
+          "label_counts": {
+            "0": 500,
+            "1": 500
+          }
+        },
+        "dev": {
+          "num_records": 200,
+          "label_counts": {
+            "1": 100,
+            "0": 100
+          }
+        },
+        "test": {
+          "num_records": 200,
+          "label_counts": {
+            "0": 100,
+            "1": 100
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "backend": "api",
+  "model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+  "retries": 3,
+  "prompt_variant": "cross_prompt_v2",
+  "splits": {
+    "test": {
+      "processed": 0,
+      "skipped_existing": 198,
+      "failed": 2
+    }
+  }
+}

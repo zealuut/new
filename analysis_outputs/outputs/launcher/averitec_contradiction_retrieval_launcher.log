@@ -1,0 +1,31 @@
+[2026-04-18 18:55:26] launcher started
+[2026-04-18 18:55:26] starting first-pass verdict generation
+[2026-04-18 23:37:52] finished first-pass verdict generation
+[2026-04-18 23:37:52] starting retrieval-guided contradiction generation
+[2026-04-19 00:23:11] finished retrieval-guided contradiction generation
+[2026-04-19 00:23:11] waiting for gpu to become free
+[2026-04-19 00:23:11] free_mem=7919MiB gpu_util=100% compute_pids=1
+[2026-04-19 00:28:11] free_mem=7919MiB gpu_util=100% compute_pids=1
+[2026-04-19 00:33:11] free_mem=7919MiB gpu_util=87% compute_pids=1
+[2026-04-19 00:38:11] free_mem=7919MiB gpu_util=98% compute_pids=1
+[2026-04-19 00:43:11] free_mem=7919MiB gpu_util=61% compute_pids=1
+[2026-04-19 00:48:11] free_mem=7919MiB gpu_util=100% compute_pids=1
+[2026-04-19 00:53:11] free_mem=7919MiB gpu_util=96% compute_pids=1
+[2026-04-19 00:58:12] free_mem=7919MiB gpu_util=100% compute_pids=1
+[2026-04-19 01:03:12] free_mem=7919MiB gpu_util=97% compute_pids=1
+[2026-04-19 01:08:12] free_mem=7919MiB gpu_util=100% compute_pids=1
+[2026-04-19 01:13:12] free_mem=7919MiB gpu_util=99% compute_pids=1
+[2026-04-19 01:18:12] free_mem=7919MiB gpu_util=100% compute_pids=1
+[2026-04-19 01:23:12] free_mem=7919MiB gpu_util=100% compute_pids=1
+[2026-04-19 01:28:12] free_mem=7919MiB gpu_util=87% compute_pids=1
+[2026-04-19 01:33:12] free_mem=7919MiB gpu_util=96% compute_pids=1
+[2026-04-19 01:38:12] free_mem=7919MiB gpu_util=87% compute_pids=1
+[2026-04-19 01:43:12] free_mem=7919MiB gpu_util=97% compute_pids=1
+[2026-04-19 01:48:13] free_mem=7919MiB gpu_util=100% compute_pids=1
+[2026-04-19 01:53:13] free_mem=7919MiB gpu_util=100% compute_pids=1
+[2026-04-19 01:58:13] free_mem=7919MiB gpu_util=55% compute_pids=1
+[2026-04-19 02:03:13] free_mem=7919MiB gpu_util=87% compute_pids=1
+[2026-04-19 02:08:13] free_mem=7919MiB gpu_util=0% compute_pids=1
+[2026-04-19 02:13:13] free_mem=7919MiB gpu_util=100% compute_pids=1
+[2026-04-19 02:18:13] free_mem=24083MiB gpu_util=0% compute_pids=0
+[2026-04-19 02:18:13] gpu is free, starting verifier run

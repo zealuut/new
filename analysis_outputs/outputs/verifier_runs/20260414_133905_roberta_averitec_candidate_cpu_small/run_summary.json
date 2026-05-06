@@ -1,0 +1,33 @@
+{
+  "device": "cpu",
+  "input_mode": "full",
+  "train_examples": 300,
+  "dev_examples": 300,
+  "test_examples": 300,
+  "train_pairs": 1000,
+  "dev_pairs": 200,
+  "test_pairs": 200,
+  "best_checkpoint_path": "/home/xyz/New project/outputs/verifier_runs/20260414_133905_roberta_averitec_candidate_cpu_small/best_model.pt",
+  "dev_metrics": {
+    "accuracy": 0.6666666666666666,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "num_examples": 300,
+    "auroc": 0.559725,
+    "loss": 0.9243785676203276,
+    "pairwise_accuracy": 0.555,
+    "num_pairs": 200
+  },
+  "test_metrics": {
+    "accuracy": 0.6666666666666666,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "num_examples": 300,
+    "auroc": 0.57195,
+    "loss": 0.9242859733732123,
+    "pairwise_accuracy": 0.68,
+    "num_pairs": 200
+  }
+}

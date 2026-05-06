@@ -1,0 +1,30 @@
+2026-04-26 18:21:12 | launcher started
+2026-04-26 18:21:12 | gpu busy, waiting 300s
+2026-04-26 18:26:13 | gpu busy, waiting 300s
+2026-04-26 18:31:13 | gpu busy, waiting 300s
+2026-04-26 18:36:13 | gpu busy, waiting 300s
+2026-04-26 18:41:13 | gpu busy, waiting 300s
+2026-04-26 18:46:13 | gpu busy, waiting 300s
+2026-04-26 18:51:13 | gpu busy, waiting 300s
+2026-04-26 18:56:13 | gpu busy, waiting 300s
+2026-04-26 19:01:13 | gpu busy, waiting 300s
+2026-04-26 19:06:13 | gpu busy, waiting 300s
+2026-04-26 19:11:13 | gpu busy, waiting 300s
+2026-04-26 19:16:13 | gpu busy, waiting 300s
+2026-04-26 19:21:13 | gpu busy, waiting 300s
+2026-04-26 19:26:13 | gpu busy, waiting 300s
+2026-04-26 19:31:13 | gpu busy, waiting 300s
+2026-04-26 19:36:13 | gpu busy, waiting 300s
+2026-04-26 19:41:13 | gpu busy, waiting 300s
+2026-04-26 19:46:13 | gpu busy, waiting 300s
+2026-04-26 19:51:14 | gpu busy, waiting 300s
+2026-04-26 19:56:14 | gpu busy, waiting 300s
+2026-04-26 20:01:14 | gpu busy, waiting 300s
+2026-04-26 20:06:14 | gpu busy, waiting 300s
+2026-04-26 20:11:14 | gpu busy, waiting 300s
+2026-04-26 20:16:14 | gpu busy, waiting 300s
+2026-04-26 20:21:14 | gpu busy, waiting 300s
+2026-04-26 20:26:14 | gpu busy, waiting 300s
+2026-04-26 20:31:14 | gpu busy, waiting 300s
+2026-04-26 20:36:14 | gpu is free, starting multi_v3 grounded verifier
+2026-04-26 20:38:56 | multi_v3 grounded verifier finished

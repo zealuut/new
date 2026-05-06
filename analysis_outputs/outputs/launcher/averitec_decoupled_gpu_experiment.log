@@ -1,0 +1,17 @@
+Saved verifier dataset to data/verifier_dataset_averitec_decoupled_v1_candidate
+Saved generator SFT dataset to data/generator_sft/averitec_decoupled_v1_base
+Training complete. Outputs saved to /home/xyz/New project/outputs/verifier_runs/20260418_085913_distilroberta_averitec_decoupled_v1_api7b
+Verifier run: outputs/verifier_runs/20260418_085913_distilroberta_averitec_decoupled_v1_api7b
+Training complete. Outputs saved to /home/xyz/New project/outputs/generator_runs/20260418_085948_flan_t5_small_averitec_base_decoupled_v1_api7b
+Baseline generator run: outputs/generator_runs/20260418_085948_flan_t5_small_averitec_base_decoupled_v1_api7b
+Saved generator candidates to outputs/averitec_candidates/decoupled_v1_api7b/train_baseline.jsonl
+Saved generator candidates to outputs/averitec_candidates/decoupled_v1_api7b/test_baseline.jsonl
+Saved verifier_rerank results for 98 samples to outputs/averitec_rerank/decoupled_v1_api7b/test_baseline_verifier_rerank.jsonl
+Saved rerank evaluation outputs to outputs/averitec_eval/decoupled_v1_api7b/baseline_rerank
+Saved filtered generator dataset to data/generator_sft/averitec_decoupled_v1_filtered_top1
+Training complete. Outputs saved to /home/xyz/New project/outputs/generator_runs/20260418_090417_flan_t5_small_averitec_filtered_top1_decoupled_v1_api7b
+Filtered generator run: outputs/generator_runs/20260418_090417_flan_t5_small_averitec_filtered_top1_decoupled_v1_api7b
+Saved generator candidates to outputs/averitec_candidates/decoupled_v1_api7b/test_filtered.jsonl
+Saved verifier_rerank results for 98 samples to outputs/averitec_rerank/decoupled_v1_api7b/test_filtered_verifier_rerank.jsonl
+Saved rerank evaluation outputs to outputs/averitec_eval/decoupled_v1_api7b/comparison
+AVeriTeC decoupled GPU experiment complete.

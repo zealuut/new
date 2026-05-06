@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "splits": {
+    "train": {
+      "input_file": "train.jsonl",
+      "num_records": 1000,
+      "label_counts": {
+        "REFUTES": 500,
+        "SUPPORTS": 500
+      }
+    },
+    "dev": {
+      "input_file": "valid.jsonl",
+      "num_records": 200,
+      "label_counts": {
+        "REFUTES": 100,
+        "SUPPORTS": 100
+      }
+    },
+    "test": {
+      "input_file": "test.jsonl",
+      "num_records": 200,
+      "label_counts": {
+        "SUPPORTS": 100,
+        "REFUTES": 100
+      }
+    }
+  }
+}

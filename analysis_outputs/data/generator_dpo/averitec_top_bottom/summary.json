@@ -1,0 +1,24 @@
+{
+  "output_dir": "data/generator_dpo/averitec_top_bottom",
+  "scorer_run_dir": "outputs/verifier_runs/20260414_153528_roberta_averitec_candidate_gpu",
+  "train_summary": {
+    "candidate_path": "outputs/averitec_gpu/pseudo_candidates/train.jsonl",
+    "num_source_samples": 500,
+    "num_output_pairs": 443,
+    "num_skipped_margin": 57,
+    "num_skipped_invalid": 0,
+    "num_skipped_wrong_chosen": 0,
+    "min_score_margin": 0.01,
+    "require_chosen_correct": false
+  },
+  "dev_summary": {
+    "candidate_path": "outputs/averitec_gpu/pseudo_candidates/dev.jsonl",
+    "num_source_samples": 100,
+    "num_output_pairs": 86,
+    "num_skipped_margin": 14,
+    "num_skipped_invalid": 0,
+    "num_skipped_wrong_chosen": 0,
+    "min_score_margin": 0.01,
+    "require_chosen_correct": false
+  }
+}

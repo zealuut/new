@@ -1,0 +1,15 @@
+{
+  "method": "verifier_rerank",
+  "candidate_path": "outputs/averitec_candidates/decoupled_v1_api7b/test_filtered.jsonl",
+  "output_path": "outputs/averitec_rerank/decoupled_v1_api7b/test_filtered_verifier_rerank.jsonl",
+  "num_samples": 98,
+  "seed": 42,
+  "batch_size": 32,
+  "verifier_run_dir": "outputs/verifier_runs/20260418_085913_distilroberta_averitec_decoupled_v1_api7b",
+  "selected_candidate_type_counts": {
+    "generator_sample_0": 50,
+    "generator_sample_1": 20,
+    "generator_sample_2": 12,
+    "generator_sample_3": 16
+  }
+}

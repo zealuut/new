@@ -1,0 +1,24 @@
+{
+  "output_dir": "data/generator_dpo/averitec_hybrid_decoupled_verdictwrong_top_bottom",
+  "scorer_run_dir": "outputs/verifier_runs/20260427_202236_distilroberta_averitec_decoupled_verdictwrong_v1_api7b_full_binary_official_grounded",
+  "train_summary": {
+    "candidate_path": "outputs/averitec_candidates/hybrid_decoupled_verdictwrong_v1_api7b_full_binary_official/train_baseline.jsonl",
+    "num_source_samples": 2556,
+    "num_output_pairs": 127,
+    "num_skipped_margin": 2379,
+    "num_skipped_invalid": 0,
+    "num_skipped_wrong_chosen": 50,
+    "min_score_margin": 0.05,
+    "require_chosen_correct": true
+  },
+  "dev_summary": {
+    "candidate_path": "outputs/averitec_candidates/hybrid_decoupled_verdictwrong_v1_api7b_full_binary_official_dpo/dev_baseline.jsonl",
+    "num_source_samples": 211,
+    "num_output_pairs": 11,
+    "num_skipped_margin": 197,
+    "num_skipped_invalid": 0,
+    "num_skipped_wrong_chosen": 3,
+    "min_score_margin": 0.05,
+    "require_chosen_correct": true
+  }
+}

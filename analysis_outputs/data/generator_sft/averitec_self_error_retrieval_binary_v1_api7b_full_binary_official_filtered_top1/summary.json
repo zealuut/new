@@ -1,0 +1,14 @@
+{
+  "candidate_path": "outputs/averitec_candidates/self_error_retrieval_binary_v1_api7b_full_binary_official/train_baseline.jsonl",
+  "template_data_dir": "data/generator_sft/averitec_self_error_retrieval_binary_v1_api7b_full_binary_official_base",
+  "output_dir": "data/generator_sft/averitec_self_error_retrieval_binary_v1_api7b_full_binary_official_filtered_top1",
+  "scorer_run_dir": "outputs/verifier_runs/20260421_175812_distilroberta_averitec_self_error_retrieval_binary_v1_api7b_full_binary_official",
+  "top_k": 1,
+  "train_summary": {
+    "num_source_samples": 2570,
+    "num_output_records": 2570,
+    "num_selected_records": 2570,
+    "num_fallback_records": 0,
+    "top_k": 1
+  }
+}

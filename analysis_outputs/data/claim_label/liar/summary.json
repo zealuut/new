@@ -1,0 +1,83 @@
+{
+  "dataset_name": "liar",
+  "variants": {
+    "claim_only": {
+      "input_mode": "claim_only",
+      "splits": {
+        "train": {
+          "num_records": 500,
+          "label_counts": {
+            "0": 250,
+            "1": 250
+          }
+        },
+        "dev": {
+          "num_records": 100,
+          "label_counts": {
+            "1": 50,
+            "0": 50
+          }
+        },
+        "test": {
+          "num_records": 100,
+          "label_counts": {
+            "0": 50,
+            "1": 50
+          }
+        }
+      }
+    },
+    "claim_positive": {
+      "input_mode": "claim_rationale",
+      "splits": {
+        "train": {
+          "num_records": 500,
+          "label_counts": {
+            "0": 250,
+            "1": 250
+          }
+        },
+        "dev": {
+          "num_records": 100,
+          "label_counts": {
+            "1": 50,
+            "0": 50
+          }
+        },
+        "test": {
+          "num_records": 100,
+          "label_counts": {
+            "0": 50,
+            "1": 50
+          }
+        }
+      }
+    },
+    "claim_unsupported": {
+      "input_mode": "claim_rationale",
+      "splits": {
+        "train": {
+          "num_records": 500,
+          "label_counts": {
+            "0": 250,
+            "1": 250
+          }
+        },
+        "dev": {
+          "num_records": 100,
+          "label_counts": {
+            "1": 50,
+            "0": 50
+          }
+        },
+        "test": {
+          "num_records": 100,
+          "label_counts": {
+            "0": 50,
+            "1": 50
+          }
+        }
+      }
+    }
+  }
+}

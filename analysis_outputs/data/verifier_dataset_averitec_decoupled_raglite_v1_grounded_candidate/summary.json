@@ -1,0 +1,70 @@
+{
+  "input_dir": "data/processed_rationales_averitec_decoupled_raglite_v1_api7b_full_binary_official",
+  "schema": "grounded_decoupled",
+  "label_mode": "candidate",
+  "splits": {
+    "train": {
+      "source_samples": 2574,
+      "classification_examples": 7722,
+      "pair_examples": 5148,
+      "classification_label_counts": {
+        "1": 2574,
+        "0": 5148
+      },
+      "grounded_counts": {
+        "1": 2574,
+        "0": 5148
+      },
+      "verdict_correct_counts": {
+        "1": 5148,
+        "0": 2574
+      },
+      "negative_mode_counts": {
+        "verdict_wrong": 2574,
+        "ungrounded": 2574
+      }
+    },
+    "dev": {
+      "source_samples": 213,
+      "classification_examples": 639,
+      "pair_examples": 426,
+      "classification_label_counts": {
+        "1": 213,
+        "0": 426
+      },
+      "grounded_counts": {
+        "1": 213,
+        "0": 426
+      },
+      "verdict_correct_counts": {
+        "1": 426,
+        "0": 213
+      },
+      "negative_mode_counts": {
+        "verdict_wrong": 213,
+        "ungrounded": 213
+      }
+    },
+    "test": {
+      "source_samples": 212,
+      "classification_examples": 636,
+      "pair_examples": 424,
+      "classification_label_counts": {
+        "1": 212,
+        "0": 424
+      },
+      "grounded_counts": {
+        "1": 212,
+        "0": 424
+      },
+      "verdict_correct_counts": {
+        "1": 424,
+        "0": 212
+      },
+      "negative_mode_counts": {
+        "verdict_wrong": 212,
+        "ungrounded": 212
+      }
+    }
+  }
+}

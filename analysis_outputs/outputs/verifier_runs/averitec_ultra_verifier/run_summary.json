@@ -1,0 +1,33 @@
+{
+  "device": "cpu",
+  "input_mode": "full",
+  "train_examples": 30,
+  "dev_examples": 30,
+  "test_examples": 30,
+  "train_pairs": 1000,
+  "dev_pairs": 200,
+  "test_pairs": 200,
+  "best_checkpoint_path": "outputs/verifier_runs/averitec_ultra_verifier/best_model.pt",
+  "dev_metrics": {
+    "accuracy": 0.6666666666666666,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "num_examples": 30,
+    "auroc": 0.56,
+    "loss": 0.9325947761535645,
+    "pairwise_accuracy": 0.3,
+    "num_pairs": 20
+  },
+  "test_metrics": {
+    "accuracy": 0.6666666666666666,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "num_examples": 30,
+    "auroc": 0.5549999999999999,
+    "loss": 0.9323447346687317,
+    "pairwise_accuracy": 0.3,
+    "num_pairs": 20
+  }
+}

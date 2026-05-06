@@ -1,0 +1,29 @@
+{
+  "input_dir": "data/processed_rationales_averitec_self_error_retrieval_binary_v1_api7b_full_binary_official",
+  "output_dir": "data/generator_sft/averitec_self_error_retrieval_binary_v1_api7b_full_binary_official_base",
+  "rationale_field": "positive_rationale",
+  "input_mode": "claim_evidence",
+  "splits": {
+    "train": {
+      "num_examples": 2570,
+      "target_verdict_counts": {
+        "SUPPORTS": 841,
+        "REFUTES": 1729
+      }
+    },
+    "dev": {
+      "num_examples": 212,
+      "target_verdict_counts": {
+        "REFUTES": 151,
+        "SUPPORTS": 61
+      }
+    },
+    "test": {
+      "num_examples": 212,
+      "target_verdict_counts": {
+        "REFUTES": 152,
+        "SUPPORTS": 60
+      }
+    }
+  }
+}

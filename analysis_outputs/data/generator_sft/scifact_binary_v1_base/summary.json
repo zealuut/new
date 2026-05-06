@@ -1,0 +1,29 @@
+{
+  "input_dir": "data/processed_rationales_scifact_binary_v1_api7b",
+  "output_dir": "data/generator_sft/scifact_binary_v1_base",
+  "rationale_field": "positive_rationale",
+  "input_mode": "claim_evidence",
+  "splits": {
+    "train": {
+      "num_examples": 501,
+      "target_verdict_counts": {
+        "REFUTES": 170,
+        "SUPPORTS": 331
+      }
+    },
+    "dev": {
+      "num_examples": 94,
+      "target_verdict_counts": {
+        "REFUTES": 33,
+        "SUPPORTS": 61
+      }
+    },
+    "test": {
+      "num_examples": 94,
+      "target_verdict_counts": {
+        "REFUTES": 31,
+        "SUPPORTS": 63
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "device": "cuda",
+  "model_name": "google/flan-t5-small",
+  "input_mode": "claim_evidence",
+  "train_examples": 2570,
+  "dev_examples": 212,
+  "test_examples": 212,
+  "best_checkpoint_path": "/home/xyz/New project/outputs/generator_runs/20260421_184419_flan_t5_small_averitec_base_self_error_retrieval_binary_v1_api7b_full_binary_official/best_model",
+  "dev_metrics": {
+    "accuracy": 0.7122641509433962,
+    "macro_precision": 0.3561320754716981,
+    "macro_recall": 0.5,
+    "macro_f1": 0.41597796143250687,
+    "num_examples": 212,
+    "parse_rate": 1.0
+  },
+  "test_metrics": {
+    "accuracy": 0.7169811320754716,
+    "macro_precision": 0.3584905660377358,
+    "macro_recall": 0.5,
+    "macro_f1": 0.4175824175824176,
+    "num_examples": 212,
+    "parse_rate": 1.0
+  }
+}

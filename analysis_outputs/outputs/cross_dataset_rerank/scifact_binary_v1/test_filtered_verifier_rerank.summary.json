@@ -1,0 +1,15 @@
+{
+  "method": "verifier_rerank",
+  "candidate_path": "outputs/cross_dataset_candidates/scifact_binary_v1/test_filtered.jsonl",
+  "output_path": "outputs/cross_dataset_rerank/scifact_binary_v1/test_filtered_verifier_rerank.jsonl",
+  "num_samples": 94,
+  "seed": 42,
+  "batch_size": 32,
+  "verifier_run_dir": "outputs/verifier_runs/20260428_003157_distilroberta_scifact_binary_v1",
+  "selected_candidate_type_counts": {
+    "generator_sample_0": 53,
+    "generator_sample_2": 15,
+    "generator_sample_3": 7,
+    "generator_sample_1": 19
+  }
+}

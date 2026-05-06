@@ -1,0 +1,29 @@
+{
+  "input_dir": "/home/xyz/New project/data/processed_rationales_averitec_decoupled_v1_api7b",
+  "output_dir": "data/generator_sft/averitec_decoupled_v1_base",
+  "rationale_field": "positive_rationale",
+  "input_mode": "claim_evidence",
+  "splits": {
+    "train": {
+      "num_examples": 491,
+      "target_verdict_counts": {
+        "REFUTES": 246,
+        "SUPPORTS": 245
+      }
+    },
+    "dev": {
+      "num_examples": 97,
+      "target_verdict_counts": {
+        "REFUTES": 47,
+        "SUPPORTS": 50
+      }
+    },
+    "test": {
+      "num_examples": 98,
+      "target_verdict_counts": {
+        "REFUTES": 48,
+        "SUPPORTS": 50
+      }
+    }
+  }
+}

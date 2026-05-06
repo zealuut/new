@@ -1,0 +1,28 @@
+{
+  "candidate_path": "outputs/cross_dataset_candidates/scifact_binary_v1/train_baseline.jsonl",
+  "template_data_dir": "data/generator_sft/scifact_binary_v1_base",
+  "output_dir": "data/generator_sft/scifact_binary_v1_filtered_goldmix_v1",
+  "scorer_run_dir": "outputs/verifier_runs/20260428_003157_distilroberta_scifact_binary_v1",
+  "top_k": 1,
+  "selection_mode": "gold_consistent",
+  "min_score": null,
+  "min_score_margin": null,
+  "max_label_mismatch_advantage": null,
+  "append_base_record_for_selected": true,
+  "train_summary": {
+    "num_source_samples": 501,
+    "num_output_records": 963,
+    "num_selected_records": 462,
+    "num_fallback_records": 39,
+    "num_base_records_appended_for_selected": 462,
+    "top_k": 1,
+    "selection_mode": "gold_consistent",
+    "min_score": null,
+    "min_score_margin": null,
+    "max_label_mismatch_advantage": null,
+    "append_base_record_for_selected": true,
+    "fallback_reason_counts": {
+      "no_gold_consistent_candidate": 39
+    }
+  }
+}

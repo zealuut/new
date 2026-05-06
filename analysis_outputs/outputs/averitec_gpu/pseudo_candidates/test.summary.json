@@ -1,0 +1,9 @@
+{
+  "input_path": "data/processed_rationales_averitec_server/test.jsonl",
+  "output_path": "outputs/averitec_gpu/pseudo_candidates/test.jsonl",
+  "num_samples": 100,
+  "num_candidates": 300,
+  "candidates_per_sample": 3,
+  "shuffle_candidate_order": true,
+  "seed": 42
+}

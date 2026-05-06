@@ -1,0 +1,14 @@
+{
+  "method": "rule_based",
+  "candidate_path": "outputs/averitec_gpu/pseudo_candidates/test.jsonl",
+  "output_path": "outputs/averitec_gpu/rerank/test_rule.jsonl",
+  "num_samples": 100,
+  "seed": 42,
+  "batch_size": 16,
+  "verifier_run_dir": null,
+  "selected_candidate_type_counts": {
+    "gold_like_positive": 69,
+    "unsupported_negative": 13,
+    "contradiction_negative": 18
+  }
+}

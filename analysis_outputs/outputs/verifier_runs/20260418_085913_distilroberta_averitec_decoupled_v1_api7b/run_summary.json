@@ -1,0 +1,33 @@
+{
+  "device": "cuda",
+  "input_mode": "full",
+  "train_examples": 1473,
+  "dev_examples": 291,
+  "test_examples": 294,
+  "train_pairs": 982,
+  "dev_pairs": 194,
+  "test_pairs": 196,
+  "best_checkpoint_path": "/home/xyz/New project/outputs/verifier_runs/20260418_085913_distilroberta_averitec_decoupled_v1_api7b/best_model.pt",
+  "dev_metrics": {
+    "accuracy": 0.8556701030927835,
+    "precision": 0.9824561403508771,
+    "recall": 0.5773195876288659,
+    "f1": 0.7272727272727273,
+    "num_examples": 291,
+    "auroc": 0.9159846955043044,
+    "loss": 0.3664263799786568,
+    "pairwise_accuracy": 0.634020618556701,
+    "num_pairs": 194
+  },
+  "test_metrics": {
+    "accuracy": 0.8605442176870748,
+    "precision": 0.9830508474576272,
+    "recall": 0.5918367346938775,
+    "f1": 0.7388535031847133,
+    "num_examples": 294,
+    "auroc": 0.9232871720116618,
+    "loss": 0.43241120874881744,
+    "pairwise_accuracy": 0.6479591836734694,
+    "num_pairs": 196
+  }
+}

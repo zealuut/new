@@ -1,0 +1,44 @@
+{
+  "input_dir": "/home/xyz/New project/data/processed_rationales_averitec_binary_generic_v1_api7b",
+  "schema": "binary_generic",
+  "splits": {
+    "train": {
+      "source_samples": 380,
+      "classification_examples": 760,
+      "pair_examples": 380,
+      "classification_label_counts": {
+        "1": 380,
+        "0": 380
+      },
+      "negative_mode_counts": {
+        "unsupported": 3,
+        "contradiction": 377
+      }
+    },
+    "dev": {
+      "source_samples": 75,
+      "classification_examples": 150,
+      "pair_examples": 75,
+      "classification_label_counts": {
+        "1": 75,
+        "0": 75
+      },
+      "negative_mode_counts": {
+        "contradiction": 75
+      }
+    },
+    "test": {
+      "source_samples": 81,
+      "classification_examples": 162,
+      "pair_examples": 81,
+      "classification_label_counts": {
+        "1": 81,
+        "0": 81
+      },
+      "negative_mode_counts": {
+        "unsupported": 2,
+        "contradiction": 79
+      }
+    }
+  }
+}

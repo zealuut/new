@@ -1,0 +1,46 @@
+[2026-04-15 23:03:56] launcher started
+[2026-04-15 23:04:41] launcher started
+[2026-04-15 23:04:41] free_mem=20681MiB gpu_util=100% compute_pids=1
+[2026-04-15 23:09:41] free_mem=20681MiB gpu_util=91% compute_pids=1
+[2026-04-15 23:14:41] free_mem=20681MiB gpu_util=100% compute_pids=1
+[2026-04-15 23:19:41] free_mem=20681MiB gpu_util=100% compute_pids=1
+[2026-04-15 23:24:41] free_mem=20681MiB gpu_util=100% compute_pids=1
+[2026-04-15 23:29:41] free_mem=20681MiB gpu_util=91% compute_pids=1
+[2026-04-15 23:34:41] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-15 23:39:42] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-15 23:44:42] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-15 23:49:42] free_mem=7911MiB gpu_util=91% compute_pids=1
+[2026-04-15 23:54:42] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-15 23:59:42] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-16 00:04:42] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-16 00:09:42] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-16 00:14:42] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-16 00:19:42] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-16 00:24:42] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-16 00:29:43] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-16 00:34:43] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-16 00:39:43] free_mem=7911MiB gpu_util=15% compute_pids=1
+[2026-04-16 00:44:43] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-16 00:49:43] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-16 00:54:43] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-16 00:59:43] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-16 01:04:43] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-16 01:09:43] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-16 01:14:43] free_mem=7911MiB gpu_util=95% compute_pids=1
+[2026-04-16 01:19:44] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-16 01:24:44] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-16 01:29:44] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-16 01:34:44] free_mem=7911MiB gpu_util=91% compute_pids=1
+[2026-04-16 01:39:44] free_mem=7911MiB gpu_util=91% compute_pids=1
+[2026-04-16 01:44:44] free_mem=7911MiB gpu_util=93% compute_pids=1
+[2026-04-16 01:49:44] free_mem=7911MiB gpu_util=91% compute_pids=1
+[2026-04-16 01:54:44] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-16 01:59:44] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-16 02:04:44] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-16 02:09:45] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-16 02:14:45] free_mem=7911MiB gpu_util=91% compute_pids=1
+[2026-04-16 02:19:45] free_mem=7911MiB gpu_util=100% compute_pids=1
+[2026-04-16 02:24:45] free_mem=7911MiB gpu_util=91% compute_pids=1
+[2026-04-16 02:29:45] free_mem=7911MiB gpu_util=91% compute_pids=1
+[2026-04-16 02:34:45] free_mem=24083MiB gpu_util=0% compute_pids=0
+[2026-04-16 02:34:45] gpu is free, starting local rationale generation

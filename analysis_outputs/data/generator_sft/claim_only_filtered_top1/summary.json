@@ -1,0 +1,14 @@
+{
+  "candidate_path": "outputs\\generator_candidates\\flan_t5_base_claim_only\\train_n4.jsonl",
+  "template_data_dir": "data\\generator_sft\\claim_only_base",
+  "output_dir": "data\\generator_sft\\claim_only_filtered_top1",
+  "scorer_run_dir": "outputs\\verifier_runs\\20260403_181228_roberta_claim_only_candidate",
+  "top_k": 1,
+  "train_summary": {
+    "num_source_samples": 1000,
+    "num_output_records": 1000,
+    "num_selected_records": 1000,
+    "num_fallback_records": 0,
+    "top_k": 1
+  }
+}

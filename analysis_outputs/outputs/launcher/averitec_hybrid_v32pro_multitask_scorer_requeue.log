@@ -1,0 +1,15 @@
+2026-05-02 16:13:15 | waiting for gpu, current=5596, 85
+2026-05-02 16:18:15 | waiting for gpu, current=5596, 98
+2026-05-02 16:23:15 | waiting for gpu, current=5596, 98
+2026-05-02 16:28:15 | waiting for gpu, current=5596, 88
+2026-05-02 16:33:15 | waiting for gpu, current=5596, 0
+2026-05-02 16:38:15 | waiting for gpu, current=5596, 0
+2026-05-02 16:43:16 | gpu free, starting scorer run
+Training complete. Outputs saved to /home/xyz/New project/outputs/verifier_runs/20260502_164322_distilroberta_averitec_hybrid_decoupled_verdictwrong_v1_v32pro_full_binary_official_multitask_grounded
+Multitask verifier run: outputs/verifier_runs/20260502_164322_distilroberta_averitec_hybrid_decoupled_verdictwrong_v1_v32pro_full_binary_official_multitask_grounded
+Saved pair slice analysis to outputs/verifier_runs/20260502_164322_distilroberta_averitec_hybrid_decoupled_verdictwrong_v1_v32pro_full_binary_official_multitask_grounded/test_pair_slices.json
+Saved verifier_rerank results for 214 samples to outputs/averitec_rerank/hybrid_decoupled_verdictwrong_v1_v32pro_full_binary_official_multitask/test_baseline_multitask_verifier_rerank.jsonl
+Saved verifier_rerank results for 214 samples to outputs/averitec_rerank/hybrid_decoupled_verdictwrong_v1_v32pro_full_binary_official_multitask/test_filtered_multitask_verifier_rerank.jsonl
+Saved first_candidate results for 214 samples to outputs/averitec_rerank/hybrid_decoupled_verdictwrong_v1_v32pro_full_binary_official_multitask/test_filtered_first_candidate.jsonl
+Saved rerank evaluation outputs to outputs/averitec_eval/hybrid_decoupled_verdictwrong_v1_v32pro_full_binary_official_multitask/comparison
+AVeriTeC V3.2 multitask scorer experiment complete.

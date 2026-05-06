@@ -1,0 +1,12 @@
+{
+  "method": "first_candidate_n8",
+  "candidate_path": "outputs/averitec_candidates/hybrid_base_n8_verdictwrong_rerank_sweep/test_n8.jsonl",
+  "output_path": "outputs/averitec_rerank/hybrid_base_n8_verdictwrong_rerank_sweep/test_n8_first.jsonl",
+  "num_samples": 212,
+  "seed": 42,
+  "batch_size": 16,
+  "verifier_run_dir": null,
+  "selected_candidate_type_counts": {
+    "generator_sample_0": 212
+  }
+}

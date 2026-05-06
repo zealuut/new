@@ -1,0 +1,46 @@
+[
+  {
+    "method": "verifier_rerank",
+    "result_path": "outputs/averitec_rerank/test_baseline_verifier_rerank.jsonl",
+    "num_samples": 100,
+    "accuracy": 0.61,
+    "macro_precision": 0.6136833402232327,
+    "macro_recall": 0.61,
+    "macro_f1": 0.6068152031454783,
+    "selected_candidate_type_counts": {
+      "generator_sample_2": 15,
+      "generator_sample_0": 51,
+      "generator_sample_3": 14,
+      "generator_sample_1": 20
+    },
+    "selected_candidate_type_ratios": {
+      "generator_sample_0": 0.51,
+      "generator_sample_1": 0.2,
+      "generator_sample_2": 0.15,
+      "generator_sample_3": 0.14
+    },
+    "num_errors": 39
+  },
+  {
+    "method": "verifier_rerank",
+    "result_path": "outputs/averitec_rerank/test_filtered_verifier_rerank.jsonl",
+    "num_samples": 100,
+    "accuracy": 0.51,
+    "macro_precision": 0.5221043324491601,
+    "macro_recall": 0.51,
+    "macro_f1": 0.43227899432278993,
+    "selected_candidate_type_counts": {
+      "generator_sample_1": 18,
+      "generator_sample_0": 60,
+      "generator_sample_2": 14,
+      "generator_sample_3": 8
+    },
+    "selected_candidate_type_ratios": {
+      "generator_sample_0": 0.6,
+      "generator_sample_1": 0.18,
+      "generator_sample_2": 0.14,
+      "generator_sample_3": 0.08
+    },
+    "num_errors": 49
+  }
+]

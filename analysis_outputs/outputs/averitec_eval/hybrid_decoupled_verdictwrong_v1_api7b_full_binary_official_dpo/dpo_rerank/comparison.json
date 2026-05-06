@@ -1,0 +1,24 @@
+[
+  {
+    "method": "verifier_rerank",
+    "result_path": "outputs/averitec_rerank/hybrid_decoupled_verdictwrong_v1_api7b_full_binary_official_dpo/test_dpo_verifier_rerank.jsonl",
+    "num_samples": 212,
+    "accuracy": 0.7122641509433962,
+    "macro_precision": 0.3578199052132701,
+    "macro_recall": 0.4967105263157895,
+    "macro_f1": 0.41597796143250687,
+    "selected_candidate_type_counts": {
+      "generator_sample_1": 28,
+      "generator_sample_0": 107,
+      "generator_sample_3": 39,
+      "generator_sample_2": 38
+    },
+    "selected_candidate_type_ratios": {
+      "generator_sample_0": 0.5047169811320755,
+      "generator_sample_1": 0.1320754716981132,
+      "generator_sample_2": 0.1792452830188679,
+      "generator_sample_3": 0.18396226415094338
+    },
+    "num_errors": 61
+  }
+]

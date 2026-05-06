@@ -1,0 +1,25 @@
+{
+  "device": "cuda",
+  "model_name": "sentence-transformers/gtr-t5-base",
+  "input_mode": "claim_evidence",
+  "train_examples": 100,
+  "dev_examples": 20,
+  "test_examples": 20,
+  "best_checkpoint_path": "outputs/generator_runs/averitec_probe/best_model",
+  "dev_metrics": {
+    "accuracy": 0.45,
+    "macro_precision": 0.225,
+    "macro_recall": 0.5,
+    "macro_f1": 0.3103448275862069,
+    "num_examples": 20,
+    "parse_rate": 0.0
+  },
+  "test_metrics": {
+    "accuracy": 0.3,
+    "macro_precision": 0.15,
+    "macro_recall": 0.5,
+    "macro_f1": 0.23076923076923078,
+    "num_examples": 20,
+    "parse_rate": 0.0
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "run_dir": "outputs/generator_runs/20260421_190029_flan_t5_small_averitec_filtered_top1_self_error_retrieval_binary_v1_api7b_full_binary_official",
+  "input_path": "data/generator_sft/averitec_self_error_retrieval_binary_v1_api7b_full_binary_official_base/test.jsonl",
+  "output_path": "outputs/averitec_candidates/self_error_retrieval_binary_v1_api7b_full_binary_official/test_filtered.jsonl",
+  "num_samples": 212,
+  "num_candidates_per_sample": 4,
+  "do_sample": true,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "num_beams": 1,
+  "input_mode": "claim_evidence",
+  "parse_rate": 1.0,
+  "num_total_candidates": 848
+}

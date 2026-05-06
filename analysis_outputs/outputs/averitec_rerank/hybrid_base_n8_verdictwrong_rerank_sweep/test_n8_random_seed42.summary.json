@@ -1,0 +1,19 @@
+{
+  "method": "random_candidate_n8_seed42",
+  "candidate_path": "outputs/averitec_candidates/hybrid_base_n8_verdictwrong_rerank_sweep/test_n8.jsonl",
+  "output_path": "outputs/averitec_rerank/hybrid_base_n8_verdictwrong_rerank_sweep/test_n8_random_seed42.jsonl",
+  "num_samples": 212,
+  "seed": 42,
+  "batch_size": 16,
+  "verifier_run_dir": null,
+  "selected_candidate_type_counts": {
+    "generator_sample_6": 27,
+    "generator_sample_2": 25,
+    "generator_sample_0": 28,
+    "generator_sample_1": 27,
+    "generator_sample_5": 28,
+    "generator_sample_4": 23,
+    "generator_sample_7": 31,
+    "generator_sample_3": 23
+  }
+}

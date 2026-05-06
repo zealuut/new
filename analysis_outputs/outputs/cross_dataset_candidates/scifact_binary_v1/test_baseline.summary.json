@@ -1,0 +1,14 @@
+{
+  "run_dir": "outputs/generator_runs/flan_t5_small_scifact_binary_v1_base",
+  "input_path": "data/generator_sft/scifact_binary_v1_base/test.jsonl",
+  "output_path": "outputs/cross_dataset_candidates/scifact_binary_v1/test_baseline.jsonl",
+  "num_samples": 94,
+  "num_candidates_per_sample": 4,
+  "do_sample": true,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "num_beams": 1,
+  "input_mode": "claim_evidence",
+  "parse_rate": 1.0,
+  "num_total_candidates": 376
+}

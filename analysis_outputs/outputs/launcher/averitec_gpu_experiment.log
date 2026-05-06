@@ -1,0 +1,17 @@
+Saved verifier dataset to data/verifier_dataset_averitec_candidate
+Saved generator SFT dataset to data/generator_sft/averitec_base
+Training complete. Outputs saved to /home/xyz/New project/outputs/verifier_runs/20260415_140002_distilroberta_averitec_candidate_gpu
+Verifier run: outputs/verifier_runs/20260415_140002_distilroberta_averitec_candidate_gpu
+Training complete. Outputs saved to /home/xyz/New project/outputs/generator_runs/20260415_140039_flan_t5_small_averitec_base_gpu
+Baseline generator run: outputs/generator_runs/20260415_140039_flan_t5_small_averitec_base_gpu
+Saved generator candidates to outputs/averitec_candidates/train_baseline.jsonl
+Saved generator candidates to outputs/averitec_candidates/test_baseline.jsonl
+Saved verifier_rerank results for 100 samples to outputs/averitec_rerank/test_baseline_verifier_rerank.jsonl
+Saved rerank evaluation outputs to outputs/averitec_eval/baseline_rerank
+Saved filtered generator dataset to data/generator_sft/averitec_filtered_top1
+Training complete. Outputs saved to /home/xyz/New project/outputs/generator_runs/20260415_140515_flan_t5_small_averitec_filtered_top1_gpu
+Filtered generator run: outputs/generator_runs/20260415_140515_flan_t5_small_averitec_filtered_top1_gpu
+Saved generator candidates to outputs/averitec_candidates/test_filtered.jsonl
+Saved verifier_rerank results for 100 samples to outputs/averitec_rerank/test_filtered_verifier_rerank.jsonl
+Saved rerank evaluation outputs to outputs/averitec_eval/comparison
+AVeriTeC GPU experiment complete.

@@ -1,0 +1,28 @@
+{
+  "backend": "api",
+  "model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+  "retries": 3,
+  "prompt_variant": "averitec_rules_only_v2",
+  "request_timeout": 120,
+  "max_output_tokens": 512,
+  "splits": {
+    "train": {
+      "seen": 500,
+      "processed": 499,
+      "skipped_existing": 0,
+      "failed": 1
+    },
+    "dev": {
+      "seen": 100,
+      "processed": 100,
+      "skipped_existing": 0,
+      "failed": 0
+    },
+    "test": {
+      "seen": 100,
+      "processed": 99,
+      "skipped_existing": 0,
+      "failed": 1
+    }
+  }
+}

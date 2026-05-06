@@ -1,0 +1,62 @@
+[
+  {
+    "method": "first_candidate",
+    "result_path": "outputs/averitec_rerank/hybrid_decoupled_verdictwrong_v1_v32pro_full_binary_official_multitask/test_filtered_first_candidate.jsonl",
+    "num_samples": 214,
+    "accuracy": 0.7616822429906542,
+    "macro_precision": 0.7850378787878788,
+    "macro_recall": 0.5967534554805528,
+    "macro_f1": 0.5961815961815962,
+    "selected_candidate_type_counts": {
+      "generator_sample_0": 214
+    },
+    "selected_candidate_type_ratios": {
+      "generator_sample_0": 1.0
+    },
+    "num_errors": 51
+  },
+  {
+    "method": "verifier_rerank",
+    "result_path": "outputs/averitec_rerank/hybrid_decoupled_verdictwrong_v1_v32pro_full_binary_official_multitask/test_baseline_multitask_verifier_rerank.jsonl",
+    "num_samples": 214,
+    "accuracy": 0.7289719626168224,
+    "macro_precision": 0.7636363636363637,
+    "macro_recall": 0.5295189113896925,
+    "macro_f1": 0.48049556336849153,
+    "selected_candidate_type_counts": {
+      "generator_sample_3": 33,
+      "generator_sample_0": 112,
+      "generator_sample_2": 37,
+      "generator_sample_1": 32
+    },
+    "selected_candidate_type_ratios": {
+      "generator_sample_0": 0.5233644859813084,
+      "generator_sample_1": 0.14953271028037382,
+      "generator_sample_2": 0.17289719626168223,
+      "generator_sample_3": 0.1542056074766355
+    },
+    "num_errors": 58
+  },
+  {
+    "method": "verifier_rerank",
+    "result_path": "outputs/averitec_rerank/hybrid_decoupled_verdictwrong_v1_v32pro_full_binary_official_multitask/test_filtered_multitask_verifier_rerank.jsonl",
+    "num_samples": 214,
+    "accuracy": 0.7242990654205608,
+    "macro_precision": 0.736904761904762,
+    "macro_recall": 0.5213221900782171,
+    "macro_f1": 0.4648866285229922,
+    "selected_candidate_type_counts": {
+      "generator_sample_1": 29,
+      "generator_sample_0": 117,
+      "generator_sample_3": 32,
+      "generator_sample_2": 36
+    },
+    "selected_candidate_type_ratios": {
+      "generator_sample_0": 0.5467289719626168,
+      "generator_sample_1": 0.13551401869158877,
+      "generator_sample_2": 0.16822429906542055,
+      "generator_sample_3": 0.14953271028037382
+    },
+    "num_errors": 59
+  }
+]

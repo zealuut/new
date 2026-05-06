@@ -1,0 +1,45 @@
+{
+  "backend": "api",
+  "model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+  "generation_strategy": "decoupled_v1_contradiction_retrieval_v1",
+  "seed_dir": "/home/xyz/New project/data/processed_rationales_averitec_decoupled_v1_api7b",
+  "firstpass_dir": "/home/xyz/New project/data/averitec_firstpass_v1_api7b",
+  "retrieval_split": "train",
+  "top_k": 2,
+  "retrieval_pool_counts": {
+    "correct": 369,
+    "wrong": 94
+  },
+  "retries": 3,
+  "request_timeout": 120,
+  "max_output_tokens": 256,
+  "splits": {
+    "train": {
+      "seen": 491,
+      "processed": 454,
+      "skipped_existing": 0,
+      "seed_fallback": 37,
+      "missing_firstpass": 37,
+      "empty_retrieval": 0,
+      "generation_failures": 0
+    },
+    "dev": {
+      "seen": 97,
+      "processed": 94,
+      "skipped_existing": 0,
+      "seed_fallback": 3,
+      "missing_firstpass": 3,
+      "empty_retrieval": 0,
+      "generation_failures": 0
+    },
+    "test": {
+      "seen": 98,
+      "processed": 95,
+      "skipped_existing": 0,
+      "seed_fallback": 3,
+      "missing_firstpass": 3,
+      "empty_retrieval": 0,
+      "generation_failures": 0
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "run_dir": "outputs/generator_runs/20260415_140039_flan_t5_small_averitec_base_gpu",
+  "input_path": "data/generator_sft/averitec_base/test.jsonl",
+  "output_path": "outputs/averitec_candidates/test_baseline.jsonl",
+  "num_samples": 100,
+  "num_candidates_per_sample": 4,
+  "do_sample": true,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "num_beams": 1,
+  "input_mode": "claim_evidence",
+  "parse_rate": 1.0,
+  "num_total_candidates": 400
+}

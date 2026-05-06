@@ -1,0 +1,48 @@
+{
+  "input_dir": "data/averitec_firstpass_multi_v3_api7b_full_binary_official",
+  "schema": "multi_v3_old",
+  "splits": {
+    "train": {
+      "source_samples": 2591,
+      "classification_examples": 6497,
+      "pair_examples": 711,
+      "classification_label_counts": {
+        "1": 4843,
+        "0": 1654
+      },
+      "predicted_label_counts": {
+        "SUPPORTS": 3308,
+        "REFUTES": 3189
+      },
+      "disagreement_samples": 264
+    },
+    "dev": {
+      "source_samples": 213,
+      "classification_examples": 524,
+      "pair_examples": 52,
+      "classification_label_counts": {
+        "1": 406,
+        "0": 118
+      },
+      "predicted_label_counts": {
+        "REFUTES": 276,
+        "SUPPORTS": 248
+      },
+      "disagreement_samples": 19
+    },
+    "test": {
+      "source_samples": 214,
+      "classification_examples": 538,
+      "pair_examples": 48,
+      "classification_label_counts": {
+        "1": 363,
+        "0": 175
+      },
+      "predicted_label_counts": {
+        "REFUTES": 241,
+        "SUPPORTS": 297
+      },
+      "disagreement_samples": 19
+    }
+  }
+}

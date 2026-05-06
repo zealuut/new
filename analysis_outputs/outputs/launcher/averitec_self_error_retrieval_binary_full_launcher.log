@@ -1,0 +1,12 @@
+[2026-04-20 22:55:26] launcher started
+[2026-04-20 22:55:26] processed full binary split missing, preprocessing AVeriTeC
+Saved full binary AVeriTeC split to /home/xyz/New project/data/processed_base_averitec_full_binary_official
+[2026-04-20 22:55:27] starting full first-pass generation (resume-safe)
+[2026-04-21 04:51:24] finished full first-pass generation
+[2026-04-21 04:51:24] starting full decoupled seed generation (resume-safe)
+[2026-04-21 16:17:22] finished full decoupled seed generation
+[2026-04-21 16:17:22] starting full self-error retrieval binary generation
+[2026-04-21 17:58:02] finished full self-error retrieval binary generation
+[2026-04-21 17:58:02] waiting for gpu to become free
+[2026-04-21 17:58:02] free_mem=24083MiB gpu_util=0% compute_pids=0
+[2026-04-21 17:58:02] gpu is free, starting verifier run

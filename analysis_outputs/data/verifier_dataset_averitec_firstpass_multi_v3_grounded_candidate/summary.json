@@ -1,0 +1,88 @@
+{
+  "input_dir": "data/averitec_firstpass_multi_v3_api7b_full_binary_official",
+  "schema": "multi_v3_grounded",
+  "max_ungrounded_per_sample": 2,
+  "visible_ungrounded_reasons": [
+    "evidence_meta_language",
+    "sentence2_copies_fact",
+    "sentence2_repeats_sentence1",
+    "uncertainty_language"
+  ],
+  "splits": {
+    "train": {
+      "source_samples": 2591,
+      "classification_examples": 9638,
+      "pair_examples": 7137,
+      "classification_label_counts": {
+        "1": 4843,
+        "0": 4795
+      },
+      "source_kind_counts": {
+        "accepted_correct": 4843,
+        "rejected_ungrounded": 3141,
+        "accepted_wrong": 1654
+      },
+      "negative_mode_counts": {
+        "ungrounded": 3141,
+        "verdict_wrong": 1654
+      },
+      "reject_reason_counts": {
+        "evidence_meta_language": 2685,
+        "sentence2_copies_fact": 427,
+        "uncertainty_language": 29
+      },
+      "samples_with_pairs": 1521,
+      "samples_with_ungrounded": 1771
+    },
+    "dev": {
+      "source_samples": 213,
+      "classification_examples": 788,
+      "pair_examples": 606,
+      "classification_label_counts": {
+        "1": 406,
+        "0": 382
+      },
+      "source_kind_counts": {
+        "accepted_correct": 406,
+        "rejected_ungrounded": 264,
+        "accepted_wrong": 118
+      },
+      "negative_mode_counts": {
+        "ungrounded": 264,
+        "verdict_wrong": 118
+      },
+      "reject_reason_counts": {
+        "evidence_meta_language": 222,
+        "sentence2_copies_fact": 41,
+        "uncertainty_language": 1
+      },
+      "samples_with_pairs": 129,
+      "samples_with_ungrounded": 147
+    },
+    "test": {
+      "source_samples": 214,
+      "classification_examples": 790,
+      "pair_examples": 511,
+      "classification_label_counts": {
+        "1": 363,
+        "0": 427
+      },
+      "source_kind_counts": {
+        "accepted_correct": 363,
+        "rejected_ungrounded": 252,
+        "accepted_wrong": 175
+      },
+      "negative_mode_counts": {
+        "ungrounded": 252,
+        "verdict_wrong": 175
+      },
+      "reject_reason_counts": {
+        "evidence_meta_language": 226,
+        "sentence2_copies_fact": 24,
+        "uncertainty_language": 2
+      },
+      "samples_with_pairs": 111,
+      "samples_with_ungrounded": 141
+    }
+  }
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "method": "verifier_rerank",
+    "result_path": "outputs/averitec_rerank/decoupled_v1_api7b/test_baseline_verifier_rerank.jsonl",
+    "num_samples": 98,
+    "accuracy": 0.5306122448979592,
+    "macro_precision": 0.5564102564102564,
+    "macro_recall": 0.5366666666666666,
+    "macro_f1": 0.4888888888888889,
+    "selected_candidate_type_counts": {
+      "generator_sample_0": 53,
+      "generator_sample_3": 23,
+      "generator_sample_1": 14,
+      "generator_sample_2": 8
+    },
+    "selected_candidate_type_ratios": {
+      "generator_sample_0": 0.5408163265306123,
+      "generator_sample_1": 0.14285714285714285,
+      "generator_sample_2": 0.08163265306122448,
+      "generator_sample_3": 0.23469387755102042
+    },
+    "num_errors": 46
+  }
+]

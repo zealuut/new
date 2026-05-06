@@ -1,0 +1,33 @@
+{
+  "input_dir": "/home/xyz/New project/data/processed_rationales_averitec_decoupled_v1_api7b",
+  "label_mode": "candidate",
+  "splits": {
+    "train": {
+      "source_samples": 491,
+      "classification_examples": 1473,
+      "pair_examples": 982,
+      "classification_label_counts": {
+        "1": 491,
+        "0": 982
+      }
+    },
+    "dev": {
+      "source_samples": 97,
+      "classification_examples": 291,
+      "pair_examples": 194,
+      "classification_label_counts": {
+        "1": 97,
+        "0": 194
+      }
+    },
+    "test": {
+      "source_samples": 98,
+      "classification_examples": 294,
+      "pair_examples": 196,
+      "classification_label_counts": {
+        "1": 98,
+        "0": 196
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "device": "cuda",
+  "model_name": "/home/xyz/New project/outputs/generator_runs/20260427_204219_flan_t5_small_averitec_base_hybrid_decoupled_verdictwrong_v1_api7b_full_binary_official",
+  "input_mode": "claim_evidence",
+  "training_mode": "dpo_seq2seq_minimal",
+  "policy_init_dir": "/home/xyz/New project/outputs/generator_runs/20260427_204219_flan_t5_small_averitec_base_hybrid_decoupled_verdictwrong_v1_api7b_full_binary_official",
+  "reference_model_dir": "/home/xyz/New project/outputs/generator_runs/20260427_204219_flan_t5_small_averitec_base_hybrid_decoupled_verdictwrong_v1_api7b_full_binary_official",
+  "dpo_data_dir": "/home/xyz/New project/data/generator_dpo/averitec_hybrid_decoupled_verdictwrong_top_bottom",
+  "train_pairs": 127,
+  "dev_pairs": 11,
+  "eval_dev_examples": 211,
+  "eval_test_examples": 212,
+  "best_checkpoint_path": "/home/xyz/New project/outputs/generator_runs/20260427_211625_flan_t5_small_averitec_hybrid_dpo_top_bottom/best_model",
+  "preference_dev_metrics": {
+    "loss": 0.5907319784164429,
+    "reward_margin": 2.2469348907470703,
+    "preference_accuracy": 0.9166666666666666
+  },
+  "generation_dev_metrics": {
+    "accuracy": 0.7156398104265402,
+    "macro_precision": 0.3578199052132701,
+    "macro_recall": 0.5,
+    "macro_f1": 0.4171270718232044,
+    "num_examples": 211,
+    "parse_rate": 1.0
+  },
+  "generation_test_metrics": {
+    "accuracy": 0.7169811320754716,
+    "macro_precision": 0.3584905660377358,
+    "macro_recall": 0.5,
+    "macro_f1": 0.4175824175824176,
+    "num_examples": 212,
+    "parse_rate": 1.0
+  }
+}

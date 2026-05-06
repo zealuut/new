@@ -1,0 +1,33 @@
+{
+  "input_dir": "data/processed_rationales_averitec_server",
+  "label_mode": "candidate",
+  "splits": {
+    "train": {
+      "source_samples": 500,
+      "classification_examples": 1500,
+      "pair_examples": 1000,
+      "classification_label_counts": {
+        "1": 500,
+        "0": 1000
+      }
+    },
+    "dev": {
+      "source_samples": 100,
+      "classification_examples": 300,
+      "pair_examples": 200,
+      "classification_label_counts": {
+        "1": 100,
+        "0": 200
+      }
+    },
+    "test": {
+      "source_samples": 100,
+      "classification_examples": 300,
+      "pair_examples": 200,
+      "classification_label_counts": {
+        "1": 100,
+        "0": 200
+      }
+    }
+  }
+}

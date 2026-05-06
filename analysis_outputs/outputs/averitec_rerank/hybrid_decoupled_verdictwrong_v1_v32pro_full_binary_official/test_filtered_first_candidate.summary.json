@@ -1,0 +1,12 @@
+{
+  "method": "first_candidate",
+  "candidate_path": "outputs/averitec_candidates/hybrid_decoupled_verdictwrong_v1_v32pro_full_binary_official/test_filtered.jsonl",
+  "output_path": "outputs/averitec_rerank/hybrid_decoupled_verdictwrong_v1_v32pro_full_binary_official/test_filtered_first_candidate.jsonl",
+  "num_samples": 214,
+  "seed": 42,
+  "batch_size": 16,
+  "verifier_run_dir": null,
+  "selected_candidate_type_counts": {
+    "generator_sample_0": 214
+  }
+}

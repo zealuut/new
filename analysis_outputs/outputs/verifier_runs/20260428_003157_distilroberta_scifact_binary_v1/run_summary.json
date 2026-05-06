@@ -1,0 +1,33 @@
+{
+  "device": "cuda",
+  "input_mode": "full",
+  "train_examples": 1503,
+  "dev_examples": 282,
+  "test_examples": 282,
+  "train_pairs": 1002,
+  "dev_pairs": 188,
+  "test_pairs": 188,
+  "best_checkpoint_path": "/home/xyz/New project/outputs/verifier_runs/20260428_003157_distilroberta_scifact_binary_v1/best_model.pt",
+  "dev_metrics": {
+    "accuracy": 0.723404255319149,
+    "precision": 0.5506329113924051,
+    "recall": 0.925531914893617,
+    "f1": 0.6904761904761905,
+    "num_examples": 282,
+    "auroc": 0.8593254866455411,
+    "loss": 0.5839128527376387,
+    "pairwise_accuracy": 0.7393617021276596,
+    "num_pairs": 188
+  },
+  "test_metrics": {
+    "accuracy": 0.6914893617021277,
+    "precision": 0.52046783625731,
+    "recall": 0.9468085106382979,
+    "f1": 0.6716981132075471,
+    "num_examples": 282,
+    "auroc": 0.8573166591217747,
+    "loss": 0.5862333012951745,
+    "pairwise_accuracy": 0.648936170212766,
+    "num_pairs": 188
+  }
+}

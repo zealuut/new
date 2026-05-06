@@ -1,0 +1,15 @@
+{
+  "method": "verifier_rerank",
+  "candidate_path": "outputs/averitec_candidates/self_error_retrieval_binary_v1_api7b_full_binary_official/test_baseline.jsonl",
+  "output_path": "outputs/averitec_rerank/self_error_retrieval_binary_v1_api7b_full_binary_official/test_baseline_verifier_rerank.jsonl",
+  "num_samples": 212,
+  "seed": 42,
+  "batch_size": 32,
+  "verifier_run_dir": "outputs/verifier_runs/20260421_175812_distilroberta_averitec_self_error_retrieval_binary_v1_api7b_full_binary_official",
+  "selected_candidate_type_counts": {
+    "generator_sample_1": 33,
+    "generator_sample_0": 112,
+    "generator_sample_2": 37,
+    "generator_sample_3": 30
+  }
+}

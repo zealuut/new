@@ -1,0 +1,15 @@
+{
+  "method": "verifier_rerank",
+  "candidate_path": "outputs/averitec_candidates/test_filtered.jsonl",
+  "output_path": "outputs/averitec_rerank/test_filtered_verifier_rerank.jsonl",
+  "num_samples": 100,
+  "seed": 42,
+  "batch_size": 32,
+  "verifier_run_dir": "outputs/verifier_runs/20260415_140002_distilroberta_averitec_candidate_gpu",
+  "selected_candidate_type_counts": {
+    "generator_sample_1": 18,
+    "generator_sample_0": 60,
+    "generator_sample_2": 14,
+    "generator_sample_3": 8
+  }
+}

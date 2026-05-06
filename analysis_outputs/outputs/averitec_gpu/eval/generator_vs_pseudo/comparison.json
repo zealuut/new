@@ -1,0 +1,66 @@
+[
+  {
+    "method": "verifier_rerank",
+    "result_path": "outputs/averitec_gpu/rerank/test_verifier.jsonl",
+    "num_samples": 100,
+    "accuracy": 0.95,
+    "macro_precision": 0.9516258530710557,
+    "macro_recall": 0.95,
+    "macro_f1": 0.9499549594635172,
+    "selected_candidate_type_counts": {
+      "gold_like_positive": 93,
+      "contradiction_negative": 5,
+      "unsupported_negative": 2
+    },
+    "selected_candidate_type_ratios": {
+      "contradiction_negative": 0.05,
+      "gold_like_positive": 0.93,
+      "unsupported_negative": 0.02
+    },
+    "num_errors": 5
+  },
+  {
+    "method": "verifier_rerank",
+    "result_path": "outputs/averitec_gpu/generator_rerank/test_baseline_model_verifier.jsonl",
+    "num_samples": 100,
+    "accuracy": 0.06,
+    "macro_precision": 0.2727272727272727,
+    "macro_recall": 0.06,
+    "macro_f1": 0.09836065573770492,
+    "selected_candidate_type_counts": {
+      "generator_sample_1": 24,
+      "generator_sample_0": 37,
+      "generator_sample_3": 16,
+      "generator_sample_2": 23
+    },
+    "selected_candidate_type_ratios": {
+      "generator_sample_0": 0.37,
+      "generator_sample_1": 0.24,
+      "generator_sample_2": 0.23,
+      "generator_sample_3": 0.16
+    },
+    "num_errors": 94
+  },
+  {
+    "method": "verifier_rerank",
+    "result_path": "outputs/averitec_gpu/generator_rerank/test_filtered_model_verifier.jsonl",
+    "num_samples": 100,
+    "accuracy": 0.03,
+    "macro_precision": 0.3,
+    "macro_recall": 0.03,
+    "macro_f1": 0.05454545454545454,
+    "selected_candidate_type_counts": {
+      "generator_sample_2": 26,
+      "generator_sample_3": 21,
+      "generator_sample_0": 30,
+      "generator_sample_1": 23
+    },
+    "selected_candidate_type_ratios": {
+      "generator_sample_0": 0.3,
+      "generator_sample_1": 0.23,
+      "generator_sample_2": 0.26,
+      "generator_sample_3": 0.21
+    },
+    "num_errors": 97
+  }
+]

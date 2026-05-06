@@ -1,0 +1,14 @@
+{
+  "run_dir": "outputs/generator_runs/20260420_130237_flan_t5_small_averitec_filtered_top1_decoupled_v1_v32pro",
+  "input_path": "data/generator_sft/averitec_decoupled_v1_v32pro_base/test.jsonl",
+  "output_path": "outputs/averitec_candidates/decoupled_v1_v32pro_full/test_filtered.jsonl",
+  "num_samples": 100,
+  "num_candidates_per_sample": 4,
+  "do_sample": true,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "num_beams": 1,
+  "input_mode": "claim_evidence",
+  "parse_rate": 1.0,
+  "num_total_candidates": 400
+}

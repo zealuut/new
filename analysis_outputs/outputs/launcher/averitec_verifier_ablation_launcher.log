@@ -1,0 +1,12 @@
+[2026-04-19 10:48:17] launcher started
+[2026-04-19 10:48:17] starting binary-generic API generation with 7B
+[2026-04-19 12:22:40] finished binary-generic API generation with 7B
+[2026-04-19 12:22:40] starting decoupled API generation with DeepSeek-V3.2
+[2026-04-19 16:45:39] finished decoupled API generation with DeepSeek-V3.2
+[2026-04-19 16:45:39] waiting for gpu to run binary-generic verifier
+[2026-04-19 16:45:40] free_mem=24083MiB gpu_util=0% compute_pids=0
+[2026-04-19 16:45:40] gpu is free, starting binary-generic verifier
+[2026-04-19 16:46:05] finished binary-generic verifier
+[2026-04-19 16:46:05] waiting for gpu to run DeepSeek-V3.2 verifier
+[2026-04-19 16:46:05] free_mem=24083MiB gpu_util=0% compute_pids=0
+[2026-04-19 16:46:05] gpu is free, starting DeepSeek-V3.2 verifier

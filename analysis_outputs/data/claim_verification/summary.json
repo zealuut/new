@@ -1,0 +1,84 @@
+{
+  "input_dir": "C:\\Users\\jidanbing\\Documents\\New project\\data\\processed_rationales",
+  "output_root": "C:\\Users\\jidanbing\\Documents\\New project\\data\\claim_verification",
+  "variants": {
+    "claim_evidence": {
+      "rationale_field": null,
+      "splits": {
+        "train": {
+          "num_examples": 1000,
+          "label_counts": {
+            "REFUTES": 500,
+            "SUPPORTS": 500
+          }
+        },
+        "dev": {
+          "num_examples": 200,
+          "label_counts": {
+            "SUPPORTS": 100,
+            "REFUTES": 100
+          }
+        },
+        "test": {
+          "num_examples": 200,
+          "label_counts": {
+            "REFUTES": 100,
+            "SUPPORTS": 100
+          }
+        }
+      }
+    },
+    "claim_evidence_positive_rationale": {
+      "rationale_field": "positive_rationale",
+      "splits": {
+        "train": {
+          "num_examples": 1000,
+          "label_counts": {
+            "REFUTES": 500,
+            "SUPPORTS": 500
+          }
+        },
+        "dev": {
+          "num_examples": 200,
+          "label_counts": {
+            "SUPPORTS": 100,
+            "REFUTES": 100
+          }
+        },
+        "test": {
+          "num_examples": 200,
+          "label_counts": {
+            "REFUTES": 100,
+            "SUPPORTS": 100
+          }
+        }
+      }
+    },
+    "claim_evidence_unsupported_rationale": {
+      "rationale_field": "negative_unsupported",
+      "splits": {
+        "train": {
+          "num_examples": 1000,
+          "label_counts": {
+            "REFUTES": 500,
+            "SUPPORTS": 500
+          }
+        },
+        "dev": {
+          "num_examples": 200,
+          "label_counts": {
+            "SUPPORTS": 100,
+            "REFUTES": 100
+          }
+        },
+        "test": {
+          "num_examples": 200,
+          "label_counts": {
+            "REFUTES": 100,
+            "SUPPORTS": 100
+          }
+        }
+      }
+    }
+  }
+}

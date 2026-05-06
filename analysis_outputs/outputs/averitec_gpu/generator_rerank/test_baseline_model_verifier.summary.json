@@ -1,0 +1,15 @@
+{
+  "method": "verifier_rerank",
+  "candidate_path": "outputs/averitec_gpu/generator_candidates/test_baseline_model.jsonl",
+  "output_path": "outputs/averitec_gpu/generator_rerank/test_baseline_model_verifier.jsonl",
+  "num_samples": 100,
+  "seed": 42,
+  "batch_size": 16,
+  "verifier_run_dir": "outputs/verifier_runs/20260414_153528_roberta_averitec_candidate_gpu",
+  "selected_candidate_type_counts": {
+    "generator_sample_1": 24,
+    "generator_sample_0": 37,
+    "generator_sample_3": 16,
+    "generator_sample_2": 23
+  }
+}

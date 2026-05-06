@@ -1,0 +1,61 @@
+[2026-04-28 00:40:51] starting dataset: chef
+Traceback (most recent call last):
+  File "/home/xyz/.local/lib/python3.10/site-packages/urllib3/connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+  File "/home/xyz/.local/lib/python3.10/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/home/xyz/.local/lib/python3.10/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/xyz/.local/lib/python3.10/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "/home/xyz/.local/lib/python3.10/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/home/xyz/.local/lib/python3.10/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "/home/xyz/.local/lib/python3.10/site-packages/urllib3/connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "/home/xyz/.local/lib/python3.10/site-packages/urllib3/connection.py", line 753, in connect
+    self.sock = sock = self._new_conn()
+  File "/home/xyz/.local/lib/python3.10/site-packages/urllib3/connection.py", line 213, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPSConnection object at 0x749f828b79a0>: Failed to establish a new connection: [Errno 101] Network is unreachable
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/xyz/.local/lib/python3.10/site-packages/requests/adapters.py", line 644, in send
+    resp = conn.urlopen(
+  File "/home/xyz/.local/lib/python3.10/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "/home/xyz/.local/lib/python3.10/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='drive.google.com', port=443): Max retries exceeded with url: /uc?id=1QKe9i-yXDKh87p4ukRFSnzE03-hAzMto (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x749f828b79a0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/xyz/New project/scripts/preprocess_chef.py", line 251, in <module>
+    main()
+  File "/home/xyz/New project/scripts/preprocess_chef.py", line 195, in main
+    train_path, dev_path, test_path = ensure_chef_files(args.input_dir, args.download_if_missing)
+  File "/home/xyz/New project/scripts/preprocess_chef.py", line 57, in ensure_chef_files
+    download_gdrive(CHEF_FILE_ID, archive_path)
+  File "/home/xyz/New project/src/data/external_data_utils.py", line 91, in download_gdrive
+    result = gdown.download(id=file_id, output=str(destination), quiet=False, resume=True)
+  File "/home/xyz/.local/lib/python3.10/site-packages/gdown/download.py", line 237, in download
+    res = sess.get(url, stream=True, verify=verify)
+  File "/home/xyz/.local/lib/python3.10/site-packages/requests/sessions.py", line 602, in get
+    return self.request("GET", url, **kwargs)
+  File "/home/xyz/.local/lib/python3.10/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/home/xyz/.local/lib/python3.10/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/home/xyz/.local/lib/python3.10/site-packages/requests/adapters.py", line 677, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='drive.google.com', port=443): Max retries exceeded with url: /uc?id=1QKe9i-yXDKh87p4ukRFSnzE03-hAzMto (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x749f828b79a0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))
+[2026-04-28 00:43:07] finished dataset: chef

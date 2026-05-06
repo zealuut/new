@@ -1,0 +1,71 @@
+{
+  "device": "cuda",
+  "input_mode": "full",
+  "training_schema": "multitask_verdict_grounded",
+  "quality_score_combination": "product",
+  "train_examples": 7695,
+  "dev_examples": 639,
+  "test_examples": 639,
+  "train_pairs": 5130,
+  "dev_pairs": 426,
+  "test_pairs": 426,
+  "best_checkpoint_path": "/home/xyz/New project/outputs/verifier_runs/20260427_210821_distilroberta_averitec_decoupled_verdictwrong_v1_multitask_grounded/best_model.pt",
+  "dev_metrics": {
+    "accuracy": 0.863849765258216,
+    "precision": 1.0,
+    "recall": 0.5915492957746479,
+    "f1": 0.7433628318584071,
+    "num_examples": 639,
+    "auroc": 0.9226950120126076,
+    "loss": 0.5552068784832954,
+    "verdict_loss": 0.18220492489635945,
+    "grounded_loss": 0.373001953959465,
+    "verdict_head_metrics": {
+      "accuracy": 0.8779342723004695,
+      "precision": 0.8452380952380952,
+      "recall": 1.0,
+      "f1": 0.9161290322580645,
+      "num_examples": 639,
+      "auroc": 0.927318212876634
+    },
+    "grounded_head_metrics": {
+      "accuracy": 0.8403755868544601,
+      "precision": 0.8135593220338984,
+      "recall": 0.676056338028169,
+      "f1": 0.7384615384615385,
+      "num_examples": 639,
+      "auroc": 0.9228052194229539
+    },
+    "pairwise_accuracy": 0.6431924882629108,
+    "num_pairs": 426
+  },
+  "test_metrics": {
+    "accuracy": 0.8607198748043818,
+    "precision": 0.9920634920634921,
+    "recall": 0.5868544600938967,
+    "f1": 0.7374631268436578,
+    "num_examples": 639,
+    "auroc": 0.9224801075624325,
+    "loss": 0.5574404135346412,
+    "verdict_loss": 0.18238220177590847,
+    "grounded_loss": 0.37505821213126184,
+    "verdict_head_metrics": {
+      "accuracy": 0.8763693270735524,
+      "precision": 0.8435643564356435,
+      "recall": 1.0,
+      "f1": 0.9151450053705693,
+      "num_examples": 639,
+      "auroc": 0.9301064603583946
+    },
+    "grounded_head_metrics": {
+      "accuracy": 0.8419405320813772,
+      "precision": 0.8294117647058824,
+      "recall": 0.6619718309859155,
+      "f1": 0.7362924281984334,
+      "num_examples": 639,
+      "auroc": 0.9218519253234588
+    },
+    "pairwise_accuracy": 0.647887323943662,
+    "num_pairs": 426
+  }
+}

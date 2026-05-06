@@ -1,0 +1,33 @@
+{
+  "seed": 42,
+  "source": "fever_gold_evidence",
+  "splits": {
+    "train": {
+      "input_file": "train.jsonl",
+      "requested_size": 1000,
+      "actual_size": 1000,
+      "label_counts": {
+        "REFUTES": 500,
+        "SUPPORTS": 500
+      }
+    },
+    "dev": {
+      "input_file": "valid.jsonl",
+      "requested_size": 200,
+      "actual_size": 200,
+      "label_counts": {
+        "SUPPORTS": 100,
+        "REFUTES": 100
+      }
+    },
+    "test": {
+      "input_file": "test.jsonl",
+      "requested_size": 200,
+      "actual_size": 200,
+      "label_counts": {
+        "REFUTES": 100,
+        "SUPPORTS": 100
+      }
+    }
+  }
+}

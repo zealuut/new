@@ -1,0 +1,25 @@
+{
+  "device": "cuda",
+  "model_name": "google/flan-t5-small",
+  "input_mode": "claim_evidence",
+  "train_examples": 500,
+  "dev_examples": 100,
+  "test_examples": 100,
+  "best_checkpoint_path": "/home/xyz/New project/outputs/generator_runs/20260415_140039_flan_t5_small_averitec_base_gpu/best_model",
+  "dev_metrics": {
+    "accuracy": 0.72,
+    "macro_precision": 0.7291666666666667,
+    "macro_recall": 0.72,
+    "macro_f1": 0.7171717171717171,
+    "num_examples": 100,
+    "parse_rate": 1.0
+  },
+  "test_metrics": {
+    "accuracy": 0.64,
+    "macro_precision": 0.6409017713365539,
+    "macro_recall": 0.64,
+    "macro_f1": 0.6394230769230769,
+    "num_examples": 100,
+    "parse_rate": 1.0
+  }
+}
