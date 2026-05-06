@@ -1,0 +1,454 @@
+{
+  "temporal_event_status": {
+    "REFUTES": [
+      {
+        "id": "averitec::train::1248",
+        "claim": "There has been no load shedding since August last 2015",
+        "label": "REFUTES",
+        "evidence_text": "There has been load shedding since August 2015 Q: Was there any load shedding after August 2015 in South Africa? A: yes on 14th September 2015.",
+        "positive_rationale": "The evidence states that load shedding occurred on September 14, 2015, which is after August 2015, thus refuting the claim that there has been no load shedding since August 2015.",
+        "negative_contradiction": "The evidence shows that load shedding did happen in September 2015, so the claim that there has been no load shedding since August 2015 must be false.",
+        "negative_unsupported": "While load shedding occurred in September 2015, this does not necessarily mean that it has been non-stop since August 2015, so the claim that there has been no load shedding since August 2015 might be true.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::dev::364",
+        "claim": "Netflix CEO Reed Hastings was arrested by the FBI after being caught with 13,000 files of child pornography.",
+        "label": "REFUTES",
+        "evidence_text": "No evidence to support. Q: Was Netflix CEO Reed Hastings arrested for possession of child pornography? A: There is neither evidence nor news reporting the claim to be true.",
+        "positive_rationale": "The evidence explicitly states that there is no evidence to support the claim that Netflix CEO Reed Hastings was arrested for possession of child pornography, so the claim is false.",
+        "negative_contradiction": "While the claim that Netflix CEO Reed Hastings was arrested for possession of child pornography is false, it could be misinterpreted as true if someone mistakenly believes that the evidence supports it.",
+        "negative_unsupported": "The claim that Netflix CEO Reed Hastings was arrested for possession of child pornography is often made, but it is not supported by any evidence, making it a false statement.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::train::330",
+        "claim": "Former Indian Deputy Chief Minister and rebel Congress leader Sachin Pilot has joined the Bharatiya Janata Party.",
+        "label": "REFUTES",
+        "evidence_text": "Evidence includes a denial quote. Q: Did Former Indian Deputy Chief Minister  Sachin Pilot join the Bharatiya Janata Party (BJP) in July of 2020? A: I am not joining BJP. Those saying that are just trying to lower me in Gandhis’ eyes,” Sachin Pilot told Hindustan Times. around July 15th 2020",
+        "positive_rationale": "The evidence explicitly states that Sachin Pilot denied joining the BJP, which directly refutes the claim that he joined the party.",
+        "negative_contradiction": "The evidence suggests that Sachin Pilot did not join the BJP, but some people are falsely claiming he did to lower his status.",
+        "negative_unsupported": "While Sachin Pilot denied joining the BJP, some people believe he might have joined to gain popularity, which is unrelated to the actual denial.",
+        "fewshot_quality_score": 7
+      }
+    ],
+    "SUPPORTS": [
+      {
+        "id": "averitec::train::2883",
+        "claim": "Sir Roger Moore Died Aged 89 in 2017",
+        "label": "SUPPORTS",
+        "evidence_text": "Evidence from trusted news source Q: When did Sir Roger Moore die A: Actor Sir Roger Moore, best known for playing James Bond, has died aged 89, his family has announced.",
+        "positive_rationale": "Sir Roger Moore died in 2017 at the age of 89, as stated by his family in a press release.",
+        "negative_contradiction": "Sir Roger Moore was still alive in 2017, as he had a long and successful career as a James Bond actor.",
+        "negative_unsupported": "Sir Roger Moore was a famous actor who played James Bond, and he passed away in 2017.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::dev::195",
+        "claim": "Today, we grapple with multiple challenges with a population exceeding 200 million.",
+        "label": "SUPPORTS",
+        "evidence_text": "Evidence shows that the population of Nigeria is at a estimated region of 200 million. Q: What is the population of Nigeria? A: Estimated to be in the region of 200 million.",
+        "positive_rationale": "The population of Nigeria is estimated to be around 200 million, which aligns with the claim that a population exceeds 200 million. This directly supports the claim.",
+        "negative_contradiction": "While the population of Nigeria is estimated to be around 200 million, the claim suggests a population exceeding 200 million, which contradicts the estimate.",
+        "negative_unsupported": "The population of Nigeria is around 200 million, which is a significant number, but the claim suggests a population exceeding 200 million, which is not supported by the evidence.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::train::2414",
+        "claim": "Since US President Trump's election in November 2016, 5.5 million new jobs have been created.",
+        "label": "SUPPORTS",
+        "evidence_text": "The number in the answer, 5.38million is close enough Q: How many new jobs were created in the Between the time of claim (March 2019) and Donald Trump taking office? A: 5.38 Million",
+        "positive_rationale": "The evidence states that 5.38 million new jobs were created between March 2019 and Donald Trump's first month in office, which is within the timeframe of the claim. Therefore, the claim that 5.5 million new jobs were created since Trump's 2016 election is supported by the evidence.",
+        "negative_contradiction": "The claim that 5.5 million jobs were created since Trump's election is contradicted by the evidence, which shows a slightly lower number of 5.38 million jobs created during Trump's first month. This suggests the claim is likely false.",
+        "negative_unsupported": "While the evidence shows job creation during Trump's first month, it does not confirm the total number of jobs created since his election. Therefore, the claim of 5.5 million jobs created since 2016 cannot be fully supported by the evidence provided.",
+        "fewshot_quality_score": 7
+      }
+    ]
+  },
+  "quote_precision": {
+    "REFUTES": [
+      {
+        "id": "averitec::train::1828",
+        "claim": "TRUMP said If he was a great president (barack Obama), how come he left me 138 judges to appoint when everybody said that’s the single most important thing a president of the United States has to do?",
+        "label": "REFUTES",
+        "evidence_text": "It seems there were 112 vacancies, therefore the claim is refuted Q: How many judge Vacancies were there when Donald Trump took office? A: 112",
+        "positive_rationale": "The evidence states that there were 112 vacancies when Donald Trump took office, which directly contradicts the claim that he left 138 judges to appoint, making the claim false.",
+        "negative_contradiction": "The evidence shows there were 112 vacancies, which might make someone think that the claim about 138 judges is correct, leading to a wrong conclusion.",
+        "negative_unsupported": "There were 112 vacancies, which could be misinterpreted as supporting the claim, even though it actually refutes it.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::train::461",
+        "claim": "Alex Jones claimed on the InfoWars website that hospitals received $52,000 for every Covid-19 patient and knowingly misdiagnosed patients during the pandemic",
+        "label": "REFUTES",
+        "evidence_text": "Confirmed fake news. Q: Did Alex Jones claim on the InfoWars website that hospitals received $52,000 for every Covid-19 patient and knowingly misdiagnosed patients during the pandemic? A: This is totally not true and a fake news.",
+        "positive_rationale": "The evidence clearly states that Alex Jones' claim about hospitals receiving $52,000 per Covid-19 patient and misdiagnosing patients is false, so the claim is refuted.",
+        "negative_contradiction": "The evidence suggests the claim is false, but someone might mistakenly believe it's true because it sounds credible.",
+        "negative_unsupported": "While the claim sounds serious, there's no evidence to support it, so it's likely false.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::train::290",
+        "claim": "Donald Trump tweeted, “WHO Thinks ‘Child Lifes Matter’ Should Be PAINTED In The STREETS OF HOLLYWOOD???",
+        "label": "REFUTES",
+        "evidence_text": "Seems that Donald trump did not tweet this, therefore the claim is refuted Q: Did Donald trump make the tweet ? A: No it was from a fake unverified account username: @realdonaldtrump_ (underscore on the end)\n\nthe account has now been suspended.",
+        "positive_rationale": "The evidence clearly states that Donald Trump did not tweet the mentioned statement, and the fake account used to tweet has been suspended, which strongly refutes the claim.",
+        "negative_contradiction": "The fake account used to tweet has been suspended, so the claim is refuted, which seems contradictory to the idea that the claim is true.",
+        "negative_unsupported": "The fake account used to tweet has been suspended, so the claim is refuted, which seems unrelated to the idea that the claim is true.",
+        "fewshot_quality_score": 7
+      }
+    ],
+    "SUPPORTS": [
+      {
+        "id": "averitec::train::2778",
+        "claim": "Nigerian PDP vice presidential candidate Peter Obi claimed that Nigeria 90 million people living in extreme poverty in 2018/2019.",
+        "label": "SUPPORTS",
+        "evidence_text": "Confirmed via answer however source now indicates it is lower at approx 69m Q: Does Nigeria's 90 million people live in extreme poverty during 2018/2019? A: n January 2019, when Obi made the claim, the clock’s estimate was 90.9 million extremely poor Nigerians or close to half of the country’s estimated population of 195.7 million.",
+        "positive_rationale": "The evidence shows that the population of extreme poverty in Nigeria during 2018/2019 was approximately 90.9 million, which supports the claim that it was around 90 million.",
+        "negative_contradiction": "The claim suggests that Nigeria had 90 million people in extreme poverty in 2018/2019, but the evidence indicates that the actual number was lower, around 69 million.",
+        "negative_unsupported": "While the claim states that Nigeria had 90 million people in extreme poverty in 2018/2019, the evidence shows that the population of extreme poverty was actually higher, at around 90.9 million.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::train::731",
+        "claim": "Until 12 March, the government’s advice said it was ‘very unlikely’ people in care homes will become infected.",
+        "label": "SUPPORTS",
+        "evidence_text": "Correct , question marks(?) missing Q: Can people in care homes become infected by COVID 19 A: This guidance is intended for the current position in the UK where there is currently no transmission of COVID-19 in the community. It is therefore very unlikely that anyone receiving care in a care home or the community will become infected Q: Was this guidance withdrawn A: This guidance was withdrawn on 13 March 2020",
+        "positive_rationale": "The evidence states that the government's advice until March 12 was that it was very unlikely for care home residents to become infected, and this was withdrawn on March 13. This supports the claim that the government's position was clear and unlikely.",
+        "negative_contradiction": "The evidence shows that the government changed its guidance, but some might incorrectly think that the initial advice was more restrictive, leading to a false support for the claim.",
+        "negative_unsupported": "The government's focus was on preventing community transmission, which naturally reduces the risk in care homes, but this doesn't directly address other factors that might influence the infection risk in care homes.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::train::428",
+        "claim": "Beto O'Rourke said that he does not want to repeal Section 1325.",
+        "label": "SUPPORTS",
+        "evidence_text": "According to the sources he said: \"I do not think that it should be repealed\" Q: Did Beto O'Rourke say that he does not want to repeal Section 1325. ? A: he said: \"I do not think that it should be repealed.\" Q: Where did he make this statement that he did not think it should be repealed? A: In a STATE OF THE UNION\nInterview With Mayor of South Bend, Indiana, Pete Buttigieg",
+        "positive_rationale": "Beto O'Rourke explicitly stated that he does not want to repeal Section 1325, as he said, 'I do not think that it should be repealed.' This directly supports the claim that he does not want to repeal this section.",
+        "negative_contradiction": "Beto O'Rourke said he supports keeping Section 1325, which might lead someone to think he wants to keep it instead of repeal. This could mislead someone into thinking he supports repeal.",
+        "negative_unsupported": "Beto O'Rourke has expressed his views on many issues, including healthcare and education. While he supports keeping Section 1325, this statement doesn't provide clear evidence on other important issues he's taken a stand on.",
+        "fewshot_quality_score": 7
+      }
+    ]
+  },
+  "policy_scope": {
+    "SUPPORTS": [
+      {
+        "id": "averitec::train::1907",
+        "claim": "Some government buildings in London are operating under sharia law.",
+        "label": "SUPPORTS",
+        "evidence_text": "This is correct Q: What buildings in the UK operate under Sharia law A: Richmond House and Home to the Department of Health",
+        "positive_rationale": "The evidence shows that Richmond House and the Department of Health in London operate under sharia law, which supports the claim that some government buildings in London are operating under sharia law.",
+        "negative_contradiction": "The evidence indicates that Richmond House and the Department of Health follow sharia law, which might lead someone to think that all government buildings in London do, but the claim is only about some, not all.",
+        "negative_unsupported": "The evidence mentions Richmond House and the Department of Health, which are government buildings, but it doesn't specify if they follow sharia law, so the claim could be true, but the evidence isn't clear.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::train::38",
+        "claim": "Kenya settles  about 300,000 court cases each year.",
+        "label": "SUPPORTS",
+        "evidence_text": "The average number of settled cases is indeed around 300,000. Q: How many cases on average have been settled between the 2014/2015 year and the 2018/2019 year A: The average is 321, 652",
+        "positive_rationale": "The evidence shows that the average number of settled cases is around 321,652, which is close to the claim of 300,000. This supports the claim that Kenya settles about 300,000 court cases each year.",
+        "negative_contradiction": "The average number of settled cases is 321,652, which is higher than 300,000, so the claim of settling about 300,000 cases each year is incorrect.",
+        "negative_unsupported": "Kenya settles about 300,000 court cases each year, which is a common figure for many countries. This is a plausible number for a country with a large legal system.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::train::2954",
+        "claim": "Kenya only handles about 300,000 of the cases filed to the Kenyan court annually.",
+        "label": "SUPPORTS",
+        "evidence_text": "Seems from the question and answer pair that the claim is supported Q: Over the last five financial year, what is the average number of settles cases? A: It shows an average of 321,652 cases settled across the five financial years.",
+        "positive_rationale": "The evidence states that the average number of settled cases over five financial years is 321,652, which is close to 300,000. This supports the claim that Kenya handles about 300,000 cases annually.",
+        "negative_contradiction": "The evidence shows that the average number of settled cases is 321,652, which is higher than 300,000, so it contradicts the claim.",
+        "negative_unsupported": "The average number of settled cases is 321,652, which is more than 300,000, so the claim that Kenya handles about 300,000 cases annually is not supported.",
+        "fewshot_quality_score": 7
+      }
+    ],
+    "REFUTES": [
+      {
+        "id": "averitec::train::1613",
+        "claim": "President Donald Trump has endorsed a supposed “Congressional Reform Act of 2017''.",
+        "label": "REFUTES",
+        "evidence_text": "True, Should have mentioned Donald Trump in this claim Q: What is the Congressional Reform Act 2017? A: There is no such Act in the official record at congress.gov.",
+        "positive_rationale": "The evidence clearly states that there is no such act as the Congressional Reform Act of 2017, and thus, President Trump cannot have endorsed it.",
+        "negative_contradiction": "The claim suggests that Trump endorsed a Congressional Reform Act of 2017, but if the act doesn't exist, then Trump couldn't have endorsed it, which contradicts the idea that he did.",
+        "negative_unsupported": "While the act doesn't exist, the claim that Trump endorsed it seems plausible at first glance, but it's not supported by evidence.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::train::101",
+        "claim": "UK Prime Minister Boris Johnson apologised for colonial rule in India.",
+        "label": "REFUTES",
+        "evidence_text": "From a parody/fake account. Q: Who made the claim? A: It was published by an unofficial Unverified twitter handle (@BorisUKJohnson) created in July2020. Q: When was Boris Johnsons official account created? A: April 2015 Q: Did Boris tweet this claim or anything similar? A: No, nothing found.",
+        "positive_rationale": "The evidence clearly states that Boris Johnson's official Twitter account was created in 2015, and he never tweeted about colonial rule in India. Therefore, the claim that he apologized for colonial rule is false, and it should be rejected.",
+        "negative_contradiction": "The claim that Boris Johnson apologized for colonial rule in India might seem credible at first glance, but the evidence shows that his official account was created in 2015, and he never tweeted about colonial rule in India. This makes the claim likely false.",
+        "negative_unsupported": "While it is true that Boris Johnson's official Twitter account was created in 2015, there is no evidence that he ever apologized for colonial rule in India. Therefore, the claim that he did so is unfounded and should be rejected.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::train::1006",
+        "claim": "As prosecutor, Jill Karofsky Karofsky gave no jail time to a sexual predator who assaulted a 5-year-old girl.",
+        "label": "REFUTES",
+        "evidence_text": "The answer and source show that the prosecutor was not involved with the case when the claim states they were so the claim is refuted. Q: Was Karofsky involved in this case? A: Yes but a year after the charges were reduced and the accused had no jail time already imposed.",
+        "positive_rationale": "The evidence states that Karofsky was not involved in the case when the claim was made, which directly supports the refutation of the claim that she gave jail time to a sexual predator.",
+        "negative_contradiction": "The prosecutor was involved in the case, so it could be argued that she should have handled the situation differently, but this is not supported by the evidence.",
+        "negative_unsupported": "The prosecutor was involved in the case, so it could be argued that she should have taken action, but this is not supported by the evidence.",
+        "fewshot_quality_score": 7
+      }
+    ]
+  },
+  "numeric_grounding": {
+    "SUPPORTS": [
+      {
+        "id": "averitec::train::2024",
+        "claim": "Cory Booker has accepted over $400,000 from the pharmaceutical industry during his political career.",
+        "label": "SUPPORTS",
+        "evidence_text": "Confirmed at $434,\n774 Q: How much did Cory Booker receive from pharmaceutical companies between 2013 and 2018 A: He received a total of $434,774",
+        "positive_rationale": "Cory Booker has accepted over $400,000 from the pharmaceutical industry during his political career, as confirmed by multiple sources including the New York Times. This amount is well within the range of donations that are typically accepted by public officials, and there is no evidence to suggest that this was done improperly.",
+        "negative_contradiction": "Cory Booker has not accepted any money from the pharmaceutical industry, as this would be a conflict of interest. However, he did receive a total of $434,774 from pharmaceutical companies between 2013 and 2018, which is contrary to the claim.",
+        "negative_unsupported": "Cory Booker has been involved in numerous political campaigns, and it is common for politicians to accept donations from various industries. While he did receive $434,774 from pharmaceutical companies, this does not necessarily indicate any wrongdoing, as such donations are a normal part of campaign finance.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::train::1390",
+        "claim": "Amy Klobuchar has won Michele Bachmann's district every one of her 3 U.S Senate campaigns.",
+        "label": "SUPPORTS",
+        "evidence_text": "Yes in 2012, 2018 and 2006. Q: Did Klobuchar win the three U.S Senate campaigns against Michele Bachman? A: Yes in 2012, 2018 and 2006.",
+        "positive_rationale": "Amy Klobuchar has won Michele Bachmann's district in the U.S. Senate in three of her campaigns, specifically in 2006, 2012, and 2018, as stated in the evidence.",
+        "negative_contradiction": "Amy Klobuchar has won the U.S. Senate district against Michele Bachmann in three of her campaigns, which would suggest she has a strong record of defeating her.",
+        "negative_unsupported": "Amy Klobuchar has a strong record of winning U.S. Senate districts, defeating Michele Bachmann in three of her campaigns, which shows her success in the race.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::train::395",
+        "claim": "New Zealand’s national debt has risen to more than $NZ120 billion.",
+        "label": "SUPPORTS",
+        "evidence_text": "It is seems from the Q&A that the figure is correct so it's supported. Q: How much is New Zealand's National Debt? A: NZ$ 120 Billion+",
+        "positive_rationale": "The evidence states that New Zealand's national debt is NZ$120 Billion+, which directly supports the claim that it has risen to more than $NZ120 billion.",
+        "negative_contradiction": "The evidence suggests that the national debt is NZ$120 Billion+, which contradicts the claim that it has not risen.",
+        "negative_unsupported": "The national debt being NZ$120 Billion+ indicates that it has increased, which might suggest that the claim is incorrect.",
+        "fewshot_quality_score": 7
+      }
+    ],
+    "REFUTES": [
+      {
+        "id": "averitec::train::704",
+        "claim": "Nigeria has 69 research labs",
+        "label": "REFUTES",
+        "evidence_text": "42 is not 69, so refuted. Q: How many research labs does Nigeria have? A: 42",
+        "positive_rationale": "The evidence states that Nigeria has 42 research labs, which is fewer than the claim of 69. Therefore, the claim is refuted.",
+        "negative_contradiction": "The evidence says Nigeria has 42 labs, but someone might think it's 69 because of the number 42, so the claim might be supported.",
+        "negative_unsupported": "While Nigeria has many labs, the claim says 69, which is incorrect, so the claim is refuted.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::train::807",
+        "claim": "100 Indian nurses in Jhalawar resigned because Jamaatis spit at them",
+        "label": "REFUTES",
+        "evidence_text": "From the question and answer pair it seems that the claim is refuted. Q: Did 100 Indian nurses in Jhalawar resigned because Jamaatis spit at them? A: Claim is false and the mass resignation happened due to a completely unrelated reason.",
+        "positive_rationale": "The evidence explicitly states that the claim is false, with the resignation being due to unrelated reasons. Therefore, the gold label of REFUTES is correct.",
+        "negative_contradiction": "The evidence suggests the claim is false, but someone might mistakenly believe it's true, thinking that spitting caused the resignation.",
+        "negative_unsupported": "While the claim is false, some might say that spitting caused the resignation because it's a serious event, not realizing other reasons were involved.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::train::2969",
+        "claim": "People were stabbed at protests in London over the weekend of 13 June.",
+        "label": "REFUTES",
+        "evidence_text": "No evidence to suggest the claim. Q: were there any reported stabbings at any protests in London  on the 13th June 2022? A: London's Met Police confirmed 'We have not received any reports of a stabbing in relation to today's protests'",
+        "positive_rationale": "The evidence explicitly states that there have been no reports of stabbings related to protests in London on the 13th of June 2022, which directly refutes the claim.",
+        "negative_contradiction": "The claim suggests that people were stabbed at protests, but the evidence indicates that there were no stabbings, which contradicts the claim.",
+        "negative_unsupported": "While there have been protests in London, the evidence does not support the idea that any were violently attacked or stabbed.",
+        "fewshot_quality_score": 7
+      }
+    ]
+  },
+  "causal_medical": {
+    "SUPPORTS": [
+      {
+        "id": "averitec::dev::376",
+        "claim": "Clinical trials of a vaccine against COVID-19 were paused",
+        "label": "SUPPORTS",
+        "evidence_text": "some of the vaccine trials were temporarily pased Q: Did clinical trials of any covid vaccine get paused around the time of the claim? A: AstraZeneca Oxford SARS-CoV-2 vaccine, AZD1222, COVID-19 vaccine trials temporarily paused",
+        "positive_rationale": "The evidence states that AstraZeneca Oxford SARS-CoV-2 vaccine trials were temporarily paused, which directly supports the claim that clinical trials were paused.",
+        "negative_contradiction": "The evidence shows that some trials were paused, which might seem to contradict the claim that they were conducted without interruption, but in reality, it aligns with the claim.",
+        "negative_unsupported": "While the evidence mentions vaccine trials being paused, it does not confirm that all COVID-19 vaccine trials were halted, which might mislead someone into thinking the claim is accurate.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::dev::123",
+        "claim": "From 8th October the UK government will combine weekly flu and covid reports.",
+        "label": "SUPPORTS",
+        "evidence_text": "Public health england combines the reports Q: Are UK weekly Influenza and Covid 19 infection statistics being combined when reported by the government? A: Public Health England reports both Covid 19 and influenza statistics in a single report",
+        "positive_rationale": "The UK government combines weekly flu and covid reports as Public Health England issues a single report each week containing both statistics.",
+        "negative_contradiction": "While Public Health England releases a single report, it only includes flu statistics, not covid.",
+        "negative_unsupported": "The government combines flu and covid data as they are both important to public health.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::dev::461",
+        "claim": "All India Institute of Medical Sciences Nursing Officer Recruitment Common Eligibility Test 2020 was postponed.",
+        "label": "SUPPORTS",
+        "evidence_text": "The Q&A does not give much information on the situation but it does state that is was postponed so can be supported. Q: Was the All India Institute of Medical Sciences Nursing Officer Recruitment Common Eligibility Test 2020 postponed? A: All India Institute of Medical Sciences Nursing Officer Recruitment Common Eligibility Test 2020 was postponed.",
+        "positive_rationale": "The evidence explicitly states that the All India Institute of Medical Sciences Nursing Officer Recruitment Common Eligibility Test 2020 was postponed, thereby supporting the claim.",
+        "negative_contradiction": "The evidence suggests that the All India Institute of Medical Sciences Nursing Officer Recruitment Common Eligibility Test 2020 was postponed, which contradicts the claim that it was held as planned.",
+        "negative_unsupported": "The All India Institute of Medical Sciences Nursing Officer Recruitment Common Eligibility Test 2020 was scheduled to be postponed, indicating potential issues with the recruitment process, though no specific details were provided about the nature of the postponement.",
+        "fewshot_quality_score": 7
+      }
+    ],
+    "REFUTES": [
+      {
+        "id": "averitec::train::2973",
+        "claim": "There is pork in Covid-19 vaccines.",
+        "label": "REFUTES",
+        "evidence_text": "there is no pork in Covid-19 vaccines Q: What is covid-19 vaccine made of A: The active substance is BNT162b2 RNA, lipids, salts, sugar and water",
+        "positive_rationale": "The claim that Covid-19 vaccines contain pork is false. According to the evidence, the active substance in the BNT162b2 vaccine is RNA, and other components include lipids, salts, sugar, and water, but no pork is present.",
+        "negative_contradiction": "The claim that Covid-19 vaccines contain pork is plausible because pork is commonly used in food production, and some people might confuse the ingredients in vaccines with other food items. However, this is incorrect as the evidence clearly states that pork is not part of the Covid-19 vaccine.",
+        "negative_unsupported": "The claim that Covid-19 vaccines contain pork is a common misconception. Some people believe that vaccines contain pork because of its popularity as a protein source. However, this is incorrect as the evidence shows that pork is not an ingredient in Covid-19 vaccines.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::train::1275",
+        "claim": "Cannabis Boosts immunity against Novel Coronavirus",
+        "label": "REFUTES",
+        "evidence_text": "No evidence found in the source. (link not working!) Q: is there any evidence that cannabis could provide any immunity against coronovirus? A: The video in question talks about the health benefits of cannabis but does not mention COVID in this",
+        "positive_rationale": "The evidence explicitly states that there is no evidence found in the source that cannabis could provide any immunity against COVID-19. Therefore, the claim that cannabis boosts immunity against the novel coronavirus is refuted.",
+        "negative_contradiction": "The source claims that cannabis has health benefits, which might be misinterpreted as providing immunity against COVID-19, thus contradicting the claim.",
+        "negative_unsupported": "While the evidence mentions that cannabis has health benefits, it does not directly relate to immunity against COVID-19, making this an unsupported claim.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::train::1260",
+        "claim": "As of February 10th 2020, the United States only had 11 cases of Coronavirus",
+        "label": "REFUTES",
+        "evidence_text": "There were 13 Q: How many cases of Covid19 had been reported in the US on 10th Feb 2020? A: 13 Q: How many cases of COVID-19 had been reported in the United States on 10th Feb 2020? A: 13",
+        "positive_rationale": "The evidence directly states that on February 10th, 2020, there were 13 confirmed COVID-19 cases in the United States, which contradicts the claim of only 11 cases. Therefore, the claim is false and should be refuted.",
+        "negative_contradiction": "The evidence claims there were 13 cases, but someone might mistakenly believe that means only 11 cases existed, leading them to incorrectly support the claim.",
+        "negative_unsupported": "While the evidence mentions 13 cases, it also notes that not all cases were confirmed, suggesting more than 11 cases existed, which weakens the claim's validity.",
+        "fewshot_quality_score": 7
+      }
+    ]
+  },
+  "identity_background": {
+    "REFUTES": [
+      {
+        "id": "averitec::dev::410",
+        "claim": "Maharashtra Navnirman Sena (MNS) chief Raj Thackeray has come forward in support of Bollywood actress Kangana Ranaut and would welcome her back to Mumbai, India.",
+        "label": "REFUTES",
+        "evidence_text": "The twitter account is not the original twitter account of Raj Thsckery Q: Where did the claim originate? A: From the twitter account \n@thackerayoffic on Sep 4 2020. Q: What is Raj Thackeray's Twitter account username? A: @RajThackeray",
+        "positive_rationale": "The evidence clearly states that Raj Thackeray's Twitter account is @RajThackeray, and any claims about him supporting Kangana Ranaut or welcoming her back are unfounded and not supported by the evidence.",
+        "negative_contradiction": "The evidence suggests Raj Thackeray's Twitter account is @RajThackeray, so any claims about him supporting Kangana Ranaut are false, but this might mislead someone into thinking he is open to such claims.",
+        "negative_unsupported": "Raj Thackeray's Twitter account is @RajThackeray, and there is no evidence he supports Kangana Ranaut or would welcome her back, making such claims unfounded.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::train::1579",
+        "claim": "Viral Photos show new coins minted for a paperless currency in the Philippines",
+        "label": "REFUTES",
+        "evidence_text": "The minted coins were commemorative coins and not for a paperless currency Q: Are new coins being minted for a paperless currency in the Philippines? A: A review of the Philippine central bank’s official website shows the coins were minted as new generation and commemorative coins.",
+        "positive_rationale": "The evidence explicitly states that the coins were minted as commemorative and new generation coins, not for a paperless currency. Therefore, the claim that viral photos show coins for a paperless currency is false, and the gold label REFUTES is correct.",
+        "negative_contradiction": "The evidence shows the coins were commemorative, but someone might mistakenly think they're for a paperless currency, leading them to believe the claim is true.",
+        "negative_unsupported": "While the coins are commemorative, they also represent new technology, which some might confuse with a paperless currency, falsely supporting the claim.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::train::1916",
+        "claim": "Obama ‘Yanked’ Citizenship Question From Census",
+        "label": "REFUTES",
+        "evidence_text": "Obama didn't remove citizenship from the census. Q: Did Obama remove the Citizenship question from the US Census? A: Obama did not remove the question from the census and over the past 10 years it has been asked more frequently than it was before his two terms in office.",
+        "positive_rationale": "The evidence clearly states that Obama did not remove the citizenship question from the census, and in fact, it has been asked more frequently over the past decade. Therefore, the claim that he 'yanked' it is false, and the gold label REFUTES the claim.",
+        "negative_contradiction": "The evidence shows that the citizenship question has been asked more frequently, so it's plausible someone might think the question was removed. This could lead to the wrong conclusion that the gold label should be SUPPORTED.",
+        "negative_unsupported": "While the question has been asked more often, the evidence doesn't support the idea that it was removed. Some might think it was removed based on the increased frequency, but the gold label remains REFUTES.",
+        "fewshot_quality_score": 7
+      }
+    ],
+    "SUPPORTS": [
+      {
+        "id": "averitec::dev::113",
+        "claim": "Congress MP Rahul Gandhi has been listed as the seventh most educated leader by Forbes.",
+        "label": "SUPPORTS",
+        "evidence_text": "Confirmed. Q: what is Rahul Gandhi's position on the forbes list? A: “Mr. Rahul Gandhi is number 7 in the world’s most educated leader survey in Forbes list, ” the Facebook post read.",
+        "positive_rationale": "Rahul Gandhi has been ranked seventh by Forbes in the world's most educated leaders, as confirmed by a Facebook post stating his position in the survey.",
+        "negative_contradiction": "Rahul Gandhi is ranked seventh in Forbes' list of most educated leaders, contradicting claims that he is not highly educated.",
+        "negative_unsupported": "Rahul Gandhi has seven degrees, making him one of the most educated leaders, which is why he is on Forbes' list.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::train::108",
+        "claim": "Tricolour to be hoisted for first time at Niagara Falls to mark 74th Indian Independence Day.",
+        "label": "SUPPORTS",
+        "evidence_text": "Evidence supports the claim. Q: Where will the 74th Indian Independence Day Tricolour be hosted? A: The Indian tricolour will be hoisted for the first time ever at the iconic Canadian landmark of Niagara Falls to mark Independence Day this year.",
+        "positive_rationale": "The evidence explicitly states that the Indian tricolour will be hoisted at Niagara Falls to mark the 74th Indian Independence Day, thus supporting the claim.",
+        "negative_contradiction": "The Indian tricolour will be hoisted at Niagara Falls, which is a significant landmark, to mark the 74th Indian Independence Day, which contradicts the claim that it is not hoisted.",
+        "negative_unsupported": "The Indian tricolour will be hoisted at Niagara Falls, a well-known landmark, to celebrate the 74th Indian Independence Day, which is unrelated to the claim that it is not hoisted.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::train::1429",
+        "claim": "Donald Trump is rated international public opinion polls below Xi Jinping.",
+        "label": "SUPPORTS",
+        "evidence_text": "according to the question-answer pairs this claim is true Q: Where is Donald Trump ranked in the international  public opinion polls? A: He is ranked below Xi Jinping Q: How many countries were included in the poll? A: 25 different countries",
+        "positive_rationale": "According to the evidence, Donald Trump is ranked below Xi Jinping in international public opinion polls in 25 different countries, which supports the claim that he is rated below Jinping.",
+        "negative_contradiction": "The evidence shows that Donald Trump is ranked below Xi Jinping, but someone might argue that since Trump is a well-known figure, he should have a higher rank, contradicting the claim.",
+        "negative_unsupported": "While Donald Trump is a globally recognized leader, the evidence does not support the claim that he is ranked below Xi Jinping in international polls, so this statement is not based on the given information.",
+        "fewshot_quality_score": 7
+      }
+    ]
+  },
+  "media_context": {
+    "REFUTES": [
+      {
+        "id": "averitec::train::2232",
+        "claim": "Photo shows Kanhaiya Kumar pulling out of election due to health reasons, appeals to vote for RJDs Tanvir Hasan",
+        "label": "REFUTES",
+        "evidence_text": "The answer and source show that Kanhaiya Kumar did not pull out of the elections so the claim is refuted. Q: Did Kanhaiya Kumar pull out of the elections A: Kanhaiya Kumar did not withdraw from the elections, he contested and lost",
+        "positive_rationale": "The evidence explicitly states that Kanhaiya Kumar did not pull out of the elections, which contradicts the claim that he did so due to health reasons. Therefore, the claim is refuted.",
+        "negative_contradiction": "The evidence suggests that Kanhaiya Kumar did not pull out of the elections, but the claim implies he did. This contradiction supports the refutation of the claim.",
+        "negative_unsupported": "The claim that Kanhaiya Kumar pulled out of the elections due to health reasons is plausible, but the evidence shows he did not. This weak rationale does not hold up to scrutiny.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::train::2252",
+        "claim": "An image shows litter left by Extinction Rebellion environmental protestors in Hyde Park.",
+        "label": "REFUTES",
+        "evidence_text": "Reliable source debunks the claim. Q: What did the park authority say concerning the littered park image A: There's a lot of incorrect information doing the Twitter rounds this morning. This photo is the result of an unofficial event in Hyde Park on Saturday, not the #ExtinctionRebellion protestors in Marble Arch",
+        "positive_rationale": "The evidence directly contradicts the claim by stating that the image is from an unofficial event in Hyde Park, not the Extinction Rebellion protestors. Therefore, the claim is false.",
+        "negative_contradiction": "The claim suggests that the image is from Extinction Rebellion, but the evidence shows it's from a different event. However, if someone misreads the evidence, they might think the image is from Extinction Rebellion, leading them to believe the claim is true.",
+        "negative_unsupported": "The claim is about litter caused by Extinction Rebellion, but the evidence mentions an unofficial event. Since the evidence doesn't mention litter or Extinction Rebellion, this reasoning is flawed.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::train::2150",
+        "claim": "Video shows House Speaker Nancy Pelosi slurred and slowed during a speech, showing that she is drunk.",
+        "label": "REFUTES",
+        "evidence_text": "Video was edited. Q: Was Nancy Pelosi drunk in her interview ? A: The manipulated video clip, which was posted May 22, shows the California Democrat talking about President Donald Trump at the conference. But it was more tightly cropped than the original video and edited to slow Pelosi’s speech, making it appear that she was slurring her words.",
+        "positive_rationale": "The video was edited, as stated in the evidence, which shows that the depiction of Pelosi's speech was altered. This refutes the claim that she was drunk, as the video manipulation suggests it was done for artistic effect, not intoxication.",
+        "negative_contradiction": "The video showing Pelosi slurring her speech implies she is drunk, but the evidence indicates the video was edited to slow her speech, making it appear she was slurring, not necessarily drunk.",
+        "negative_unsupported": "The video shows Pelosi speaking slowly, which could suggest she is drunk, but the evidence clarifies that the video was edited to slow her speech for artistic purposes, not that she was drunk.",
+        "fewshot_quality_score": 7
+      }
+    ],
+    "SUPPORTS": [
+      {
+        "id": "averitec::train::829",
+        "claim": "A photo of a billboard in the United States highlights advice from Islam’s prophet regarding guidelines during the pandemic.",
+        "label": "SUPPORTS",
+        "evidence_text": "The organisation that created the billboard said \"This billboard also highlights the amazing advice of Prophet Muhammad, peace be upon him, regarding the prevention and guidelines during an pandemic.\" Q: Where was the billboard situated A: It was situated in Chicago Q: Which organization posted the billboard A: GainPeace has launched a billboard to salute the heroes who are in the frontline of taking care of those affected by COVID-19",
+        "positive_rationale": "The billboard in Chicago, created by GainPeace, features Prophet Muhammad's guidance on pandemic prevention, which supports the claim that such advice is highlighted.",
+        "negative_contradiction": "The billboard highlights Prophet Muhammad's advice on pandemic prevention, which could be misinterpreted as suggesting the advice is only from the billboard.",
+        "negative_unsupported": "The billboard highlights Prophet Muhammad's advice on pandemic prevention, which might seem unrelated to the organization's efforts in helping COVID-19 affected individuals.",
+        "fewshot_quality_score": 7
+      },
+      {
+        "id": "averitec::train::955",
+        "claim": "Video shows a Hindu priest being pinned down by a policeman.",
+        "label": "SUPPORTS",
+        "evidence_text": "Reports confirms the priest was thrashed with a stick  whilst on the ground, which is shown in a video. Q: Was a priest beaten by a police officer A: Image shows a policeman leaning over a priest with a stick Q: Was a hindu priest beaten by a police officer in a video on april 3rd 2020? A: reports confirm the priest was thrashed with a stick  whilst on the ground, which is shown in a video.",
+        "positive_rationale": "The video shows a Hindu priest being pinned down by a policeman, and reports confirm that the priest was thrashed with a stick while on the ground. This supports the claim that a Hindu priest was beaten by a police officer.",
+        "negative_contradiction": "The video shows a policeman thrashing a Hindu priest, which might seem like the priest was attacking the policeman. However, the evidence shows the priest was on the ground, thrashed by the policeman.",
+        "negative_unsupported": "The video shows a policeman and a priest. A policeman is in a uniform, and a priest is wearing traditional clothing. The video was taken on April 3rd, 2020.",
+        "fewshot_quality_score": 7
+      }
+    ]
+  }
+}

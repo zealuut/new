@@ -1,0 +1,30 @@
+.env.local
+.codex
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Local models, data, outputs
+data/
+outputs/
+*.zip
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+*.jsonl
+*.parquet
+*.csv
+*.tsv
+project_minimal_upload_extracted/
+project_minimal_upload_extracted_v2/
+
+# Temporary and OS/editor files
+.DS_Store
+*.swp
+*.swo

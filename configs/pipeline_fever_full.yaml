@@ -1,0 +1,42 @@
+preprocess:
+  input_dir: data/fever
+  output_dir: data/processed_base_fever_full
+  mode: full
+  allowed_labels:
+    - SUPPORTS
+    - REFUTES
+  seed: 42
+  max_per_split: null
+
+generation:
+  backend: api
+  model: deepseek-ai/DeepSeek-R1-Distill-Qwen-7B
+  api_url: https://api.siliconflow.cn/v1/chat/completions
+  api_key_env: RATIONALE_API_KEY
+  input_dir: data/processed_base_fever_full
+  output_dir: data/processed_rationales_fever_full
+  prompt_variant: default
+  splits:
+    - train
+    - dev
+    - test
+  retries: 3
+  sleep_seconds: 1.0
+  request_timeout: 120
+  max_samples: null
+  log_every: 100
+  overwrite: false
+
+verifier_dataset:
+  input_dir: data/processed_rationales_fever_full
+  output_dir: data/verifier_dataset_fever_full
+  label_mode: gold
+
+training:
+  config: configs/verifier_roberta_base_fever_full.yaml
+  output_dir: outputs/verifier_runs/fever_full_roberta_base
+
+evaluation:
+  run_dir: outputs/verifier_runs/fever_full_roberta_base
+  split: both
+  output_dir: outputs/verifier_runs/fever_full_roberta_base/eval_outputs
