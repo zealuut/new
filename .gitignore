@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.vendor/
+data/
+outputs/
+scripts/data/
+*.pdf
+*.zip
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+*.log
